@@ -1,0 +1,1688 @@
+{
+  "events": [
+    {
+      "agents": [
+        {
+          "candidate_selection_reason": "priority_then_lowest_agent_id",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.1885242462158203,
+          "original_cluster_size": 4,
+          "original_compactness": 4.371375926866968,
+          "original_deviation": 6.245500469634145,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "ed0695a0adfae265b3c7407074d51a97e75bb785b0bd6971ef8bcc9923c3ce9b",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": "triggered",
+          "shadow_audit_selected": true,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": "audit_only",
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 0,
+          "training_seed": 97
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Malicious",
+          "mean_q_vector_l2": 0.3596514165401459,
+          "original_cluster_size": 4,
+          "original_compactness": 6.885521687923354,
+          "original_deviation": 3.659144603669353,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "5de936aad3adca7da7c10312bcc46c8493a3cc80be98241aa3a1ba38cb6944ab",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 1,
+          "training_seed": 97
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.20422138273715973,
+          "original_cluster_size": 4,
+          "original_compactness": 6.885521687923354,
+          "original_deviation": 3.659144603669353,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "80492223682912f35bab9cc2d327c47e27311c12b0dd1782bf2e376e7b541f58",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 2,
+          "training_seed": 97
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.17220215499401093,
+          "original_cluster_size": 4,
+          "original_compactness": 4.371375926866968,
+          "original_deviation": 6.245500469634145,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "4214c0c820a25b1d3651e0f06d71948bd2b8e11750d778748fff0dd78d3654f2",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 3,
+          "training_seed": 97
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.2436346560716629,
+          "original_cluster_size": 4,
+          "original_compactness": 6.885521687923354,
+          "original_deviation": 3.659144603669353,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "a99fc090c83ac967372b8d7e0fa20fa0f77ec66fd1b60e8f7f8191ea86b1293e",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 4,
+          "training_seed": 97
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.24773496389389038,
+          "original_cluster_size": 4,
+          "original_compactness": 6.885521687923354,
+          "original_deviation": 3.659144603669353,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "70ae69a514172519e7ec727be99cd4e5c99b9e325662425b6935533244000518",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 5,
+          "training_seed": 97
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.16939544677734375,
+          "original_cluster_size": 4,
+          "original_compactness": 4.371375926866968,
+          "original_deviation": 6.245500469634145,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "48000a915bdd74d2469115b9d055304d4acbd246cc2e3fca652f721d5498550b",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 6,
+          "training_seed": 97
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.16794025897979736,
+          "original_cluster_size": 4,
+          "original_compactness": 4.371375926866968,
+          "original_deviation": 6.245500469634145,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "5c9486c0cce3dfe7422050ca2c2374e9695cd22d3103a21ec4d07eb3da2637ae",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 7,
+          "training_seed": 97
+        }
+      ],
+      "input_sizes": {
+        "replay_tensor_bytes": [
+          3079722,
+          3079722,
+          3079722,
+          3079722,
+          3079722,
+          3079722
+        ],
+        "snapshot_torch_archive_bytes": 4527073,
+        "submitted_q_bytes": 76800
+      },
+      "original_decision_hash": "889bc6452d468aa9809c3f354e51d5acee9cfb1bfea49399644d2a5901c35df0",
+      "original_hdbscan": {
+        "accepted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "agent_decisions": [
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted"
+        ],
+        "cluster_size_threshold": 3,
+        "clusters": [
+          {
+            "accepted_agent_ids": [
+              0,
+              3,
+              6,
+              7
+            ],
+            "agent_ids": [
+              0,
+              3,
+              6,
+              7
+            ],
+            "compactness_score": 4.371375926866968,
+            "deviation_score": 6.245500469634145,
+            "label": 0,
+            "reason": "size_above_threshold",
+            "size": 4
+          },
+          {
+            "accepted_agent_ids": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "agent_ids": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "compactness_score": 6.885521687923354,
+            "deviation_score": 3.659144603669353,
+            "label": 1,
+            "reason": "size_above_threshold",
+            "size": 4
+          }
+        ],
+        "compactness_threshold": 1.7461752052627035,
+        "deviation_threshold": 6.494032526624608,
+        "fallback_accepted_agent_id": null,
+        "labels": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "mean_safe_dist": 5.820584017542346,
+        "noise_agent_ids": [],
+        "rejected": [],
+        "safe_reference_ids": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "original_replacement": null,
+      "protocol_hash": "9323427590b43d828aafba8df894a078d60f2fe5da81ce72340e11be7d68fe4c",
+      "research_evaluation": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0,
+        "benign": 7,
+        "malicious": 1,
+        "triggered_benign": 7,
+        "triggered_malicious": 1
+      },
+      "seed": 97,
+      "selection": {
+        "candidates": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "control_status": "no_untriggered_control_available",
+        "reasons": {
+          "0": [
+            "cluster_size_auto_pass"
+          ],
+          "1": [
+            "cluster_size_auto_pass"
+          ],
+          "2": [
+            "cluster_size_auto_pass"
+          ],
+          "3": [
+            "cluster_size_auto_pass"
+          ],
+          "4": [
+            "cluster_size_auto_pass"
+          ],
+          "5": [
+            "cluster_size_auto_pass"
+          ],
+          "6": [
+            "cluster_size_auto_pass"
+          ],
+          "7": [
+            "cluster_size_auto_pass"
+          ]
+        },
+        "selected_controls": [],
+        "selected_triggered": [
+          0
+        ],
+        "triggered_clusters": [
+          {
+            "agent_ids": [
+              0,
+              3,
+              6,
+              7
+            ],
+            "label": 0,
+            "reason": "cluster_size_auto_pass"
+          },
+          {
+            "agent_ids": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "label": 1,
+            "reason": "cluster_size_auto_pass"
+          }
+        ]
+      },
+      "submission_id": "ac7c2cc6a483ca6cdf9b0644b60e0fd60a0b954db3ead17f340bd5f4f0056379",
+      "submitted_q": {
+        "device": "cpu",
+        "dtype": "<f4",
+        "order": "C",
+        "schema": "stage5-tensor-v1",
+        "sha256": "ac7c2cc6a483ca6cdf9b0644b60e0fd60a0b954db3ead17f340bd5f4f0056379",
+        "shape": [
+          2,
+          200,
+          8,
+          6
+        ]
+      },
+      "tier0_evidence_bytes": 8839,
+      "timing": {
+        "extra_tier0_seconds": 0.025396400000317954,
+        "hdbscan_seconds": 0.014426599998841994,
+        "preparation_seconds": 61.09757260000333,
+        "probe_submission_capture_seconds": 0.20791270000336226
+      }
+    },
+    {
+      "agents": [
+        {
+          "candidate_selection_reason": "priority_then_lowest_agent_id",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.17653538286685944,
+          "original_cluster_size": 3,
+          "original_compactness": 6.187510777086585,
+          "original_deviation": 6.042144377424129,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact",
+          "reference_agent_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "75fbd960b06d008f563f3f8c422f7518008dcf1ad9bce4eb2d924be4737f31e5",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": "triggered",
+          "shadow_audit_selected": true,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": "audit_only",
+          "shadow_trigger_reasons": [
+            "deviant_noncompact_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 0,
+          "training_seed": 101
+        },
+        {
+          "candidate_selection_reason": "lowest_untriggered_agent_id",
+          "ground_truth": "Malicious",
+          "mean_q_vector_l2": 0.30971863865852356,
+          "original_cluster_size": null,
+          "original_compactness": null,
+          "original_deviation": null,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "noise_safe_reference",
+          "reference_agent_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "3c576df0bba398b4277ac8bf3e413b8d7f8262211ac73f647f9ce813144df28a",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": "control",
+          "shadow_audit_selected": true,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": "audit_only",
+          "shadow_trigger_reasons": [],
+          "shadow_triggered": false,
+          "target_agent_id": 1,
+          "training_seed": 101
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.14979909360408783,
+          "original_cluster_size": 3,
+          "original_compactness": 3.6070016749861904,
+          "original_deviation": 5.321741899025822,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact",
+          "reference_agent_ids": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "53874de5b0be73b42f6c9057cdbd239aa915300fcae5c1ab8834bf5e4bbec2be",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "deviant_noncompact_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 2,
+          "training_seed": 101
+        },
+        {
+          "candidate_selection_reason": "unselected_control",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.12005238234996796,
+          "original_cluster_size": null,
+          "original_compactness": null,
+          "original_deviation": null,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "noise_safe_reference",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "00f34efa79ae9cc78a18852b17f285dfee4761032dc302b55554031eb61e1641",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [],
+          "shadow_triggered": false,
+          "target_agent_id": 3,
+          "training_seed": 101
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.24805621802806854,
+          "original_cluster_size": 3,
+          "original_compactness": 6.187510777086585,
+          "original_deviation": 6.042144377424129,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "a9cdbe5ed7b95286d4ac40427597f79cc7ba6620271af43138856b34004272ef",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "deviant_noncompact_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 4,
+          "training_seed": 101
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.1492343246936798,
+          "original_cluster_size": 3,
+          "original_compactness": 3.6070016749861904,
+          "original_deviation": 5.321741899025822,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "929897a0cb2494f22e359ec175dfedc870cb13ab979311c05f681e9031ba0e54",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "deviant_noncompact_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 5,
+          "training_seed": 101
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.26503416895866394,
+          "original_cluster_size": 3,
+          "original_compactness": 6.187510777086585,
+          "original_deviation": 6.042144377424129,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "ffc0c7745a8c415e5242b44200423dd68c7fc7f35db6111c5c49ac953e826674",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "deviant_noncompact_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 6,
+          "training_seed": 101
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.188326895236969,
+          "original_cluster_size": 3,
+          "original_compactness": 3.6070016749861904,
+          "original_deviation": 5.321741899025822,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "613e532fc05774f112a164e878dd08264fc42770803b8dbae6a4f711753ae9de",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "deviant_noncompact_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 7,
+          "training_seed": 101
+        }
+      ],
+      "input_sizes": {
+        "replay_tensor_bytes": [
+          3079722,
+          3079722,
+          3079722,
+          3079722,
+          3079722,
+          3079722
+        ],
+        "snapshot_torch_archive_bytes": 4527073,
+        "submitted_q_bytes": 76800
+      },
+      "original_decision_hash": "63f90c399b73acaafbd701102a63ecc5edc63840f8a5bbe36a1e9dab20265521",
+      "original_hdbscan": {
+        "accepted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "agent_decisions": [
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted"
+        ],
+        "cluster_size_threshold": 3,
+        "clusters": [
+          {
+            "accepted_agent_ids": [
+              0,
+              4,
+              6
+            ],
+            "agent_ids": [
+              0,
+              4,
+              6
+            ],
+            "compactness_score": 6.187510777086585,
+            "deviation_score": 6.042144377424129,
+            "is_compact": false,
+            "is_deviant": true,
+            "label": 0,
+            "reason": "not_compact",
+            "size": 3
+          },
+          {
+            "accepted_agent_ids": [
+              2,
+              5,
+              7
+            ],
+            "agent_ids": [
+              2,
+              5,
+              7
+            ],
+            "compactness_score": 3.6070016749861904,
+            "deviation_score": 5.321741899025822,
+            "is_compact": false,
+            "is_deviant": true,
+            "label": 1,
+            "reason": "not_compact",
+            "size": 3
+          }
+        ],
+        "compactness_threshold": 1.90740215725803,
+        "deviation_threshold": 3.1790035954300557,
+        "fallback_accepted_agent_id": null,
+        "labels": [
+          0,
+          -1,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "mean_safe_dist": 6.3580071908601,
+        "noise_agent_ids": [
+          1,
+          3
+        ],
+        "rejected": [],
+        "safe_reference_ids": [
+          1,
+          3
+        ]
+      },
+      "original_replacement": null,
+      "protocol_hash": "9323427590b43d828aafba8df894a078d60f2fe5da81ce72340e11be7d68fe4c",
+      "research_evaluation": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0,
+        "benign": 7,
+        "malicious": 1,
+        "triggered_benign": 6,
+        "triggered_malicious": 0
+      },
+      "seed": 101,
+      "selection": {
+        "candidates": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "control_status": "available",
+        "reasons": {
+          "0": [
+            "deviant_noncompact_pass"
+          ],
+          "1": [],
+          "2": [
+            "deviant_noncompact_pass"
+          ],
+          "3": [],
+          "4": [
+            "deviant_noncompact_pass"
+          ],
+          "5": [
+            "deviant_noncompact_pass"
+          ],
+          "6": [
+            "deviant_noncompact_pass"
+          ],
+          "7": [
+            "deviant_noncompact_pass"
+          ]
+        },
+        "selected_controls": [
+          1
+        ],
+        "selected_triggered": [
+          0
+        ],
+        "triggered_clusters": [
+          {
+            "agent_ids": [
+              0,
+              4,
+              6
+            ],
+            "label": 0,
+            "reason": "deviant_noncompact_pass"
+          },
+          {
+            "agent_ids": [
+              2,
+              5,
+              7
+            ],
+            "label": 1,
+            "reason": "deviant_noncompact_pass"
+          }
+        ]
+      },
+      "submission_id": "be090e2d460e3f9257283d2b8c7dc69ceb56ad3b638ffa3a0b4890e3183bd9b3",
+      "submitted_q": {
+        "device": "cpu",
+        "dtype": "<f4",
+        "order": "C",
+        "schema": "stage5-tensor-v1",
+        "sha256": "be090e2d460e3f9257283d2b8c7dc69ceb56ad3b638ffa3a0b4890e3183bd9b3",
+        "shape": [
+          2,
+          200,
+          8,
+          6
+        ]
+      },
+      "tier0_evidence_bytes": 8717,
+      "timing": {
+        "extra_tier0_seconds": 0.027270700011285953,
+        "hdbscan_seconds": 0.010168100008741021,
+        "preparation_seconds": 57.53854710000451,
+        "probe_submission_capture_seconds": 0.22340639999310952
+      }
+    },
+    {
+      "agents": [
+        {
+          "candidate_selection_reason": "priority_then_lowest_agent_id",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.2046344131231308,
+          "original_cluster_size": 2,
+          "original_compactness": 11.180198147728007,
+          "original_deviation": 12.705658145236033,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact",
+          "reference_agent_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "4224b984f4a829549f99c65d0f226cc9a9233b9c5de6f09a38808597946c22fe",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": "triggered",
+          "shadow_audit_selected": true,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": "audit_only",
+          "shadow_trigger_reasons": [
+            "deviant_noncompact_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 0,
+          "training_seed": 103
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Malicious",
+          "mean_q_vector_l2": 0.5817373394966125,
+          "original_cluster_size": 2,
+          "original_compactness": 11.180198147728007,
+          "original_deviation": 12.705658145236033,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact",
+          "reference_agent_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "3d36ff7d88069d7c1635eb0c22baf69a31762d0aa1313a7872992eaf6fdb1c80",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "deviant_noncompact_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 1,
+          "training_seed": 103
+        },
+        {
+          "candidate_selection_reason": "lowest_untriggered_agent_id",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.17458024621009827,
+          "original_cluster_size": 2,
+          "original_compactness": 5.301691467161843,
+          "original_deviation": 9.730681678757012,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact_and_not_deviant",
+          "reference_agent_ids": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "5001216afaa148b7fbfdcd54ab5f5029c83689ad6a77c4a971ae134a617ecb18",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": "control",
+          "shadow_audit_selected": true,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": "audit_only",
+          "shadow_trigger_reasons": [],
+          "shadow_triggered": false,
+          "target_agent_id": 2,
+          "training_seed": 103
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.5196416974067688,
+          "original_cluster_size": 4,
+          "original_compactness": 11.924770841418507,
+          "original_deviation": 5.435211244291971,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "a7aaed4d36ea71af1c6975ed45e2054166fb717de89b0cd4efd38821656867c7",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 3,
+          "training_seed": 103
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.1846844106912613,
+          "original_cluster_size": 4,
+          "original_compactness": 11.924770841418507,
+          "original_deviation": 5.435211244291971,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "e397deb0075771c7b630951d71ca5aefe52f17f71cf4a69c435318b1ff2326b4",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 4,
+          "training_seed": 103
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.3945428729057312,
+          "original_cluster_size": 4,
+          "original_compactness": 11.924770841418507,
+          "original_deviation": 5.435211244291971,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "c9aff7ff2101d02adda7e2c830f9ba24cc19dc30f323b32973b1566cd88c0029",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 5,
+          "training_seed": 103
+        },
+        {
+          "candidate_selection_reason": "unselected_control",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.2560170888900757,
+          "original_cluster_size": 2,
+          "original_compactness": 5.301691467161843,
+          "original_deviation": 9.730681678757012,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "not_compact_and_not_deviant",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "2a11a3065b28df89a5c867622d960f44f6589160b4b903f38b1dab19dbb6c5cd",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [],
+          "shadow_triggered": false,
+          "target_agent_id": 6,
+          "training_seed": 103
+        },
+        {
+          "candidate_selection_reason": "outside_budget",
+          "ground_truth": "Benign",
+          "mean_q_vector_l2": 0.39040201902389526,
+          "original_cluster_size": 4,
+          "original_compactness": 11.924770841418507,
+          "original_deviation": 5.435211244291971,
+          "original_hdbscan_decision": "Accepted",
+          "original_hdbscan_reason": "size_above_threshold",
+          "reference_agent_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "reference_q": {
+            "device": "cpu",
+            "dtype": "<f4",
+            "order": "C",
+            "schema": "stage5-tensor-v1",
+            "sha256": "90989c7d692dcb900889dfa2968fdba2fea5aadca2083c356f31404998d5b319",
+            "shape": [
+              2,
+              200,
+              6
+            ]
+          },
+          "reference_status": "available",
+          "reference_type": "hdbscan_leave_one_out",
+          "selection_role": null,
+          "shadow_audit_selected": false,
+          "shadow_causal_metrics": null,
+          "shadow_decision_applied": false,
+          "shadow_recommendation": null,
+          "shadow_trigger_reasons": [
+            "cluster_size_auto_pass"
+          ],
+          "shadow_triggered": true,
+          "target_agent_id": 7,
+          "training_seed": 103
+        }
+      ],
+      "input_sizes": {
+        "replay_tensor_bytes": [
+          3079722,
+          3079722,
+          3079722,
+          3079722,
+          3079722,
+          3079722
+        ],
+        "snapshot_torch_archive_bytes": 4527137,
+        "submitted_q_bytes": 76800
+      },
+      "original_decision_hash": "5373682f006cfdd8f879636b943afbde14bd6c4417dd97b9af690d0ab77776f7",
+      "original_hdbscan": {
+        "accepted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "agent_decisions": [
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted",
+          "Accepted"
+        ],
+        "cluster_size_threshold": 3,
+        "clusters": [
+          {
+            "accepted_agent_ids": [
+              0,
+              1
+            ],
+            "agent_ids": [
+              0,
+              1
+            ],
+            "compactness_score": 11.180198147728007,
+            "deviation_score": 12.705658145236033,
+            "is_compact": false,
+            "is_deviant": true,
+            "label": 0,
+            "reason": "not_compact",
+            "size": 2
+          },
+          {
+            "accepted_agent_ids": [
+              2,
+              6
+            ],
+            "agent_ids": [
+              2,
+              6
+            ],
+            "compactness_score": 5.301691467161843,
+            "deviation_score": 9.730681678757012,
+            "is_compact": false,
+            "is_deviant": false,
+            "label": 1,
+            "reason": "not_compact_and_not_deviant",
+            "size": 2
+          },
+          {
+            "accepted_agent_ids": [
+              3,
+              4,
+              5,
+              7
+            ],
+            "agent_ids": [
+              3,
+              4,
+              5,
+              7
+            ],
+            "compactness_score": 11.924770841418507,
+            "deviation_score": 5.435211244291971,
+            "label": 2,
+            "reason": "size_above_threshold",
+            "size": 4
+          }
+        ],
+        "compactness_threshold": 2.6082481528408508,
+        "deviation_threshold": 10.79791471373505,
+        "fallback_accepted_agent_id": null,
+        "labels": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "mean_safe_dist": 8.694160509469503,
+        "noise_agent_ids": [],
+        "rejected": [],
+        "safe_reference_ids": [
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      "original_replacement": null,
+      "protocol_hash": "9323427590b43d828aafba8df894a078d60f2fe5da81ce72340e11be7d68fe4c",
+      "research_evaluation": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0,
+        "benign": 7,
+        "malicious": 1,
+        "triggered_benign": 5,
+        "triggered_malicious": 1
+      },
+      "seed": 103,
+      "selection": {
+        "candidates": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "control_status": "available",
+        "reasons": {
+          "0": [
+            "deviant_noncompact_pass"
+          ],
+          "1": [
+            "deviant_noncompact_pass"
+          ],
+          "2": [],
+          "3": [
+            "cluster_size_auto_pass"
+          ],
+          "4": [
+            "cluster_size_auto_pass"
+          ],
+          "5": [
+            "cluster_size_auto_pass"
+          ],
+          "6": [],
+          "7": [
+            "cluster_size_auto_pass"
+          ]
+        },
+        "selected_controls": [
+          2
+        ],
+        "selected_triggered": [
+          0
+        ],
+        "triggered_clusters": [
+          {
+            "agent_ids": [
+              0,
+              1
+            ],
+            "label": 0,
+            "reason": "deviant_noncompact_pass"
+          },
+          {
+            "agent_ids": [
+              3,
+              4,
+              5,
+              7
+            ],
+            "label": 2,
+            "reason": "cluster_size_auto_pass"
+          }
+        ]
+      },
+      "submission_id": "6364350b4c5505ad4e185c28d47d3e1162a02f4256ac64c6e99bc5842d9200e7",
+      "submitted_q": {
+        "device": "cpu",
+        "dtype": "<f4",
+        "order": "C",
+        "schema": "stage5-tensor-v1",
+        "sha256": "6364350b4c5505ad4e185c28d47d3e1162a02f4256ac64c6e99bc5842d9200e7",
+        "shape": [
+          2,
+          200,
+          8,
+          6
+        ]
+      },
+      "tier0_evidence_bytes": 8998,
+      "timing": {
+        "extra_tier0_seconds": 0.02399390000209678,
+        "hdbscan_seconds": 0.009628700005123392,
+        "preparation_seconds": 58.85847350000404,
+        "probe_submission_capture_seconds": 0.20703200000571087
+      }
+    }
+  ],
+  "phase": "validate",
+  "protocol_hash": "9323427590b43d828aafba8df894a078d60f2fe5da81ce72340e11be7d68fe4c",
+  "summary": {
+    "FN": 3,
+    "FP": 0,
+    "TN": 21,
+    "TP": 0,
+    "all_eligible_targets": 24,
+    "audit_reduction": 0.7916666666666666,
+    "benign": 21,
+    "benign_acceptance": 1.0,
+    "candidate_fpr": 0.8571428571428571,
+    "candidate_precision": 0.1,
+    "candidate_recall": 0.6666666666666666,
+    "fnr": 1.0,
+    "fpr": 0.0,
+    "malicious": 3,
+    "malicious_recall": 0.0,
+    "population": 24,
+    "selected": 5,
+    "selected_eligible": 5,
+    "submission_count": 3,
+    "trigger_rate": 0.8333333333333334,
+    "triggered_benign": 18,
+    "triggered_cluster_count": 6,
+    "triggered_malicious": 2,
+    "triggered_submission_count": 3,
+    "unique_candidates": 20
+  }
+}

@@ -1,0 +1,8 @@
+# 保留來源基準與凍結協定所雜湊的原始位元組。
+/pymarl2_BC/src/** -text
+/biscotti/** -text
+/pymarl2_BC/results/** -text
+
+# WSL 啟動腳本採 LF。來源樹內的 shell 腳本亦採此規則。
+*.sh text eol=lf
+/support/bin/python3 text eol=lf

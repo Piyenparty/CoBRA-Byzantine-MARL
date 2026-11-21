@@ -1,0 +1,79 @@
+{
+  "K_values": [
+    0,
+    5
+  ],
+  "actions": 6,
+  "agents": 8,
+  "attack": {
+    "direction": "sgn",
+    "mode": "advanced",
+    "noise": false,
+    "radius": 1.5,
+    "traitor_ids": [
+      1
+    ]
+  },
+  "audit_budget": {
+    "max_nontriggered_controls_per_seed": 1,
+    "max_triggered_targets_per_seed": 1
+  },
+  "batch_size": 2,
+  "contrast": "value-only, shared first TD target, target slice detached on both sides, no followup injection",
+  "cost": "every-agent extrapolation uses each seed observed mean cost per completed target times eligible count; excludes snapshot preparation common to the probe",
+  "development_seeds": [
+    67,
+    79
+  ],
+  "device": "cpu",
+  "episode_limit": 200,
+  "eval_episodes": 16,
+  "experiment_id": "causal_stage5",
+  "protocol_revision": "Before validation, Tier 0 distance was restricted to the submission tensor alone; Tier 1 still masks by Replay validity.",
+  "randomization": "existing deterministic CPU prepare; one thread; replay fixed; eval seeds training_seed+10000+i; four holdouts from training_seed+20000",
+  "reference": "raw finite accepted IDs minus target, elementwise median with middle-two mean; invalid yields no intervention",
+  "replay_episodes": 8,
+  "schema_version": "stage5-protocol-v2",
+  "selection": "deduplicate within submission; sort triggered by priority then ascending ID; controls ascending ID from untriggered; no backfill for invalid reference",
+  "source_sha256": {
+    "biscotti/DistSys/our_defense_aggregator.py": "74cdb2e77fc22b4edad22447211cb5dcff5fc9606ef905a945f8819515a23510",
+    "pymarl2_BC/src/causal_diagnostics.py": "93fe68a02d24e2746a3733df1c0c3a042e876ddc17fe3782def28bfb4a15c0fe",
+    "pymarl2_BC/src/causal_intervention.py": "5654e0837d5e1490a0f5ba0e847552b6cdcacc2f46c35bd207f72eea2b88e4bd",
+    "pymarl2_BC/src/causal_stage4.py": "ea55cff5afff10890da1541ed160d3076f2be146d3a6564ac975d6badd7bdee6",
+    "pymarl2_BC/src/causal_stage5.py": "b1e42852901649e72fca6d2335665f706d12f3d187ac4695f652f4deff135193",
+    "pymarl2_BC/src/components/action_selectors.py": "9f9532ca2abce5f6b79d8e4ce27dfef02bc614577b5a26906ac1a84aa2ce85cc",
+    "pymarl2_BC/src/components/episode_buffer.py": "f3fb19afbe5e9210168ca621b3b49cd4d3edd52124b8f9262f9c9faced54f60c",
+    "pymarl2_BC/src/config/algs/qmix.yaml": "38c05b077261aee8b4549fb0e0d11e0f8019ca94c6b1bacd39c84d03886db27a",
+    "pymarl2_BC/src/config/default.yaml": "0732111be44dcbc71294717228232ede7f520c62397553afd00444d006497f11",
+    "pymarl2_BC/src/config/envs/stag_hunt.yaml": "de3ec5bb7f93cefad4077d9681a725b9197f5d52488afaa14c3512d1aa095eac",
+    "pymarl2_BC/src/controllers/n_controller.py": "7340ce8811da8ed45a072d5ef36695bbe1b912afc5ebc5ed028c75fd7e4283ec",
+    "pymarl2_BC/src/envs/stag_hunt/stag_hunt.py": "ab9bb12a81a9df9484edc2306e6a8a0fe7119c1f37fd12e5fecfaa0f7cf349c8",
+    "pymarl2_BC/src/learners/bc_bridge.py": "dba515520cfd1399506fa9dac46be4d19a79bba52b537552e44e1600a0dba2ea",
+    "pymarl2_BC/src/learners/nq_learner.py": "0eac51970a47ca7b4f77fce8f2f0ac1ea1abe0fac58b47471d3db11812494d57",
+    "pymarl2_BC/src/modules/agents/n_rnn_agent.py": "6387c16475d32ce06e2d04ec8d3943ddd0a1e916b3396cadd0e17b077c34d7bc",
+    "pymarl2_BC/src/modules/mixers/nmix.py": "62f90fef1a44fb2b00bf73d4d0db496e063f341b18c357a61d8661bdb11596e6",
+    "pymarl2_BC/src/run_causal_probe.py": "5c62a541036cc13fac951e3d15419c2dc14def60e5ef9a7ca766f626f636a563",
+    "pymarl2_BC/src/run_causal_stage3.py": "743359d972b4c0a3763db55510169595ee54e9f3f9f453c418697c2c2a9f540b",
+    "pymarl2_BC/src/run_causal_stage5.py": "4f35fa7621feb08277f1e6ce45b0ee6b05b6b8f0df025c3fe4a882fa0a0162a3",
+    "pymarl2_BC/src/runners/episode_runner.py": "1ef2ab5a518a1e62c283fbf3996f569fe6c6d96e4bf95d4e9282cf5ca572fde0",
+    "pymarl2_BC/src/test_causal_stage5.py": "a1ebe766a15f4161fc98db6d62cee4ba63c2328ed9524848d2e1139906c1837c",
+    "pymarl2_BC/src/utils/rl_utils.py": "70537033fb1ed6c99cadaf4413d9d5bf530d0ff5deacc3c66524cf1aa6fd88ba"
+  },
+  "statistics": "one submission per seed, deduplicated candidate counts, null undefined rates, paired episode t intervals conditional on seed/target, no decision override",
+  "trigger_definitions": {
+    "cluster_size_auto_pass": "size > original cluster size threshold; original size_above_threshold; accepted members",
+    "deviant_noncompact_pass": "size <= original size threshold; deviation > threshold; max inner distance >= compactness threshold; accepted members",
+    "singleton_noise_safe_anchor": "exactly one noise ID; equal to safe reference set; accepted"
+  },
+  "trigger_priority": [
+    "singleton_noise_safe_anchor",
+    "deviant_noncompact_pass",
+    "cluster_size_auto_pass"
+  ],
+  "validation_seeds": [
+    97,
+    101,
+    103
+  ],
+  "warmup": 40
+}

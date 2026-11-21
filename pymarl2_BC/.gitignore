@@ -1,0 +1,11 @@
+3rdparty/
+__MACOSX/
+__pycache__/
+*.png
+!/results/causal_probe_stage[234]_figures/*.png
+*.zip
+.DS_Store
+defense_logs/
+detection_log.csv
+qval_monitor.csv
+attack_magnitude_log.csv

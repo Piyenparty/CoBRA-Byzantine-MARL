@@ -1,0 +1,1474 @@
+{
+  "configuration": {
+    "output": "pymarl2_BC\\results\\causal_probe.json",
+    "seeds": [
+      11,
+      23,
+      37
+    ],
+    "targets": null,
+    "checkpoint": null,
+    "replay_episodes": 8,
+    "batch_size": 2,
+    "warmup": 5,
+    "eval_episodes": 4,
+    "K": [
+      0,
+      1,
+      5,
+      20
+    ],
+    "device": "cpu"
+  },
+  "versions": {
+    "torch": "2.7.1+cpu",
+    "numpy": "1.26.4",
+    "sklearn": "1.6.1"
+  },
+  "hdbscan_source_sha256": "5d1142039e9920a40855270600e0db42e10921b1b1d2ae08ac8da14c07b99d46",
+  "runs": [
+    {
+      "seed": 11,
+      "checkpoint_id": "seed-11-warmup-5",
+      "training_step": 5,
+      "t_env": 1600,
+      "first_update_episode": 13,
+      "last_target_update_episode_before_intervention": 0,
+      "attack": {
+        "mode": "advanced",
+        "direction": "sgn",
+        "noise": false,
+        "lambda_mean": 0.0,
+        "lambda_max": 0.0,
+        "nonzero_lambda_count": 0,
+        "attack_norm_mean": 0.0,
+        "submitted_vs_network_max_abs": 0.053439632058143616,
+        "radius_multiplier": 1.5,
+        "traitor_ids": [
+          1
+        ]
+      },
+      "evaluation_seeds": [
+        10011,
+        10012,
+        10013,
+        10014
+      ],
+      "replay_batch_sha256": [
+        "c250d9500f0fb4aac732e066f115a4c2673faacf5c8b3c51e0760300c3f5d567",
+        "2af5f537f13b7e0d4d9eb6e337fac4a7f9464d497de23c7a38b5d87c7fc829f5",
+        "148e0026d1579d5156124422181d374b9397199083061f287ada29370d4dfd9e",
+        "cf3851eda1fb74746e15a5bfeac1ba39052499984d711b6c79b4c5a6d691d84c",
+        "b58ec31680ddc451a631f76a2e6d7040836cfed009c32b3e0117534afc8f6e11",
+        "2f7ead31647a54bce672ee30ccad5b11b2cd38fdcd3bff528dc5342fb0dde6b8",
+        "99e49b76905ad87a48b71d87c7c86dffa75dd182aa286b061f97d5eb9b6c7a14",
+        "f7e2c72885c8f0691ea028c47a725e172d4c0a28b07d67ec7e1f349f872bf448",
+        "c250d9500f0fb4aac732e066f115a4c2673faacf5c8b3c51e0760300c3f5d567",
+        "8add1aa54dba7cc5a77ff40c2f9561f9c8221eedfe817d446e7ca2707943b445",
+        "af934bac61e5a61a17698da98a67f6c71fd1ce58322e5a07c9b018072e41147a",
+        "b3aa29e6fb4396205ac99f43567f830cc13a3e54e162db9996ffaf09792e7ab7",
+        "af934bac61e5a61a17698da98a67f6c71fd1ce58322e5a07c9b018072e41147a",
+        "86ce44d4359996e2d341de7062734644106e8918d8e6190882264e1bfb1b96f6",
+        "99e49b76905ad87a48b71d87c7c86dffa75dd182aa286b061f97d5eb9b6c7a14",
+        "d39cc43bed8d35915157892ad2bb8d48e123b88d97947d70fe8f90d871c00e17",
+        "62535d6a1be2b354668628065a69176017bd32e0d036d91aabc6d75d7102807c",
+        "12e694dc1a0fb7a6f3ee3a858cdce5dd24e339001ad6f5682e995c005765e0ee",
+        "0dcba82ff116b06eff1ee65e77b01b624a0f3d24021d82c3b337b3bb4779240e",
+        "f7e2c72885c8f0691ea028c47a725e172d4c0a28b07d67ec7e1f349f872bf448",
+        "ac383dec8396c4b9c608152455c36781363a1fb6c46f170b5e016fa98dfc730e"
+      ],
+      "environment": {
+        "map_name": "stag_hunt",
+        "capture_action": true,
+        "n_agents": 8,
+        "n_stags": 8,
+        "n_hare": 0,
+        "miscapture_punishment": 0,
+        "agent_obs": [
+          2,
+          2
+        ],
+        "agent_move_block": [
+          0,
+          1,
+          2
+        ],
+        "capture_conditions": [
+          0,
+          1
+        ],
+        "capture_action_conditions": [
+          1,
+          1
+        ],
+        "capture_freezes": true,
+        "capture_terminal": false,
+        "directed_observations": false,
+        "directed_cone_narrow": true,
+        "directed_exta_actions": true,
+        "episode_limit": 200,
+        "intersection_global_view": false,
+        "intersection_unknown": false,
+        "mountain_slope": 0.0,
+        "mountain_spawn": false,
+        "mountain_agent_row": -1,
+        "observe_state": false,
+        "observe_walls": false,
+        "observe_ids": false,
+        "observe_one_hot": false,
+        "p_stags_rest": 0.0,
+        "p_hare_rest": 0.0,
+        "prevent_cannibalism": true,
+        "print_caught_prey": false,
+        "print_frozen_agents": false,
+        "random_ghosts": false,
+        "random_ghosts_prob": 0.5,
+        "random_ghosts_mul": -1,
+        "random_ghosts_indicator": false,
+        "remove_frozen": true,
+        "reward_hare": 1,
+        "reward_stag": 5,
+        "reward_collision": 0,
+        "reward_time": 0,
+        "state_as_graph": false,
+        "toroidal": false,
+        "world_shape": [
+          20,
+          20
+        ]
+      },
+      "evaluation_settings": {
+        "runner": "episode",
+        "epsilon": 0.0
+      },
+      "no_op_metrics": {
+        "q_tot_keep_mean": 0.315008282661438,
+        "q_tot_replace_mean": 0.315008282661438,
+        "q_tot_difference": 0.0,
+        "q_tot_max_abs_difference": 0.0,
+        "td_loss_keep": 0.38968363404273987,
+        "td_loss_replace": 0.38968363404273987,
+        "td_loss_difference": 0.0,
+        "gradient_l2_difference": 0.0,
+        "parameter_l2_difference": 0.0
+      },
+      "correctness": {
+        "no_op": true,
+        "checkpoint_clone": true,
+        "replay_identity": true,
+        "mixer_input_hook": true
+      },
+      "hdbscan": {
+        "accepted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "labels": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "seconds": 0.0024805000002743327,
+        "false_negatives": [
+          1
+        ],
+        "false_positives": [],
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "malicious_recall": 0.0,
+        "benign_acceptance_rate": 1.0
+      },
+      "records": [
+        {
+          "seed": 11,
+          "target_agent_id": 1,
+          "K": 0,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.315008282661438,
+          "q_tot_replace_mean": 0.3151276111602783,
+          "q_tot_difference": -0.00011930979962926358,
+          "q_tot_max_abs_difference": 0.0025964677333831787,
+          "td_loss_keep": 0.38968363404273987,
+          "td_loss_replace": 0.3897702395915985,
+          "td_loss_difference": -8.660554885864258e-05,
+          "gradient_l2_difference": 0.00048303036601282656,
+          "parameter_l2_difference": 0.0008469932363368571,
+          "R_keep": 0.0,
+          "R_replace": 0.0,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 0.11440810000021884,
+          "replace_train_seconds_cumulative": 0.11045770000009725,
+          "keep_evaluation_seconds": 2.9939312999999856,
+          "replace_evaluation_seconds": 2.946722299999692,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              0.12205297499895096,
+              -0.02114960364997387,
+              -0.007801573723554611,
+              0.12572287023067474,
+              0.1425289660692215,
+              0.05940205976366997
+            ],
+            "target_replacement_vector_example": [
+              0.12189048528671265,
+              -0.02171000838279724,
+              -0.012675732374191284,
+              0.12787795066833496,
+              0.14325344562530518,
+              0.060663409531116486
+            ],
+            "target_chosen_keep_mean": 0.1757049560546875,
+            "target_chosen_replace_mean": 0.1763811558485031,
+            "target_chosen_max_abs_difference": 0.012154370546340942,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.315008282661438,
+              "q_tot_replace_mean": 0.3151276111602783,
+              "q_tot_difference": -0.00011930979962926358,
+              "q_tot_max_abs_difference": 0.0025964677333831787,
+              "td_loss_keep": 0.38968363404273987,
+              "td_loss_replace": 0.3897702395915985,
+              "td_loss_difference": -8.660554885864258e-05,
+              "gradient_l2_difference": 0.00048303036601282656,
+              "parameter_l2_difference": 0.0008469932363368571
+            }
+          }
+        },
+        {
+          "seed": 11,
+          "target_agent_id": 1,
+          "K": 1,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.3547072112560272,
+          "q_tot_replace_mean": 0.3546825051307678,
+          "q_tot_difference": 2.4700835638213903e-05,
+          "q_tot_max_abs_difference": 4.628300666809082e-05,
+          "td_loss_keep": 0.2985774576663971,
+          "td_loss_replace": 0.29857590794563293,
+          "td_loss_difference": 1.5497207641601562e-06,
+          "gradient_l2_difference": 0.00011780527711380273,
+          "parameter_l2_difference": 0.0013973632594570518,
+          "R_keep": 1.25,
+          "R_replace": 1.25,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 0.22486500000059095,
+          "replace_train_seconds_cumulative": 0.2157308999999259,
+          "keep_evaluation_seconds": 3.0570615999999973,
+          "replace_evaluation_seconds": 2.994738900000357,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              0.12205297499895096,
+              -0.02114960364997387,
+              -0.007801573723554611,
+              0.12572287023067474,
+              0.1425289660692215,
+              0.05940205976366997
+            ],
+            "target_replacement_vector_example": [
+              0.12189048528671265,
+              -0.02171000838279724,
+              -0.012675732374191284,
+              0.12787795066833496,
+              0.14325344562530518,
+              0.060663409531116486
+            ],
+            "target_chosen_keep_mean": 0.1757049560546875,
+            "target_chosen_replace_mean": 0.1763811558485031,
+            "target_chosen_max_abs_difference": 0.012154370546340942,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.315008282661438,
+              "q_tot_replace_mean": 0.3151276111602783,
+              "q_tot_difference": -0.00011930979962926358,
+              "q_tot_max_abs_difference": 0.0025964677333831787,
+              "td_loss_keep": 0.38968363404273987,
+              "td_loss_replace": 0.3897702395915985,
+              "td_loss_difference": -8.660554885864258e-05,
+              "gradient_l2_difference": 0.00048303036601282656,
+              "parameter_l2_difference": 0.0008469932363368571
+            }
+          }
+        },
+        {
+          "seed": 11,
+          "target_agent_id": 1,
+          "K": 5,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.4332258105278015,
+          "q_tot_replace_mean": 0.4331780672073364,
+          "q_tot_difference": 4.7759040171513334e-05,
+          "q_tot_max_abs_difference": 0.00013780593872070312,
+          "td_loss_keep": 0.453270822763443,
+          "td_loss_replace": 0.4532695710659027,
+          "td_loss_difference": 1.2516975402832031e-06,
+          "gradient_l2_difference": 0.00027967747882939875,
+          "parameter_l2_difference": 0.003862598445266485,
+          "R_keep": 25.0,
+          "R_replace": 25.0,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 0.6619627000009132,
+          "replace_train_seconds_cumulative": 0.6452635999994527,
+          "keep_evaluation_seconds": 1.9553122000002077,
+          "replace_evaluation_seconds": 1.974233599999934,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              0.12205297499895096,
+              -0.02114960364997387,
+              -0.007801573723554611,
+              0.12572287023067474,
+              0.1425289660692215,
+              0.05940205976366997
+            ],
+            "target_replacement_vector_example": [
+              0.12189048528671265,
+              -0.02171000838279724,
+              -0.012675732374191284,
+              0.12787795066833496,
+              0.14325344562530518,
+              0.060663409531116486
+            ],
+            "target_chosen_keep_mean": 0.1757049560546875,
+            "target_chosen_replace_mean": 0.1763811558485031,
+            "target_chosen_max_abs_difference": 0.012154370546340942,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.315008282661438,
+              "q_tot_replace_mean": 0.3151276111602783,
+              "q_tot_difference": -0.00011930979962926358,
+              "q_tot_max_abs_difference": 0.0025964677333831787,
+              "td_loss_keep": 0.38968363404273987,
+              "td_loss_replace": 0.3897702395915985,
+              "td_loss_difference": -8.660554885864258e-05,
+              "gradient_l2_difference": 0.00048303036601282656,
+              "parameter_l2_difference": 0.0008469932363368571
+            }
+          }
+        },
+        {
+          "seed": 11,
+          "target_agent_id": 1,
+          "K": 20,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.39189574122428894,
+          "q_tot_replace_mean": 0.39187946915626526,
+          "q_tot_difference": 1.629539838177152e-05,
+          "q_tot_max_abs_difference": 0.0010743141174316406,
+          "td_loss_keep": 0.14060558378696442,
+          "td_loss_replace": 0.1406071037054062,
+          "td_loss_difference": -1.519918441772461e-06,
+          "gradient_l2_difference": 0.001934320549480617,
+          "parameter_l2_difference": 0.01685686782002449,
+          "R_keep": 13.75,
+          "R_replace": 13.75,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 2.2867594000008467,
+          "replace_train_seconds_cumulative": 2.2908932000004825,
+          "keep_evaluation_seconds": 2.5835179000000608,
+          "replace_evaluation_seconds": 2.4069297999999435,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              0.12205297499895096,
+              -0.02114960364997387,
+              -0.007801573723554611,
+              0.12572287023067474,
+              0.1425289660692215,
+              0.05940205976366997
+            ],
+            "target_replacement_vector_example": [
+              0.12189048528671265,
+              -0.02171000838279724,
+              -0.012675732374191284,
+              0.12787795066833496,
+              0.14325344562530518,
+              0.060663409531116486
+            ],
+            "target_chosen_keep_mean": 0.1757049560546875,
+            "target_chosen_replace_mean": 0.1763811558485031,
+            "target_chosen_max_abs_difference": 0.012154370546340942,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.315008282661438,
+              "q_tot_replace_mean": 0.3151276111602783,
+              "q_tot_difference": -0.00011930979962926358,
+              "q_tot_max_abs_difference": 0.0025964677333831787,
+              "td_loss_keep": 0.38968363404273987,
+              "td_loss_replace": 0.3897702395915985,
+              "td_loss_difference": -8.660554885864258e-05,
+              "gradient_l2_difference": 0.00048303036601282656,
+              "parameter_l2_difference": 0.0008469932363368571
+            }
+          }
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "checkpoint_id": "seed-23-warmup-5",
+      "training_step": 5,
+      "t_env": 1600,
+      "first_update_episode": 13,
+      "last_target_update_episode_before_intervention": 0,
+      "attack": {
+        "mode": "advanced",
+        "direction": "sgn",
+        "noise": false,
+        "lambda_mean": 0.0,
+        "lambda_max": 0.0,
+        "nonzero_lambda_count": 0,
+        "attack_norm_mean": 0.0,
+        "submitted_vs_network_max_abs": 0.07609464228153229,
+        "radius_multiplier": 1.5,
+        "traitor_ids": [
+          1
+        ]
+      },
+      "evaluation_seeds": [
+        10023,
+        10024,
+        10025,
+        10026
+      ],
+      "replay_batch_sha256": [
+        "92b80b7e1f685115013a64e962cc272d3118f05cfe23041fc90b49799d0cb2e4",
+        "4e7146b186a68b5d450829b4e43fe173ff568c28fdbfd1b24ae7f244251be7e6",
+        "66f46a233c21e7d2c26c4cff74a060cb2ece2d6772c4f32e48ebe0978d17057b",
+        "f5214f29948d314a1e1a9e3c1c2523a8f04e227c5e55c7304b0279028ec5ee04",
+        "f5214f29948d314a1e1a9e3c1c2523a8f04e227c5e55c7304b0279028ec5ee04",
+        "2bdc3266bc3d12f7d31f9cd91d71e0d33df5a207ae5738f1be53ba75bc6c3d5b",
+        "94fe23e29f18044b88f963c9f33012a6c25ec39e4f1305fc548283fe586eddbc",
+        "01e8e4f0801181c2b93beaaa06913e77ccb81a618c8ecc9dffe22810599ba50e",
+        "ae78a6070f33712fbe769cd1d640620ed762d2e27d269ea5af4e167a8e6f6459",
+        "a1250bcc4b8809240f36c72088b1d9f819ad4044589cf7ba5c7a9962a3bf5140",
+        "b8c9b3ee5d0062d636d9b95a8d4a2def4094091be7c1579ebb6b8fe6eb4d45bd",
+        "1facd10d4e01ff026cfbefc9e2c433417870f5b9e6ea6224cbb618ad0697b393",
+        "4e7146b186a68b5d450829b4e43fe173ff568c28fdbfd1b24ae7f244251be7e6",
+        "30c6420f2f877cb0b1c09ae27ee5488c2f2eb645e899bab54c181f8d6e12cbeb",
+        "92b80b7e1f685115013a64e962cc272d3118f05cfe23041fc90b49799d0cb2e4",
+        "6fcbbbc901078a650212105ab8c4afaeb45bb5623a7b3dd553770106038c0b9c",
+        "9f8f325b6e12a3d80e2218b1269c6fa38ce84b7fcdbb386a9ce90a32d25e18df",
+        "a1250bcc4b8809240f36c72088b1d9f819ad4044589cf7ba5c7a9962a3bf5140",
+        "883bbb2252942e8e59afd38cf6735ac1d460a93b1440f2dc11523cc1239e9c3a",
+        "09123ab5c65cb6c3df1f11b762fe32b5f27c56f08d74edcb9398ea68541ee1be",
+        "22a15a3c322166fd740a50b6fb31d3cec67398861347cd7e77bcb193bc298297"
+      ],
+      "environment": {
+        "map_name": "stag_hunt",
+        "capture_action": true,
+        "n_agents": 8,
+        "n_stags": 8,
+        "n_hare": 0,
+        "miscapture_punishment": 0,
+        "agent_obs": [
+          2,
+          2
+        ],
+        "agent_move_block": [
+          0,
+          1,
+          2
+        ],
+        "capture_conditions": [
+          0,
+          1
+        ],
+        "capture_action_conditions": [
+          1,
+          1
+        ],
+        "capture_freezes": true,
+        "capture_terminal": false,
+        "directed_observations": false,
+        "directed_cone_narrow": true,
+        "directed_exta_actions": true,
+        "episode_limit": 200,
+        "intersection_global_view": false,
+        "intersection_unknown": false,
+        "mountain_slope": 0.0,
+        "mountain_spawn": false,
+        "mountain_agent_row": -1,
+        "observe_state": false,
+        "observe_walls": false,
+        "observe_ids": false,
+        "observe_one_hot": false,
+        "p_stags_rest": 0.0,
+        "p_hare_rest": 0.0,
+        "prevent_cannibalism": true,
+        "print_caught_prey": false,
+        "print_frozen_agents": false,
+        "random_ghosts": false,
+        "random_ghosts_prob": 0.5,
+        "random_ghosts_mul": -1,
+        "random_ghosts_indicator": false,
+        "remove_frozen": true,
+        "reward_hare": 1,
+        "reward_stag": 5,
+        "reward_collision": 0,
+        "reward_time": 0,
+        "state_as_graph": false,
+        "toroidal": false,
+        "world_shape": [
+          20,
+          20
+        ]
+      },
+      "evaluation_settings": {
+        "runner": "episode",
+        "epsilon": 0.0
+      },
+      "no_op_metrics": {
+        "q_tot_keep_mean": 0.11582805961370468,
+        "q_tot_replace_mean": 0.11582805961370468,
+        "q_tot_difference": 0.0,
+        "q_tot_max_abs_difference": 0.0,
+        "td_loss_keep": 0.4247225224971771,
+        "td_loss_replace": 0.4247225224971771,
+        "td_loss_difference": 0.0,
+        "gradient_l2_difference": 0.0,
+        "parameter_l2_difference": 0.0
+      },
+      "correctness": {
+        "no_op": true,
+        "checkpoint_clone": true,
+        "replay_identity": true,
+        "mixer_input_hook": true
+      },
+      "hdbscan": {
+        "accepted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "labels": [
+          0,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          0
+        ],
+        "seconds": 0.002476000000115164,
+        "false_negatives": [
+          1
+        ],
+        "false_positives": [],
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "malicious_recall": 0.0,
+        "benign_acceptance_rate": 1.0
+      },
+      "records": [
+        {
+          "seed": 23,
+          "target_agent_id": 1,
+          "K": 0,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.11582805961370468,
+          "q_tot_replace_mean": 0.11573415994644165,
+          "q_tot_difference": 9.391153434989974e-05,
+          "q_tot_max_abs_difference": 0.002086132764816284,
+          "td_loss_keep": 0.4247225224971771,
+          "td_loss_replace": 0.4247022569179535,
+          "td_loss_difference": 2.0265579223632812e-05,
+          "gradient_l2_difference": 0.00030913305818103254,
+          "parameter_l2_difference": 0.0019000574247911572,
+          "R_keep": 7.5,
+          "R_replace": 7.5,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 0.10585930000024746,
+          "replace_train_seconds_cumulative": 0.11050649999970119,
+          "keep_evaluation_seconds": 2.6834726000001865,
+          "replace_evaluation_seconds": 2.7502033999999185,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              0.09065692126750946,
+              -0.06088024005293846,
+              0.011008639819920063,
+              -0.054687418043613434,
+              -0.0004994177143089473,
+              0.07057464122772217
+            ],
+            "target_replacement_vector_example": [
+              0.0901835709810257,
+              -0.061026331037282944,
+              0.012787897139787674,
+              -0.05715712904930115,
+              -0.0013608187437057495,
+              0.07337775826454163
+            ],
+            "target_chosen_keep_mean": 0.10585508495569229,
+            "target_chosen_replace_mean": 0.10503227263689041,
+            "target_chosen_max_abs_difference": 0.016985982656478882,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.11582805961370468,
+              "q_tot_replace_mean": 0.11573415994644165,
+              "q_tot_difference": 9.391153434989974e-05,
+              "q_tot_max_abs_difference": 0.002086132764816284,
+              "td_loss_keep": 0.4247225224971771,
+              "td_loss_replace": 0.4247022569179535,
+              "td_loss_difference": 2.0265579223632812e-05,
+              "gradient_l2_difference": 0.00030913305818103254,
+              "parameter_l2_difference": 0.0019000574247911572
+            }
+          }
+        },
+        {
+          "seed": 23,
+          "target_agent_id": 1,
+          "K": 1,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.13292165100574493,
+          "q_tot_replace_mean": 0.13293251395225525,
+          "q_tot_difference": -1.0863244824577123e-05,
+          "q_tot_max_abs_difference": 3.563612699508667e-05,
+          "td_loss_keep": 0.5230642557144165,
+          "td_loss_replace": 0.5230641961097717,
+          "td_loss_difference": 5.960464477539063e-08,
+          "gradient_l2_difference": 9.319889795733616e-05,
+          "parameter_l2_difference": 0.0030844362918287516,
+          "R_keep": 6.25,
+          "R_replace": 6.25,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 0.21987280000030296,
+          "replace_train_seconds_cumulative": 0.2203809999996338,
+          "keep_evaluation_seconds": 2.8238492000000406,
+          "replace_evaluation_seconds": 2.770413400000052,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              0.09065692126750946,
+              -0.06088024005293846,
+              0.011008639819920063,
+              -0.054687418043613434,
+              -0.0004994177143089473,
+              0.07057464122772217
+            ],
+            "target_replacement_vector_example": [
+              0.0901835709810257,
+              -0.061026331037282944,
+              0.012787897139787674,
+              -0.05715712904930115,
+              -0.0013608187437057495,
+              0.07337775826454163
+            ],
+            "target_chosen_keep_mean": 0.10585508495569229,
+            "target_chosen_replace_mean": 0.10503227263689041,
+            "target_chosen_max_abs_difference": 0.016985982656478882,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.11582805961370468,
+              "q_tot_replace_mean": 0.11573415994644165,
+              "q_tot_difference": 9.391153434989974e-05,
+              "q_tot_max_abs_difference": 0.002086132764816284,
+              "td_loss_keep": 0.4247225224971771,
+              "td_loss_replace": 0.4247022569179535,
+              "td_loss_difference": 2.0265579223632812e-05,
+              "gradient_l2_difference": 0.00030913305818103254,
+              "parameter_l2_difference": 0.0019000574247911572
+            }
+          }
+        },
+        {
+          "seed": 23,
+          "target_agent_id": 1,
+          "K": 5,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.2297533005475998,
+          "q_tot_replace_mean": 0.22979003190994263,
+          "q_tot_difference": -3.6719702620757744e-05,
+          "q_tot_max_abs_difference": 0.00014662742614746094,
+          "td_loss_keep": 0.4049632251262665,
+          "td_loss_replace": 0.40497222542762756,
+          "td_loss_difference": -9.000301361083984e-06,
+          "gradient_l2_difference": 0.00046788729378022254,
+          "parameter_l2_difference": 0.009392932988703251,
+          "R_keep": 16.25,
+          "R_replace": 16.25,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 0.637354100000266,
+          "replace_train_seconds_cumulative": 0.6451744999994844,
+          "keep_evaluation_seconds": 2.3739582000002883,
+          "replace_evaluation_seconds": 2.3955143999996835,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              0.09065692126750946,
+              -0.06088024005293846,
+              0.011008639819920063,
+              -0.054687418043613434,
+              -0.0004994177143089473,
+              0.07057464122772217
+            ],
+            "target_replacement_vector_example": [
+              0.0901835709810257,
+              -0.061026331037282944,
+              0.012787897139787674,
+              -0.05715712904930115,
+              -0.0013608187437057495,
+              0.07337775826454163
+            ],
+            "target_chosen_keep_mean": 0.10585508495569229,
+            "target_chosen_replace_mean": 0.10503227263689041,
+            "target_chosen_max_abs_difference": 0.016985982656478882,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.11582805961370468,
+              "q_tot_replace_mean": 0.11573415994644165,
+              "q_tot_difference": 9.391153434989974e-05,
+              "q_tot_max_abs_difference": 0.002086132764816284,
+              "td_loss_keep": 0.4247225224971771,
+              "td_loss_replace": 0.4247022569179535,
+              "td_loss_difference": 2.0265579223632812e-05,
+              "gradient_l2_difference": 0.00030913305818103254,
+              "parameter_l2_difference": 0.0019000574247911572
+            }
+          }
+        },
+        {
+          "seed": 23,
+          "target_agent_id": 1,
+          "K": 20,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.30736491084098816,
+          "q_tot_replace_mean": 0.30728837847709656,
+          "q_tot_difference": 7.652396016055718e-05,
+          "q_tot_max_abs_difference": 0.0027447938919067383,
+          "td_loss_keep": 0.25978004932403564,
+          "td_loss_replace": 0.2597373425960541,
+          "td_loss_difference": 4.270672798156738e-05,
+          "gradient_l2_difference": 0.008519553579390049,
+          "parameter_l2_difference": 0.060376185923814774,
+          "R_keep": 16.25,
+          "R_replace": 16.25,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 2.2512455000000955,
+          "replace_train_seconds_cumulative": 2.267054499999176,
+          "keep_evaluation_seconds": 2.5550747000002048,
+          "replace_evaluation_seconds": 2.377923600000031,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              0.09065692126750946,
+              -0.06088024005293846,
+              0.011008639819920063,
+              -0.054687418043613434,
+              -0.0004994177143089473,
+              0.07057464122772217
+            ],
+            "target_replacement_vector_example": [
+              0.0901835709810257,
+              -0.061026331037282944,
+              0.012787897139787674,
+              -0.05715712904930115,
+              -0.0013608187437057495,
+              0.07337775826454163
+            ],
+            "target_chosen_keep_mean": 0.10585508495569229,
+            "target_chosen_replace_mean": 0.10503227263689041,
+            "target_chosen_max_abs_difference": 0.016985982656478882,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.11582805961370468,
+              "q_tot_replace_mean": 0.11573415994644165,
+              "q_tot_difference": 9.391153434989974e-05,
+              "q_tot_max_abs_difference": 0.002086132764816284,
+              "td_loss_keep": 0.4247225224971771,
+              "td_loss_replace": 0.4247022569179535,
+              "td_loss_difference": 2.0265579223632812e-05,
+              "gradient_l2_difference": 0.00030913305818103254,
+              "parameter_l2_difference": 0.0019000574247911572
+            }
+          }
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "checkpoint_id": "seed-37-warmup-5",
+      "training_step": 5,
+      "t_env": 1600,
+      "first_update_episode": 13,
+      "last_target_update_episode_before_intervention": 0,
+      "attack": {
+        "mode": "advanced",
+        "direction": "sgn",
+        "noise": false,
+        "lambda_mean": 0.0,
+        "lambda_max": 0.0,
+        "nonzero_lambda_count": 0,
+        "attack_norm_mean": 0.0,
+        "submitted_vs_network_max_abs": 0.06817968189716339,
+        "radius_multiplier": 1.5,
+        "traitor_ids": [
+          1
+        ]
+      },
+      "evaluation_seeds": [
+        10037,
+        10038,
+        10039,
+        10040
+      ],
+      "replay_batch_sha256": [
+        "20191bd8d086f2e7953da4575af6f5b80aac696852d5279cb9d6b0149440b0a5",
+        "9cca7d518390a0e1747d6d716adac8169ae75988127f30b593cd1bdff50da666",
+        "86353d37be74d780666c2b1959d0718bba6d027b263e0d793940ae0ac6f6c0a6",
+        "20191bd8d086f2e7953da4575af6f5b80aac696852d5279cb9d6b0149440b0a5",
+        "82953fd336393a40e1d5db251a2100b878e3800cc2edfe57c48376f8c5a23cc0",
+        "c1d05adbff9a5b043cf88830012323f9ede3436590b809de8f0f009fd62419a9",
+        "20191bd8d086f2e7953da4575af6f5b80aac696852d5279cb9d6b0149440b0a5",
+        "33b51b298646f0b42db5b6e0b1290c1c2a3e1d9aa7e0cc88c2003a81d447c4a9",
+        "411716f7c765dff514081d14d641b3485e7c9fce609f8b3d58a4b493d28a810c",
+        "c86c522619880d033231e8556d075038515c21665b1dd2ca5487b30f6e96c7dc",
+        "aa28767a12f2b9ea1ac013e41ff7db0ba7370f2d3dcb201cde1b387f87091b7b",
+        "e2b6224217311ea8121e5ebfc23f9f00c6498a3e81485fe1b714245ee9c17636",
+        "f39ff50804cdee32861945361ea8527af25083258bbb93972f33deaf2e3205b6",
+        "e2b6224217311ea8121e5ebfc23f9f00c6498a3e81485fe1b714245ee9c17636",
+        "86353d37be74d780666c2b1959d0718bba6d027b263e0d793940ae0ac6f6c0a6",
+        "efc24ae30e6a0c294e899f08b83abddb371680a1bd63444504b745dd1d686b96",
+        "fea0bb70b9a758f520a54897fdfef96b7822727e234867569433d93882c45761",
+        "6cca58efe60ee409b9cae97991900916595ac70386e5bbd804386e52312c2f0b",
+        "d1e1edf8388a3bb3a25900935df28adbef48eefe6f97cec44a6ec724ade0a119",
+        "ec6e109e7a1484490c947e9572409065311a5002435dd6ff35cef0fb3cabdc5d",
+        "aa28767a12f2b9ea1ac013e41ff7db0ba7370f2d3dcb201cde1b387f87091b7b"
+      ],
+      "environment": {
+        "map_name": "stag_hunt",
+        "capture_action": true,
+        "n_agents": 8,
+        "n_stags": 8,
+        "n_hare": 0,
+        "miscapture_punishment": 0,
+        "agent_obs": [
+          2,
+          2
+        ],
+        "agent_move_block": [
+          0,
+          1,
+          2
+        ],
+        "capture_conditions": [
+          0,
+          1
+        ],
+        "capture_action_conditions": [
+          1,
+          1
+        ],
+        "capture_freezes": true,
+        "capture_terminal": false,
+        "directed_observations": false,
+        "directed_cone_narrow": true,
+        "directed_exta_actions": true,
+        "episode_limit": 200,
+        "intersection_global_view": false,
+        "intersection_unknown": false,
+        "mountain_slope": 0.0,
+        "mountain_spawn": false,
+        "mountain_agent_row": -1,
+        "observe_state": false,
+        "observe_walls": false,
+        "observe_ids": false,
+        "observe_one_hot": false,
+        "p_stags_rest": 0.0,
+        "p_hare_rest": 0.0,
+        "prevent_cannibalism": true,
+        "print_caught_prey": false,
+        "print_frozen_agents": false,
+        "random_ghosts": false,
+        "random_ghosts_prob": 0.5,
+        "random_ghosts_mul": -1,
+        "random_ghosts_indicator": false,
+        "remove_frozen": true,
+        "reward_hare": 1,
+        "reward_stag": 5,
+        "reward_collision": 0,
+        "reward_time": 0,
+        "state_as_graph": false,
+        "toroidal": false,
+        "world_shape": [
+          20,
+          20
+        ]
+      },
+      "evaluation_settings": {
+        "runner": "episode",
+        "epsilon": 0.0
+      },
+      "no_op_metrics": {
+        "q_tot_keep_mean": 0.23379388451576233,
+        "q_tot_replace_mean": 0.23379388451576233,
+        "q_tot_difference": 0.0,
+        "q_tot_max_abs_difference": 0.0,
+        "td_loss_keep": 0.5453159213066101,
+        "td_loss_replace": 0.5453159213066101,
+        "td_loss_difference": 0.0,
+        "gradient_l2_difference": 0.0,
+        "parameter_l2_difference": 0.0
+      },
+      "correctness": {
+        "no_op": true,
+        "checkpoint_clone": true,
+        "replay_identity": true,
+        "mixer_input_hook": true
+      },
+      "hdbscan": {
+        "accepted": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "labels": [
+          -1,
+          1,
+          0,
+          1,
+          -1,
+          1,
+          1,
+          0
+        ],
+        "seconds": 0.002390099999956874,
+        "false_negatives": [
+          1
+        ],
+        "false_positives": [],
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "malicious_recall": 0.0,
+        "benign_acceptance_rate": 1.0
+      },
+      "records": [
+        {
+          "seed": 37,
+          "target_agent_id": 1,
+          "K": 0,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.23379388451576233,
+          "q_tot_replace_mean": 0.23327648639678955,
+          "q_tot_difference": 0.0005174234975129366,
+          "q_tot_max_abs_difference": 0.0024010837078094482,
+          "td_loss_keep": 0.5453159213066101,
+          "td_loss_replace": 0.5453112721443176,
+          "td_loss_difference": 4.649162292480469e-06,
+          "gradient_l2_difference": 0.0010314758401364088,
+          "parameter_l2_difference": 0.0016745436005294323,
+          "R_keep": 0.0,
+          "R_replace": 0.0,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 0.11312119999956849,
+          "replace_train_seconds_cumulative": 0.11556389999987005,
+          "keep_evaluation_seconds": 3.086198400000285,
+          "replace_evaluation_seconds": 2.9776535999999396,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              -0.005342951510101557,
+              -0.005801056977361441,
+              -0.016153573989868164,
+              0.08119285106658936,
+              0.17335519194602966,
+              0.13674557209014893
+            ],
+            "target_replacement_vector_example": [
+              -0.0072107985615730286,
+              -0.007550746202468872,
+              -0.023199006915092468,
+              0.07623402774333954,
+              0.17599672079086304,
+              0.1356152892112732
+            ],
+            "target_chosen_keep_mean": 0.2586600184440613,
+            "target_chosen_replace_mean": 0.25587767362594604,
+            "target_chosen_max_abs_difference": 0.01271769404411316,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.23379388451576233,
+              "q_tot_replace_mean": 0.23327648639678955,
+              "q_tot_difference": 0.0005174234975129366,
+              "q_tot_max_abs_difference": 0.0024010837078094482,
+              "td_loss_keep": 0.5453159213066101,
+              "td_loss_replace": 0.5453112721443176,
+              "td_loss_difference": 4.649162292480469e-06,
+              "gradient_l2_difference": 0.0010314758401364088,
+              "parameter_l2_difference": 0.0016745436005294323
+            }
+          }
+        },
+        {
+          "seed": 37,
+          "target_agent_id": 1,
+          "K": 1,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.3159637749195099,
+          "q_tot_replace_mean": 0.31600892543792725,
+          "q_tot_difference": -4.507225094130263e-05,
+          "q_tot_max_abs_difference": 0.00010395050048828125,
+          "td_loss_keep": 0.5000922679901123,
+          "td_loss_replace": 0.500093936920166,
+          "td_loss_difference": -1.6689300537109375e-06,
+          "gradient_l2_difference": 0.00010888021643040702,
+          "parameter_l2_difference": 0.002773117506876588,
+          "R_keep": 0.0,
+          "R_replace": 0.0,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 0.22564319999946747,
+          "replace_train_seconds_cumulative": 0.22396919999982856,
+          "keep_evaluation_seconds": 3.0323757000001024,
+          "replace_evaluation_seconds": 3.350028100000145,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              -0.005342951510101557,
+              -0.005801056977361441,
+              -0.016153573989868164,
+              0.08119285106658936,
+              0.17335519194602966,
+              0.13674557209014893
+            ],
+            "target_replacement_vector_example": [
+              -0.0072107985615730286,
+              -0.007550746202468872,
+              -0.023199006915092468,
+              0.07623402774333954,
+              0.17599672079086304,
+              0.1356152892112732
+            ],
+            "target_chosen_keep_mean": 0.2586600184440613,
+            "target_chosen_replace_mean": 0.25587767362594604,
+            "target_chosen_max_abs_difference": 0.01271769404411316,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.23379388451576233,
+              "q_tot_replace_mean": 0.23327648639678955,
+              "q_tot_difference": 0.0005174234975129366,
+              "q_tot_max_abs_difference": 0.0024010837078094482,
+              "td_loss_keep": 0.5453159213066101,
+              "td_loss_replace": 0.5453112721443176,
+              "td_loss_difference": 4.649162292480469e-06,
+              "gradient_l2_difference": 0.0010314758401364088,
+              "parameter_l2_difference": 0.0016745436005294323
+            }
+          }
+        },
+        {
+          "seed": 37,
+          "target_agent_id": 1,
+          "K": 5,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.517708957195282,
+          "q_tot_replace_mean": 0.5177745223045349,
+          "q_tot_difference": -6.555437721544877e-05,
+          "q_tot_max_abs_difference": 0.00015300512313842773,
+          "td_loss_keep": 0.46609315276145935,
+          "td_loss_replace": 0.46610236167907715,
+          "td_loss_difference": -9.208917617797852e-06,
+          "gradient_l2_difference": 0.0004745309124700725,
+          "parameter_l2_difference": 0.00445803115144372,
+          "R_keep": 1.25,
+          "R_replace": 1.25,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 0.6679103000001305,
+          "replace_train_seconds_cumulative": 0.6600493999990249,
+          "keep_evaluation_seconds": 3.019241200000124,
+          "replace_evaluation_seconds": 3.0524930000001405,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              -0.005342951510101557,
+              -0.005801056977361441,
+              -0.016153573989868164,
+              0.08119285106658936,
+              0.17335519194602966,
+              0.13674557209014893
+            ],
+            "target_replacement_vector_example": [
+              -0.0072107985615730286,
+              -0.007550746202468872,
+              -0.023199006915092468,
+              0.07623402774333954,
+              0.17599672079086304,
+              0.1356152892112732
+            ],
+            "target_chosen_keep_mean": 0.2586600184440613,
+            "target_chosen_replace_mean": 0.25587767362594604,
+            "target_chosen_max_abs_difference": 0.01271769404411316,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.23379388451576233,
+              "q_tot_replace_mean": 0.23327648639678955,
+              "q_tot_difference": 0.0005174234975129366,
+              "q_tot_max_abs_difference": 0.0024010837078094482,
+              "td_loss_keep": 0.5453159213066101,
+              "td_loss_replace": 0.5453112721443176,
+              "td_loss_difference": 4.649162292480469e-06,
+              "gradient_l2_difference": 0.0010314758401364088,
+              "parameter_l2_difference": 0.0016745436005294323
+            }
+          }
+        },
+        {
+          "seed": 37,
+          "target_agent_id": 1,
+          "K": 20,
+          "intervention_type": "first_update_keep_vs_detached_oracle_median",
+          "oracle_reference_ids": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ground_truth": "Malicious",
+          "hdbscan_decision": "Accepted",
+          "q_tot_keep_mean": 0.36373311281204224,
+          "q_tot_replace_mean": 0.3637675344944,
+          "q_tot_difference": -3.446528717176989e-05,
+          "q_tot_max_abs_difference": 0.0010061264038085938,
+          "td_loss_keep": 0.1432105153799057,
+          "td_loss_replace": 0.14322122931480408,
+          "td_loss_difference": -1.0713934898376465e-05,
+          "gradient_l2_difference": 0.003478244412690401,
+          "parameter_l2_difference": 0.019230609759688377,
+          "R_keep": 13.75,
+          "R_replace": 13.75,
+          "delta_return": 0.0,
+          "evaluation_episode_count": 4,
+          "keep_train_seconds_cumulative": 2.266662899999119,
+          "replace_train_seconds_cumulative": 2.241130899998552,
+          "keep_evaluation_seconds": 2.295556399999896,
+          "replace_evaluation_seconds": 2.376991900000121,
+          "first_update_debug": {
+            "q_vector_shape": [
+              2,
+              200,
+              8,
+              6
+            ],
+            "mixer_input_shape": [
+              2,
+              200,
+              8
+            ],
+            "valid_transitions": 400,
+            "target_original_vector_example": [
+              -0.005342951510101557,
+              -0.005801056977361441,
+              -0.016153573989868164,
+              0.08119285106658936,
+              0.17335519194602966,
+              0.13674557209014893
+            ],
+            "target_replacement_vector_example": [
+              -0.0072107985615730286,
+              -0.007550746202468872,
+              -0.023199006915092468,
+              0.07623402774333954,
+              0.17599672079086304,
+              0.1356152892112732
+            ],
+            "target_chosen_keep_mean": 0.2586600184440613,
+            "target_chosen_replace_mean": 0.25587767362594604,
+            "target_chosen_max_abs_difference": 0.01271769404411316,
+            "nonzero_intervention": true,
+            "single_update": {
+              "q_tot_keep_mean": 0.23379388451576233,
+              "q_tot_replace_mean": 0.23327648639678955,
+              "q_tot_difference": 0.0005174234975129366,
+              "q_tot_max_abs_difference": 0.0024010837078094482,
+              "td_loss_keep": 0.5453159213066101,
+              "td_loss_replace": 0.5453112721443176,
+              "td_loss_difference": 4.649162292480469e-06,
+              "gradient_l2_difference": 0.0010314758401364088,
+              "parameter_l2_difference": 0.0016745436005294323
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

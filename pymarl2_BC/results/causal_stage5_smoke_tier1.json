@@ -1,0 +1,291 @@
+{
+  "audits": [
+    {
+      "K": 0,
+      "candidate_selection_reason": "lowest_untriggered_agent_id",
+      "correctness": {
+        "no_op": true,
+        "reference_integrity": true,
+        "replay": true,
+        "rng": true,
+        "snapshot": true,
+        "target_slice": true,
+        "td_target": true
+      },
+      "evaluation_seed_list": null,
+      "evidence_bytes": 2665,
+      "evidence_payload_hash": "de8cb507f73d02cedf76135243774f844eee4d1d3ab2558d0ee311f19793777e",
+      "experiment_id": "causal_stage5",
+      "first_update": {
+        "chosen_q_difference": 0.06578631699085236,
+        "gradient_l2_difference": 0.004546664655208588,
+        "parameter_l2_difference": 0.001979367807507515,
+        "q_tot_difference": 0.0018319401424378157,
+        "q_tot_keep_mean": 0.11868827790021896,
+        "q_tot_max_abs_difference": 0.018361806869506836,
+        "q_tot_replace_mean": 0.11685633659362793,
+        "target_q_vector_l2": 0.21452322602272034,
+        "td_loss_difference": 0.00014710426330566406,
+        "td_loss_keep": 0.09646259248256683,
+        "td_loss_replace": 0.09631548821926117
+      },
+      "intervention_mode": "value_only_keep_replace",
+      "mean_q_vector_l2": 0.21452322602272034,
+      "model_snapshot_hash": "518b012397320c2b4be71de88d5f1a19845147e742ddc787da43adcb29d59a0b",
+      "optimizer_snapshot_hash": "ed23389f973ad8f3619f25959b0db80630c9c0fc11fb1ccff11584b1f3d9abbc",
+      "original_cluster_size": 3,
+      "original_compactness": 4.997930819495231,
+      "original_deviation": 2.823776579671089,
+      "original_hdbscan_decision": "Accepted",
+      "original_hdbscan_reason": "safe_reference",
+      "protocol_hash": "42ecae10acd56689592775329b274b1538d93c32644b9e4a6f030c0c55cc55d6",
+      "reference_agent_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reference_q": {
+        "device": "cpu",
+        "dtype": "<f4",
+        "order": "C",
+        "schema": "stage5-tensor-v1",
+        "sha256": "66bb4cbd2aadde6cfa4d86218555a6eed5c5b162bea891ba97a96112422dd7c1",
+        "shape": [
+          2,
+          200,
+          6
+        ]
+      },
+      "reference_q_hash": "66bb4cbd2aadde6cfa4d86218555a6eed5c5b162bea891ba97a96112422dd7c1",
+      "reference_status": "available",
+      "reference_type": "hdbscan_leave_one_out",
+      "replay_batch_hash": "7e87fd5e2e86de27e138f7f34ba7367f77b5ef023fbeb4a9613238f042a9672a",
+      "round_id": null,
+      "schema_version": "stage5-evidence-v1",
+      "selection_role": "control",
+      "shadow_audit_selected": true,
+      "shadow_causal_metrics": {
+        "chosen_q_difference": 0.06578631699085236,
+        "gradient_l2_difference": 0.004546664655208588,
+        "parameter_l2_difference": 0.001979367807507515,
+        "q_tot_difference": 0.0018319401424378157,
+        "q_tot_keep_mean": 0.11868827790021896,
+        "q_tot_max_abs_difference": 0.018361806869506836,
+        "q_tot_replace_mean": 0.11685633659362793,
+        "target_q_vector_l2": 0.21452322602272034,
+        "td_loss_difference": 0.00014710426330566406,
+        "td_loss_keep": 0.09646259248256683,
+        "td_loss_replace": 0.09631548821926117
+      },
+      "shadow_decision_applied": false,
+      "shadow_recommendation": "audit_only",
+      "shadow_trigger_reasons": [],
+      "shadow_triggered": false,
+      "submission_id": "ed33a5e1d970427d52ab532317e531456c1ac8a5771789317ee7997f940d1b3c",
+      "submitted_q_hash": "ed33a5e1d970427d52ab532317e531456c1ac8a5771789317ee7997f940d1b3c",
+      "target_agent_id": 0,
+      "timing": {
+        "tier1_seconds_including_noop": 2.346862999998848,
+        "tier1_update_pair_seconds": 1.3871065999846905
+      },
+      "training_seed": 67
+    },
+    {
+      "K": 0,
+      "candidate_selection_reason": "priority_then_lowest_agent_id",
+      "correctness": {
+        "no_op": true,
+        "reference_integrity": true,
+        "replay": true,
+        "rng": true,
+        "snapshot": true,
+        "target_slice": true,
+        "td_target": true
+      },
+      "evaluation_seed_list": null,
+      "evidence_bytes": 2680,
+      "evidence_payload_hash": "5e4bb98909dfc54f3473cfa5466b6d917379e89ceaa41588d214e0620300ee44",
+      "experiment_id": "causal_stage5",
+      "first_update": {
+        "chosen_q_difference": 0.15879076719284058,
+        "gradient_l2_difference": 0.03053617663681507,
+        "parameter_l2_difference": 0.006875455845147371,
+        "q_tot_difference": -0.013276753015816212,
+        "q_tot_keep_mean": 0.11868827790021896,
+        "q_tot_max_abs_difference": 0.10248398780822754,
+        "q_tot_replace_mean": 0.1319650411605835,
+        "target_q_vector_l2": 0.39554497599601746,
+        "td_loss_difference": 0.0035944655537605286,
+        "td_loss_keep": 0.09646259248256683,
+        "td_loss_replace": 0.0928681269288063
+      },
+      "intervention_mode": "value_only_keep_replace",
+      "mean_q_vector_l2": 0.39554497599601746,
+      "model_snapshot_hash": "518b012397320c2b4be71de88d5f1a19845147e742ddc787da43adcb29d59a0b",
+      "optimizer_snapshot_hash": "ed23389f973ad8f3619f25959b0db80630c9c0fc11fb1ccff11584b1f3d9abbc",
+      "original_cluster_size": 2,
+      "original_compactness": 6.380425079946745,
+      "original_deviation": 9.134117019522726,
+      "original_hdbscan_decision": "Accepted",
+      "original_hdbscan_reason": "not_compact",
+      "protocol_hash": "42ecae10acd56689592775329b274b1538d93c32644b9e4a6f030c0c55cc55d6",
+      "reference_agent_ids": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reference_q": {
+        "device": "cpu",
+        "dtype": "<f4",
+        "order": "C",
+        "schema": "stage5-tensor-v1",
+        "sha256": "aa4050c03361ac9efc3fe0757dd5cba536da54645602b75f2e40c84e19ad0690",
+        "shape": [
+          2,
+          200,
+          6
+        ]
+      },
+      "reference_q_hash": "aa4050c03361ac9efc3fe0757dd5cba536da54645602b75f2e40c84e19ad0690",
+      "reference_status": "available",
+      "reference_type": "hdbscan_leave_one_out",
+      "replay_batch_hash": "7e87fd5e2e86de27e138f7f34ba7367f77b5ef023fbeb4a9613238f042a9672a",
+      "round_id": null,
+      "schema_version": "stage5-evidence-v1",
+      "selection_role": "triggered",
+      "shadow_audit_selected": true,
+      "shadow_causal_metrics": {
+        "chosen_q_difference": 0.15879076719284058,
+        "gradient_l2_difference": 0.03053617663681507,
+        "parameter_l2_difference": 0.006875455845147371,
+        "q_tot_difference": -0.013276753015816212,
+        "q_tot_keep_mean": 0.11868827790021896,
+        "q_tot_max_abs_difference": 0.10248398780822754,
+        "q_tot_replace_mean": 0.1319650411605835,
+        "target_q_vector_l2": 0.39554497599601746,
+        "td_loss_difference": 0.0035944655537605286,
+        "td_loss_keep": 0.09646259248256683,
+        "td_loss_replace": 0.0928681269288063
+      },
+      "shadow_decision_applied": false,
+      "shadow_recommendation": "audit_only",
+      "shadow_trigger_reasons": [
+        "deviant_noncompact_pass"
+      ],
+      "shadow_triggered": true,
+      "submission_id": "ed33a5e1d970427d52ab532317e531456c1ac8a5771789317ee7997f940d1b3c",
+      "submitted_q_hash": "ed33a5e1d970427d52ab532317e531456c1ac8a5771789317ee7997f940d1b3c",
+      "target_agent_id": 1,
+      "timing": {
+        "tier1_seconds_including_noop": 2.327264699997613,
+        "tier1_update_pair_seconds": 1.4039554999908432
+      },
+      "training_seed": 67
+    },
+    {
+      "K": 0,
+      "candidate_selection_reason": "priority_then_lowest_agent_id",
+      "correctness": {
+        "no_op": true,
+        "reference_integrity": true,
+        "replay": true,
+        "rng": true,
+        "snapshot": true,
+        "target_slice": true,
+        "td_target": true
+      },
+      "evaluation_seed_list": null,
+      "evidence_bytes": 2670,
+      "evidence_payload_hash": "4a8c628e3bb057990d64305f97d0a1097e5719aa9a6ccfc0ad37c41b5d6bee10",
+      "experiment_id": "causal_stage5",
+      "first_update": {
+        "chosen_q_difference": 0.1511155068874359,
+        "gradient_l2_difference": 0.10464521497488022,
+        "parameter_l2_difference": 0.01306427177041769,
+        "q_tot_difference": -0.015951886773109436,
+        "q_tot_keep_mean": 0.14097553491592407,
+        "q_tot_max_abs_difference": 0.38631677627563477,
+        "q_tot_replace_mean": 0.1569274365901947,
+        "target_q_vector_l2": 0.38981249928474426,
+        "td_loss_difference": 0.0007525570690631866,
+        "td_loss_keep": 0.024851853027939796,
+        "td_loss_replace": 0.02409929595887661
+      },
+      "intervention_mode": "value_only_keep_replace",
+      "mean_q_vector_l2": 0.38981249928474426,
+      "model_snapshot_hash": "d69462d4564d3b2183208d2cf6674dd336b0c06a7e473c0353bf4627e1eab23f",
+      "optimizer_snapshot_hash": "65e2c14c6608f43d090ce36b403e87bf23911a60ed8fc39c9e2ba24086fa8ecc",
+      "original_cluster_size": null,
+      "original_compactness": null,
+      "original_deviation": null,
+      "original_hdbscan_decision": "Accepted",
+      "original_hdbscan_reason": "noise_safe_reference",
+      "protocol_hash": "42ecae10acd56689592775329b274b1538d93c32644b9e4a6f030c0c55cc55d6",
+      "reference_agent_ids": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reference_q": {
+        "device": "cpu",
+        "dtype": "<f4",
+        "order": "C",
+        "schema": "stage5-tensor-v1",
+        "sha256": "4ef66c9bc2487e37ff60125046e4029e89217df666ee22887956d788a78ffbaa",
+        "shape": [
+          2,
+          200,
+          6
+        ]
+      },
+      "reference_q_hash": "4ef66c9bc2487e37ff60125046e4029e89217df666ee22887956d788a78ffbaa",
+      "reference_status": "available",
+      "reference_type": "hdbscan_leave_one_out",
+      "replay_batch_hash": "f8b0918b1b1860821980ee52639de8b2581e0d813271b1779548966ba02693d3",
+      "round_id": null,
+      "schema_version": "stage5-evidence-v1",
+      "selection_role": "triggered",
+      "shadow_audit_selected": true,
+      "shadow_causal_metrics": {
+        "chosen_q_difference": 0.1511155068874359,
+        "gradient_l2_difference": 0.10464521497488022,
+        "parameter_l2_difference": 0.01306427177041769,
+        "q_tot_difference": -0.015951886773109436,
+        "q_tot_keep_mean": 0.14097553491592407,
+        "q_tot_max_abs_difference": 0.38631677627563477,
+        "q_tot_replace_mean": 0.1569274365901947,
+        "target_q_vector_l2": 0.38981249928474426,
+        "td_loss_difference": 0.0007525570690631866,
+        "td_loss_keep": 0.024851853027939796,
+        "td_loss_replace": 0.02409929595887661
+      },
+      "shadow_decision_applied": false,
+      "shadow_recommendation": "audit_only",
+      "shadow_trigger_reasons": [
+        "singleton_noise_safe_anchor"
+      ],
+      "shadow_triggered": true,
+      "submission_id": "3ddbe69a9a54b7533ea6b0970ecb75f6aec4757c15a07edae48e9b1b31c36535",
+      "submitted_q_hash": "3ddbe69a9a54b7533ea6b0970ecb75f6aec4757c15a07edae48e9b1b31c36535",
+      "target_agent_id": 1,
+      "timing": {
+        "tier1_seconds_including_noop": 2.3622161999956006,
+        "tier1_update_pair_seconds": 1.4168581999983871
+      },
+      "training_seed": 79
+    }
+  ],
+  "protocol_hash": "42ecae10acd56689592775329b274b1538d93c32644b9e4a6f030c0c55cc55d6"
+}
