@@ -1,0 +1,115 @@
+{
+  "A": "Stage 5 priority then agent ID, restrict to common eligible set",
+  "B": "decreasing mean Q-vector L2 then ascending agent ID only for exact ties",
+  "C": {
+    "algorithm": "MT19937 via CPython random.Random.shuffle on ascending eligible IDs",
+    "seed": "SHA-256 of UTF-8 cobra-stage6-random-v1:training_seed:submission_id as big-endian int"
+  },
+  "attack": {
+    "direction": "sgn",
+    "malicious_agent": 1,
+    "mode": "advanced",
+    "noise": false,
+    "poison_radius": 1.5
+  },
+  "base_commit": "f0d4a0dfcfb6c1957e331426e3a3fc7697084d9f",
+  "branch": "research/stage6-shadow-ranking",
+  "budgets": [
+    1,
+    2
+  ],
+  "candidate_generation": "unmodified stage5 select_audit_candidates",
+  "cost": "actual unique Tier 1; strategy-alone cost sums cached measured target times; no Tier 2 or PBFT",
+  "eligibility": "available leave-one-out reference and finite observed Q distance",
+  "environment": {
+    "actions": 6,
+    "agents": 8,
+    "algorithm": "QMIX",
+    "batch_size": 2,
+    "device": "cpu",
+    "environment": "stag_hunt",
+    "episode_limit": 200,
+    "replay_episodes": 8,
+    "threads": 1,
+    "warmup": 40
+  },
+  "head": "f0d4a0dfcfb6c1957e331426e3a3fc7697084d9f",
+  "historical_replay_seeds": [
+    97,
+    101,
+    103
+  ],
+  "historical_sha256": {
+    "analysis/CoBRA_Causal_Probe_Stage2_Report.md": "af7fe1b2967947f560772d249674e497a74489f47258ff6d62382e0d076020f7",
+    "analysis/CoBRA_Causal_Probe_Stage3_Report.md": "d9583d904b93ec29664d6863b6e664695d80e691ce18a6f9376e7ef2b2ff8653",
+    "analysis/CoBRA_Causal_Probe_Stage4_Report.md": "4426f0feaadfd6cf4f45c5451bdbc1a2e8ecda9bcf4002f29f26ca9ead5e25e6",
+    "analysis/CoBRA_Causal_Probe_Stage5_Report.md": "36530d139cdcc7c0221e167f8c21b53d0148041a3e9f48d306e19859f144133e",
+    "analysis/CoBRA_Consensus_Causal_Integration_Audit.md": "f811a382735f48bba916a6ad3c052fffdbcb43050347c6e811a59d54c3167463",
+    "analysis/CoBRA_Stage5_Consensus_Evidence_Audit.md": "8504b4a024f37239b70323f3ce0c014654223bc44c4e0aab6062441279b15a58",
+    "pymarl2_BC/results/causal_probe.json": "cf06cd7985d6a58e5c737a779c8bd301b758c257a79bc3bafc9a059909f012f2",
+    "pymarl2_BC/results/causal_probe_stage2.csv": "f3c4357e153d26152ce16540e539c4eb660e4f11730ec09da3eee6dbc299856a",
+    "pymarl2_BC/results/causal_probe_stage2.json": "628c6e27b4f3a3f3434e44ce730d308e9d389f09a6695ff2a7cc44e9830c6e2a",
+    "pymarl2_BC/results/causal_probe_stage3.csv": "994f5fa9b2defe21bb6709d963bc25e8195294693da4d785f76864228f040d14",
+    "pymarl2_BC/results/causal_probe_stage3.json": "b86f8ec53e20564ee1477ef8befe846ff20568555626b73995cbff24d92017fa",
+    "pymarl2_BC/results/causal_probe_stage4.csv": "847a41719f7cefdfb5fd9676687cda54e74d7d41a05387fc02b9ed163bb7281a",
+    "pymarl2_BC/results/causal_probe_stage4.json": "86d8bc731ae024ed8201877c08b7614daab4bf0ad379b87606d8702bbc929549",
+    "pymarl2_BC/results/causal_probe_warmup40.json": "a03000ce20596dea6f0098e5d3d2ea989e8e4607283d3af6a7fa65941e6adf70",
+    "pymarl2_BC/results/causal_stage5_candidates.csv": "392b8c648c8db7d70955f7f2fd1a9811e50b5252d587d4f118adeaefe3eb515c",
+    "pymarl2_BC/results/causal_stage5_deep_audit.csv": "7966fca3949fde5d25205f16d5d4ebd59b4b3143cbf07db3043589fa9a12278e",
+    "pymarl2_BC/results/causal_stage5_deep_audit.json": "d4c55df61e2c2a5caf8f03b8da56216fdf502115acff8544554c0e4611b56adb",
+    "pymarl2_BC/results/causal_stage5_events.json": "b9aa9eeff644502e679c942306445aeea357ac0b030b46342372feb12c5bbdfc",
+    "pymarl2_BC/results/causal_stage5_figures/01_trigger_distribution.png": "487bd941abceab827ea8fb5fad091bae1ce684a230ab40d8763c893dbf06193e",
+    "pymarl2_BC/results/causal_stage5_figures/02_triggered_q_distance.png": "c887928cdac94c98a87f3c1944cdd926fd4b2c9162858bf0f32d0bf87a43dacc",
+    "pymarl2_BC/results/causal_stage5_figures/03_candidate_metrics.png": "9d269e33930605121069f4eb36a88e079fb3c0bd904d83cfd106b2294c3d9234",
+    "pymarl2_BC/results/causal_stage5_figures/04_value_only_effect.png": "7141337f33cefcd104299f9f9d6aee584ec49030f662f8035ab66494b50a8f2c",
+    "pymarl2_BC/results/causal_stage5_figures/05_audit_cost.png": "30d46bfa6c04c83a4c957e6294c7529ffc192d060f29181def440bf468820283",
+    "pymarl2_BC/results/causal_stage5_figures/06_audit_selection.png": "71f49026bd848857b1434ea1ae6bdce039f1cc67907aa17cc0313ae46094620f",
+    "pymarl2_BC/results/causal_stage5_protocol_v3.json": "9323427590b43d828aafba8df894a078d60f2fe5da81ce72340e11be7d68fe4c",
+    "pymarl2_BC/results/causal_stage5_tier1.json": "520a99ee14f5d2a6d80f3e988f7ca84ff22a1b973df4d5092b4ee66aaa832bec"
+  },
+  "runtime": {
+    "numpy": "1.26.4",
+    "python": "3.11.5",
+    "sklearn": "1.6.1",
+    "torch": "2.7.1+cpu"
+  },
+  "schema": "stage6-protocol-v1",
+  "smoke_seeds": [
+    67
+  ],
+  "source_sha256": {
+    "biscotti/DistSys/our_defense_aggregator.py": "74cdb2e77fc22b4edad22447211cb5dcff5fc9606ef905a945f8819515a23510",
+    "pymarl2_BC/src/causal_diagnostics.py": "93fe68a02d24e2746a3733df1c0c3a042e876ddc17fe3782def28bfb4a15c0fe",
+    "pymarl2_BC/src/causal_intervention.py": "5654e0837d5e1490a0f5ba0e847552b6cdcacc2f46c35bd207f72eea2b88e4bd",
+    "pymarl2_BC/src/causal_stage4.py": "ea55cff5afff10890da1541ed160d3076f2be146d3a6564ac975d6badd7bdee6",
+    "pymarl2_BC/src/causal_stage5.py": "b1e42852901649e72fca6d2335665f706d12f3d187ac4695f652f4deff135193",
+    "pymarl2_BC/src/causal_stage6.py": "d989e452fceef5c2ad9cbdb3737e5a45af66feb225fcf08d29a33674e261254b",
+    "pymarl2_BC/src/components/action_selectors.py": "9f9532ca2abce5f6b79d8e4ce27dfef02bc614577b5a26906ac1a84aa2ce85cc",
+    "pymarl2_BC/src/components/episode_buffer.py": "f3fb19afbe5e9210168ca621b3b49cd4d3edd52124b8f9262f9c9faced54f60c",
+    "pymarl2_BC/src/config/algs/qmix.yaml": "38c05b077261aee8b4549fb0e0d11e0f8019ca94c6b1bacd39c84d03886db27a",
+    "pymarl2_BC/src/config/default.yaml": "0732111be44dcbc71294717228232ede7f520c62397553afd00444d006497f11",
+    "pymarl2_BC/src/config/envs/stag_hunt.yaml": "de3ec5bb7f93cefad4077d9681a725b9197f5d52488afaa14c3512d1aa095eac",
+    "pymarl2_BC/src/controllers/n_controller.py": "7340ce8811da8ed45a072d5ef36695bbe1b912afc5ebc5ed028c75fd7e4283ec",
+    "pymarl2_BC/src/envs/stag_hunt/stag_hunt.py": "ab9bb12a81a9df9484edc2306e6a8a0fe7119c1f37fd12e5fecfaa0f7cf349c8",
+    "pymarl2_BC/src/learners/bc_bridge.py": "dba515520cfd1399506fa9dac46be4d19a79bba52b537552e44e1600a0dba2ea",
+    "pymarl2_BC/src/learners/nq_learner.py": "0eac51970a47ca7b4f77fce8f2f0ac1ea1abe0fac58b47471d3db11812494d57",
+    "pymarl2_BC/src/modules/agents/n_rnn_agent.py": "6387c16475d32ce06e2d04ec8d3943ddd0a1e916b3396cadd0e17b077c34d7bc",
+    "pymarl2_BC/src/modules/mixers/nmix.py": "62f90fef1a44fb2b00bf73d4d0db496e063f341b18c357a61d8661bdb11596e6",
+    "pymarl2_BC/src/plot_causal_stage6.py": "42de1e970501664cb814b54a9a1e00a5d12c7a603b833db82e582a29135f6774",
+    "pymarl2_BC/src/run_causal_probe.py": "5c62a541036cc13fac951e3d15419c2dc14def60e5ef9a7ca766f626f636a563",
+    "pymarl2_BC/src/run_causal_stage3.py": "743359d972b4c0a3763db55510169595ee54e9f3f9f453c418697c2c2a9f540b",
+    "pymarl2_BC/src/run_causal_stage5.py": "608496becdb0c912257201cda0710c86d8f6e4d6f1c5c7d13beb2f861b6bbd29",
+    "pymarl2_BC/src/run_causal_stage6.py": "fb6457c14ad0e33913004c5d1e69d97da2393c3b85785bc3f8125853720e885a",
+    "pymarl2_BC/src/runners/episode_runner.py": "1ef2ab5a518a1e62c283fbf3996f569fe6c6d96e4bf95d4e9282cf5ca572fde0",
+    "pymarl2_BC/src/test_causal_stage5.py": "f5217e2fd276c237f623a26ba0e0cda8a5e100b62c809506e834eada8d7c4e03",
+    "pymarl2_BC/src/test_causal_stage6.py": "22e50e4cad251fbb2e3ac95b5319934f34d690680dd3e4379dabba89637a24e8",
+    "pymarl2_BC/src/utils/rl_utils.py": "70537033fb1ed6c99cadaf4413d9d5bf530d0ff5deacc3c66524cf1aa6fd88ba"
+  },
+  "statistics": "per seed, pooled counts and across-seed sample SD; null zero denominators; expected random uniform without replacement; no significance claims",
+  "tier1": "Value-only K=0, no rollout; deduplicated union of Top-2",
+  "validation_seeds": [
+    107,
+    109,
+    113
+  ]
+}
