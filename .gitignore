@@ -78,3 +78,17 @@ id_ed25519*
 !/pymarl2_BC/results/causal_stage5_v[23]_smoke/causal_stage5_smoke_tier1.json
 !/pymarl2_BC/results/causal_stage5_v[23]_smoke/causal_stage5_smoke_deep_audit.json
 !/pymarl2_BC/results/causal_stage5_v[23]_smoke/causal_stage5_smoke_deep_audit.csv
+
+!/pymarl2_BC/results/stage6/
+/pymarl2_BC/results/stage6/*
+!/pymarl2_BC/results/stage6/causal_stage6_candidate_ranking.csv
+!/pymarl2_BC/results/stage6/causal_stage6_manifest.json
+!/pymarl2_BC/results/stage6/causal_stage6_protocol.json
+!/pymarl2_BC/results/stage6/causal_stage6_strategy_comparison.csv
+!/pymarl2_BC/results/stage6/causal_stage6_submission_events.json
+!/pymarl2_BC/results/stage6/causal_stage6_summary.json
+!/pymarl2_BC/results/stage6/causal_stage6_tier1_evidence.json
+!/pymarl2_BC/results/stage6/figures/
+/pymarl2_BC/results/stage6/figures/*
+!/pymarl2_BC/results/stage6/figures/causal_stage6_cost_effect.png
+!/pymarl2_BC/results/stage6/figures/causal_stage6_hits.png

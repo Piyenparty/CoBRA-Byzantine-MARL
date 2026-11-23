@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_run": "local-runs/stage6-pilot-20261122",
+  "protocol_hash": "d836b8960cf8e61e990a76c6d3cfa216d9e36b8998d25890c3c0d115e778c368",
+  "experiment_base_commit": "f0d4a0dfcfb6c1957e331426e3a3fc7697084d9f",
+  "experiment_head": "f0d4a0dfcfb6c1957e331426e3a3fc7697084d9f",
+  "previous_publication_commit": "874d41450b4abf849fce329399223bdc2d8b630a",
+  "validation_seeds": [
+    107,
+    109,
+    113
+  ],
+  "artifacts": [
+    {
+      "path": "causal_stage6_candidate_ranking.csv",
+      "sha256": "ae50a0ecf87c8fd48f8a8128d8fb4b67e1a91fd4d5f1052a744652d4c1dd7526",
+      "bytes": 14792
+    },
+    {
+      "path": "causal_stage6_protocol.json",
+      "sha256": "d836b8960cf8e61e990a76c6d3cfa216d9e36b8998d25890c3c0d115e778c368",
+      "bytes": 7979
+    },
+    {
+      "path": "causal_stage6_strategy_comparison.csv",
+      "sha256": "958f19d001b1347e95d89f7320a79dd97367e329b171f4da812007f7159632af",
+      "bytes": 5033
+    },
+    {
+      "path": "causal_stage6_submission_events.json",
+      "sha256": "f842337649f02dc9ddf3241c247faf26d1d885af8d5b20a04b67ae1f78b8e9eb",
+      "bytes": 50822
+    },
+    {
+      "path": "causal_stage6_summary.json",
+      "sha256": "635eb90e26a0d17488aba8ed16c22f13b85789a3c7e6a27d6d111cc034334b1c",
+      "bytes": 28130
+    },
+    {
+      "path": "causal_stage6_tier1_evidence.json",
+      "sha256": "abe2a18940d2b7a88ee09b4c16342b77b4ebc213859e61579b1fb666a4309818",
+      "bytes": 41224
+    },
+    {
+      "path": "figures/causal_stage6_cost_effect.png",
+      "sha256": "8a1d67922ad7061124996de6085da1a887a5d3cd9f9caf2a1ef490e3b18432d3",
+      "bytes": 78683
+    },
+    {
+      "path": "figures/causal_stage6_hits.png",
+      "sha256": "59b47830fbc85f764b4ec46ce692bc95d8b92590fb1b14f673295b07edbd58a0",
+      "bytes": 59154
+    }
+  ]
+}

@@ -128,6 +128,8 @@ $stage6Run = 'local-runs/stage6-pilot-20261122'
 
 Git 可取得的 Pilot 摘要包含 [凍結協定](../pymarl2_BC/results/stage6/causal_stage6_protocol.json)、[Summary JSON](../pymarl2_BC/results/stage6/causal_stage6_summary.json)、[策略比較 CSV](../pymarl2_BC/results/stage6/causal_stage6_strategy_comparison.csv)、[逐 seed 命中圖](../pymarl2_BC/results/stage6/figures/causal_stage6_hits.png) 和 [成本與 Tier 1 圖](../pymarl2_BC/results/stage6/figures/causal_stage6_cost_effect.png)。以下 local-runs 連結指向本機完整產物。
 
+Git 發布目錄也提供 [Submission Events](../pymarl2_BC/results/stage6/causal_stage6_submission_events.json)、[Candidate Ranking CSV](../pymarl2_BC/results/stage6/causal_stage6_candidate_ranking.csv)、[Tier 1 Evidence JSON](../pymarl2_BC/results/stage6/causal_stage6_tier1_evidence.json) 和 [資料 Manifest](../pymarl2_BC/results/stage6/causal_stage6_manifest.json)。
+
 - [Frozen Protocol](../local-runs/stage6-pilot-20261122/causal_stage6_protocol.json) · [Submission Events](../local-runs/stage6-pilot-20261122/causal_stage6_submission_events.json)
 - [Candidate Ranking CSV](../local-runs/stage6-pilot-20261122/causal_stage6_candidate_ranking.csv) · [Strategy Comparison CSV](../local-runs/stage6-pilot-20261122/causal_stage6_strategy_comparison.csv)
 - [Tier 1 Evidence JSON](../local-runs/stage6-pilot-20261122/causal_stage6_tier1_evidence.json) · [Summary JSON](../local-runs/stage6-pilot-20261122/causal_stage6_summary.json)
