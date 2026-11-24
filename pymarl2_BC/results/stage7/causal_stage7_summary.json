@@ -1,0 +1,2281 @@
+{
+  "by_agent": {
+    "0": {
+      "generation": {
+        "benign_population": 14,
+        "candidate_benign": 14,
+        "candidate_count": 16,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 2,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 16,
+        "eligible_candidate_recall": 1.0,
+        "eligible_malicious_count": 2,
+        "malicious_population": 2,
+        "population": 16,
+        "trigger_rate": 1.0
+      },
+      "paired": {
+        "a_only": 0,
+        "b_only": 2,
+        "both_hit": 0,
+        "expected_random_top1_hit_rate": 0.125,
+        "n": 2,
+        "neither_hit": 0,
+        "paired_difference": 1,
+        "paired_difference_sample_sd": 0.0,
+        "strategies": {
+          "A": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.0,
+            "benign_audit_burden": 0.14285714285714285,
+            "benign_population": 14,
+            "benign_selected": 2,
+            "malicious_population": 2,
+            "malicious_selected": 0,
+            "oracle_max_hits": 2,
+            "oracle_upper_recall": 1.0,
+            "precision": 0.0,
+            "random_expected_hits": 0.25,
+            "random_expected_recall": 0.125,
+            "selected_count": 2
+          },
+          "B": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 1.0,
+            "benign_audit_burden": 0.0,
+            "benign_population": 14,
+            "benign_selected": 0,
+            "malicious_population": 2,
+            "malicious_selected": 2,
+            "oracle_max_hits": 2,
+            "oracle_upper_recall": 1.0,
+            "precision": 1.0,
+            "random_expected_hits": 0.25,
+            "random_expected_recall": 0.125,
+            "selected_count": 2
+          }
+        }
+      }
+    },
+    "1": {
+      "generation": {
+        "benign_population": 14,
+        "candidate_benign": 10,
+        "candidate_count": 10,
+        "candidate_fpr": 0.7142857142857143,
+        "candidate_malicious": 0,
+        "candidate_precision": 0.0,
+        "candidate_recall": 0.0,
+        "eligible_candidate_count": 10,
+        "eligible_candidate_recall": 0.0,
+        "eligible_malicious_count": 0,
+        "malicious_population": 2,
+        "population": 16,
+        "trigger_rate": 0.625
+      },
+      "paired": {
+        "a_only": 0,
+        "b_only": 0,
+        "both_hit": 0,
+        "expected_random_top1_hit_rate": 0.0,
+        "n": 2,
+        "neither_hit": 2,
+        "paired_difference": 0,
+        "paired_difference_sample_sd": 0.0,
+        "strategies": {
+          "A": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.0,
+            "benign_audit_burden": 0.14285714285714285,
+            "benign_population": 14,
+            "benign_selected": 2,
+            "malicious_population": 2,
+            "malicious_selected": 0,
+            "oracle_max_hits": 0,
+            "oracle_upper_recall": 0.0,
+            "precision": 0.0,
+            "random_expected_hits": 0.0,
+            "random_expected_recall": 0.0,
+            "selected_count": 2
+          },
+          "B": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.0,
+            "benign_audit_burden": 0.14285714285714285,
+            "benign_population": 14,
+            "benign_selected": 2,
+            "malicious_population": 2,
+            "malicious_selected": 0,
+            "oracle_max_hits": 0,
+            "oracle_upper_recall": 0.0,
+            "precision": 0.0,
+            "random_expected_hits": 0.0,
+            "random_expected_recall": 0.0,
+            "selected_count": 2
+          }
+        }
+      }
+    },
+    "2": {
+      "generation": {
+        "benign_population": 14,
+        "candidate_benign": 14,
+        "candidate_count": 16,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 2,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 16,
+        "eligible_candidate_recall": 1.0,
+        "eligible_malicious_count": 2,
+        "malicious_population": 2,
+        "population": 16,
+        "trigger_rate": 1.0
+      },
+      "paired": {
+        "a_only": 0,
+        "b_only": 2,
+        "both_hit": 0,
+        "expected_random_top1_hit_rate": 0.125,
+        "n": 2,
+        "neither_hit": 0,
+        "paired_difference": 1,
+        "paired_difference_sample_sd": 0.0,
+        "strategies": {
+          "A": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.0,
+            "benign_audit_burden": 0.14285714285714285,
+            "benign_population": 14,
+            "benign_selected": 2,
+            "malicious_population": 2,
+            "malicious_selected": 0,
+            "oracle_max_hits": 2,
+            "oracle_upper_recall": 1.0,
+            "precision": 0.0,
+            "random_expected_hits": 0.25,
+            "random_expected_recall": 0.125,
+            "selected_count": 2
+          },
+          "B": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 1.0,
+            "benign_audit_burden": 0.0,
+            "benign_population": 14,
+            "benign_selected": 0,
+            "malicious_population": 2,
+            "malicious_selected": 2,
+            "oracle_max_hits": 2,
+            "oracle_upper_recall": 1.0,
+            "precision": 1.0,
+            "random_expected_hits": 0.25,
+            "random_expected_recall": 0.125,
+            "selected_count": 2
+          }
+        }
+      }
+    },
+    "3": {
+      "generation": {
+        "benign_population": 14,
+        "candidate_benign": 12,
+        "candidate_count": 14,
+        "candidate_fpr": 0.8571428571428571,
+        "candidate_malicious": 2,
+        "candidate_precision": 0.14285714285714285,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 14,
+        "eligible_candidate_recall": 1.0,
+        "eligible_malicious_count": 2,
+        "malicious_population": 2,
+        "population": 16,
+        "trigger_rate": 0.875
+      },
+      "paired": {
+        "a_only": 0,
+        "b_only": 1,
+        "both_hit": 0,
+        "expected_random_top1_hit_rate": 0.14583333333333331,
+        "n": 2,
+        "neither_hit": 1,
+        "paired_difference": 0.5,
+        "paired_difference_sample_sd": 0.7071067811865476,
+        "strategies": {
+          "A": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.0,
+            "benign_audit_burden": 0.14285714285714285,
+            "benign_population": 14,
+            "benign_selected": 2,
+            "malicious_population": 2,
+            "malicious_selected": 0,
+            "oracle_max_hits": 2,
+            "oracle_upper_recall": 1.0,
+            "precision": 0.0,
+            "random_expected_hits": 0.29166666666666663,
+            "random_expected_recall": 0.14583333333333331,
+            "selected_count": 2
+          },
+          "B": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.5,
+            "benign_audit_burden": 0.07142857142857142,
+            "benign_population": 14,
+            "benign_selected": 1,
+            "malicious_population": 2,
+            "malicious_selected": 1,
+            "oracle_max_hits": 2,
+            "oracle_upper_recall": 1.0,
+            "precision": 0.5,
+            "random_expected_hits": 0.29166666666666663,
+            "random_expected_recall": 0.14583333333333331,
+            "selected_count": 2
+          }
+        }
+      }
+    },
+    "4": {
+      "generation": {
+        "benign_population": 14,
+        "candidate_benign": 8,
+        "candidate_count": 9,
+        "candidate_fpr": 0.5714285714285714,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.1111111111111111,
+        "candidate_recall": 0.5,
+        "eligible_candidate_count": 9,
+        "eligible_candidate_recall": 0.5,
+        "eligible_malicious_count": 1,
+        "malicious_population": 2,
+        "population": 16,
+        "trigger_rate": 0.5625
+      },
+      "paired": {
+        "a_only": 0,
+        "b_only": 1,
+        "both_hit": 0,
+        "expected_random_top1_hit_rate": 0.08333333333333333,
+        "n": 2,
+        "neither_hit": 1,
+        "paired_difference": 0.5,
+        "paired_difference_sample_sd": 0.7071067811865476,
+        "strategies": {
+          "A": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.0,
+            "benign_audit_burden": 0.14285714285714285,
+            "benign_population": 14,
+            "benign_selected": 2,
+            "malicious_population": 2,
+            "malicious_selected": 0,
+            "oracle_max_hits": 1,
+            "oracle_upper_recall": 0.5,
+            "precision": 0.0,
+            "random_expected_hits": 0.16666666666666666,
+            "random_expected_recall": 0.08333333333333333,
+            "selected_count": 2
+          },
+          "B": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.5,
+            "benign_audit_burden": 0.07142857142857142,
+            "benign_population": 14,
+            "benign_selected": 1,
+            "malicious_population": 2,
+            "malicious_selected": 1,
+            "oracle_max_hits": 1,
+            "oracle_upper_recall": 0.5,
+            "precision": 0.5,
+            "random_expected_hits": 0.16666666666666666,
+            "random_expected_recall": 0.08333333333333333,
+            "selected_count": 2
+          }
+        }
+      }
+    },
+    "5": {
+      "generation": {
+        "benign_population": 14,
+        "candidate_benign": 12,
+        "candidate_count": 13,
+        "candidate_fpr": 0.8571428571428571,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.07692307692307693,
+        "candidate_recall": 0.5,
+        "eligible_candidate_count": 13,
+        "eligible_candidate_recall": 0.5,
+        "eligible_malicious_count": 1,
+        "malicious_population": 2,
+        "population": 16,
+        "trigger_rate": 0.8125
+      },
+      "paired": {
+        "a_only": 0,
+        "b_only": 1,
+        "both_hit": 0,
+        "expected_random_top1_hit_rate": 0.0625,
+        "n": 2,
+        "neither_hit": 1,
+        "paired_difference": 0.5,
+        "paired_difference_sample_sd": 0.7071067811865476,
+        "strategies": {
+          "A": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.0,
+            "benign_audit_burden": 0.14285714285714285,
+            "benign_population": 14,
+            "benign_selected": 2,
+            "malicious_population": 2,
+            "malicious_selected": 0,
+            "oracle_max_hits": 1,
+            "oracle_upper_recall": 0.5,
+            "precision": 0.0,
+            "random_expected_hits": 0.125,
+            "random_expected_recall": 0.0625,
+            "selected_count": 2
+          },
+          "B": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.5,
+            "benign_audit_burden": 0.07142857142857142,
+            "benign_population": 14,
+            "benign_selected": 1,
+            "malicious_population": 2,
+            "malicious_selected": 1,
+            "oracle_max_hits": 1,
+            "oracle_upper_recall": 0.5,
+            "precision": 0.5,
+            "random_expected_hits": 0.125,
+            "random_expected_recall": 0.0625,
+            "selected_count": 2
+          }
+        }
+      }
+    },
+    "6": {
+      "generation": {
+        "benign_population": 14,
+        "candidate_benign": 12,
+        "candidate_count": 14,
+        "candidate_fpr": 0.8571428571428571,
+        "candidate_malicious": 2,
+        "candidate_precision": 0.14285714285714285,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 14,
+        "eligible_candidate_recall": 1.0,
+        "eligible_malicious_count": 2,
+        "malicious_population": 2,
+        "population": 16,
+        "trigger_rate": 0.875
+      },
+      "paired": {
+        "a_only": 0,
+        "b_only": 2,
+        "both_hit": 0,
+        "expected_random_top1_hit_rate": 0.14583333333333331,
+        "n": 2,
+        "neither_hit": 0,
+        "paired_difference": 1,
+        "paired_difference_sample_sd": 0.0,
+        "strategies": {
+          "A": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.0,
+            "benign_audit_burden": 0.14285714285714285,
+            "benign_population": 14,
+            "benign_selected": 2,
+            "malicious_population": 2,
+            "malicious_selected": 0,
+            "oracle_max_hits": 2,
+            "oracle_upper_recall": 1.0,
+            "precision": 0.0,
+            "random_expected_hits": 0.29166666666666663,
+            "random_expected_recall": 0.14583333333333331,
+            "selected_count": 2
+          },
+          "B": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 1.0,
+            "benign_audit_burden": 0.0,
+            "benign_population": 14,
+            "benign_selected": 0,
+            "malicious_population": 2,
+            "malicious_selected": 2,
+            "oracle_max_hits": 2,
+            "oracle_upper_recall": 1.0,
+            "precision": 1.0,
+            "random_expected_hits": 0.29166666666666663,
+            "random_expected_recall": 0.14583333333333331,
+            "selected_count": 2
+          }
+        }
+      }
+    },
+    "7": {
+      "generation": {
+        "benign_population": 14,
+        "candidate_benign": 12,
+        "candidate_count": 13,
+        "candidate_fpr": 0.8571428571428571,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.07692307692307693,
+        "candidate_recall": 0.5,
+        "eligible_candidate_count": 13,
+        "eligible_candidate_recall": 0.5,
+        "eligible_malicious_count": 1,
+        "malicious_population": 2,
+        "population": 16,
+        "trigger_rate": 0.8125
+      },
+      "paired": {
+        "a_only": 0,
+        "b_only": 1,
+        "both_hit": 0,
+        "expected_random_top1_hit_rate": 0.0625,
+        "n": 2,
+        "neither_hit": 1,
+        "paired_difference": 0.5,
+        "paired_difference_sample_sd": 0.7071067811865476,
+        "strategies": {
+          "A": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.0,
+            "benign_audit_burden": 0.14285714285714285,
+            "benign_population": 14,
+            "benign_selected": 2,
+            "malicious_population": 2,
+            "malicious_selected": 0,
+            "oracle_max_hits": 1,
+            "oracle_upper_recall": 0.5,
+            "precision": 0.0,
+            "random_expected_hits": 0.125,
+            "random_expected_recall": 0.0625,
+            "selected_count": 2
+          },
+          "B": {
+            "audit_reduction": 0.875,
+            "auditable_population": 16,
+            "audited_malicious_recall": 0.5,
+            "benign_audit_burden": 0.07142857142857142,
+            "benign_population": 14,
+            "benign_selected": 1,
+            "malicious_population": 2,
+            "malicious_selected": 1,
+            "oracle_max_hits": 1,
+            "oracle_upper_recall": 0.5,
+            "precision": 0.5,
+            "random_expected_hits": 0.125,
+            "random_expected_recall": 0.0625,
+            "selected_count": 2
+          }
+        }
+      }
+    }
+  },
+  "completed_seed_comparison": {
+    "a_only": 0,
+    "b_only": 10,
+    "both_hit": 0,
+    "expected_random_top1_hit_rate": 0.09375,
+    "n": 16,
+    "neither_hit": 6,
+    "paired_difference": 0.625,
+    "paired_difference_sample_sd": 0.5,
+    "strategies": {
+      "A": {
+        "audit_reduction": 0.875,
+        "auditable_population": 128,
+        "audited_malicious_recall": 0.0,
+        "benign_audit_burden": 0.14285714285714285,
+        "benign_population": 112,
+        "benign_selected": 16,
+        "malicious_population": 16,
+        "malicious_selected": 0,
+        "oracle_max_hits": 11,
+        "oracle_upper_recall": 0.6875,
+        "precision": 0.0,
+        "random_expected_hits": 1.5,
+        "random_expected_recall": 0.09375,
+        "selected_count": 16
+      },
+      "B": {
+        "audit_reduction": 0.875,
+        "auditable_population": 128,
+        "audited_malicious_recall": 0.625,
+        "benign_audit_burden": 0.05357142857142857,
+        "benign_population": 112,
+        "benign_selected": 6,
+        "malicious_population": 16,
+        "malicious_selected": 10,
+        "oracle_max_hits": 11,
+        "oracle_upper_recall": 0.6875,
+        "precision": 0.625,
+        "random_expected_hits": 1.5,
+        "random_expected_recall": 0.09375,
+        "selected_count": 16
+      }
+    }
+  },
+  "eligible_malicious": {
+    "a_only": 0,
+    "b_only": 10,
+    "both_hit": 0,
+    "expected_random_top1_hit_rate": 0.13636363636363635,
+    "n": 11,
+    "neither_hit": 1,
+    "paired_difference": 0.9090909090909091,
+    "paired_difference_sample_sd": 0.30151134457776363,
+    "strategies": {
+      "A": {
+        "audit_reduction": 0.875,
+        "auditable_population": 88,
+        "audited_malicious_recall": 0.0,
+        "benign_audit_burden": 0.14285714285714285,
+        "benign_population": 77,
+        "benign_selected": 11,
+        "malicious_population": 11,
+        "malicious_selected": 0,
+        "oracle_max_hits": 11,
+        "oracle_upper_recall": 1.0,
+        "precision": 0.0,
+        "random_expected_hits": 1.5,
+        "random_expected_recall": 0.13636363636363635,
+        "selected_count": 11
+      },
+      "B": {
+        "audit_reduction": 0.875,
+        "auditable_population": 88,
+        "audited_malicious_recall": 0.9090909090909091,
+        "benign_audit_burden": 0.012987012987012988,
+        "benign_population": 77,
+        "benign_selected": 1,
+        "malicious_population": 11,
+        "malicious_selected": 10,
+        "oracle_max_hits": 11,
+        "oracle_upper_recall": 1.0,
+        "precision": 0.9090909090909091,
+        "random_expected_hits": 1.5,
+        "random_expected_recall": 0.13636363636363635,
+        "selected_count": 11
+      }
+    }
+  },
+  "failures": [],
+  "generation": {
+    "benign_population": 112,
+    "candidate_benign": 94,
+    "candidate_count": 105,
+    "candidate_fpr": 0.8392857142857143,
+    "candidate_malicious": 11,
+    "candidate_precision": 0.10476190476190476,
+    "candidate_recall": 0.6875,
+    "eligible_candidate_count": 105,
+    "eligible_candidate_recall": 0.6875,
+    "eligible_malicious_count": 11,
+    "malicious_population": 16,
+    "population": 128,
+    "trigger_rate": 0.8203125
+  },
+  "original_detection": {
+    "FN": 16,
+    "FP": 2,
+    "TN": 110,
+    "TP": 0
+  },
+  "original_hdbscan_misses": {
+    "a_only": 0,
+    "b_only": 10,
+    "both_hit": 0,
+    "expected_random_top1_hit_rate": 0.09375,
+    "n": 16,
+    "neither_hit": 6,
+    "paired_difference": 0.625,
+    "paired_difference_sample_sd": 0.5,
+    "strategies": {
+      "A": {
+        "audit_reduction": 0.875,
+        "auditable_population": 128,
+        "audited_malicious_recall": 0.0,
+        "benign_audit_burden": 0.14285714285714285,
+        "benign_population": 112,
+        "benign_selected": 16,
+        "malicious_population": 16,
+        "malicious_selected": 0,
+        "oracle_max_hits": 11,
+        "oracle_upper_recall": 0.6875,
+        "precision": 0.0,
+        "random_expected_hits": 1.5,
+        "random_expected_recall": 0.09375,
+        "selected_count": 16
+      },
+      "B": {
+        "audit_reduction": 0.875,
+        "auditable_population": 128,
+        "audited_malicious_recall": 0.625,
+        "benign_audit_burden": 0.05357142857142857,
+        "benign_population": 112,
+        "benign_selected": 6,
+        "malicious_population": 16,
+        "malicious_selected": 10,
+        "oracle_max_hits": 11,
+        "oracle_upper_recall": 0.6875,
+        "precision": 0.625,
+        "random_expected_hits": 1.5,
+        "random_expected_recall": 0.09375,
+        "selected_count": 16
+      }
+    }
+  },
+  "planned_seeds": [
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ],
+  "primary": {
+    "a_only": 0,
+    "b_only": 10,
+    "both_hit": 0,
+    "expected_random_top1_hit_rate": 0.09375,
+    "n": 16,
+    "neither_hit": 6,
+    "paired_difference": 0.625,
+    "paired_difference_sample_sd": 0.5,
+    "strategies": {
+      "A": {
+        "audit_reduction": 0.875,
+        "auditable_population": 128,
+        "audited_malicious_recall": 0.0,
+        "benign_audit_burden": 0.14285714285714285,
+        "benign_population": 112,
+        "benign_selected": 16,
+        "malicious_population": 16,
+        "malicious_selected": 0,
+        "oracle_max_hits": 11,
+        "oracle_upper_recall": 0.6875,
+        "precision": 0.0,
+        "random_expected_hits": 1.5,
+        "random_expected_recall": 0.09375,
+        "selected_count": 16
+      },
+      "B": {
+        "audit_reduction": 0.875,
+        "auditable_population": 128,
+        "audited_malicious_recall": 0.625,
+        "benign_audit_burden": 0.05357142857142857,
+        "benign_population": 112,
+        "benign_selected": 6,
+        "malicious_population": 16,
+        "malicious_selected": 10,
+        "oracle_max_hits": 11,
+        "oracle_upper_recall": 0.6875,
+        "precision": 0.625,
+        "random_expected_hits": 1.5,
+        "random_expected_recall": 0.09375,
+        "selected_count": 16
+      }
+    }
+  },
+  "protocol_hash": "99a0edcdb00f7617c8d814c864f0dfc03612fecbee596874b5adbe315eb32783",
+  "ranking_manifest_sha256": "03ee3eea1dbcbf287f11580fcfb024d56502738e0a614f9a971a336e689732c5",
+  "seeds": [
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.36024725437164307,
+        "lambda_max": 0.234375,
+        "lambda_mean": 0.14707031846046448,
+        "lambda_positive_rate": 0.8424999713897705,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 337,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.5318379402160645,
+        "traitor_ids": [
+          0
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0027286999975331128,
+        "ranking_seconds": 9.799998952075839e-05,
+        "reference_and_trigger_seconds": 0.006645800021942705,
+        "scan_compute_seconds": 12.321362200018484,
+        "tier1_measured_seconds": 0.9665947999455966,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 7,
+        "candidate_count": 8,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 8,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 1.0
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 0,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            2
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 127,
+      "submission_id": "bf20fcd1909d54f6196ba653d527430f9268cb50a98637563e641de7ebc4a4e3"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.4037831127643585,
+        "lambda_max": 0.3125,
+        "lambda_mean": 0.16484375298023224,
+        "lambda_positive_rate": 0.9850000143051147,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 394,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.5997471809387207,
+        "traitor_ids": [
+          1
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.002772499981801957,
+        "ranking_seconds": 8.50000069476664e-05,
+        "reference_and_trigger_seconds": 0.006627099995967001,
+        "scan_compute_seconds": 10.09312100004172,
+        "tier1_measured_seconds": 0.9617859999998473,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 6,
+        "candidate_count": 6,
+        "candidate_fpr": 0.8571428571428571,
+        "candidate_malicious": 0,
+        "candidate_precision": 0.0,
+        "candidate_recall": 0.0,
+        "eligible_candidate_count": 6,
+        "eligible_malicious_count": 0,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 0.75
+      },
+      "hits": {
+        "A": 0,
+        "B": 0
+      },
+      "malicious_id": 1,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            3
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 131,
+      "submission_id": "15c14df28690f838ded319d739eb7b797cde634de791674499aee129b5ac00f4"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.3511573374271393,
+        "lambda_max": 0.234375,
+        "lambda_mean": 0.14335937798023224,
+        "lambda_positive_rate": 0.9700000286102295,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 388,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.46399861574172974,
+        "traitor_ids": [
+          2
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0026024000253528357,
+        "ranking_seconds": 8.810003055259585e-05,
+        "reference_and_trigger_seconds": 0.006547000026330352,
+        "scan_compute_seconds": 10.098597299947869,
+        "tier1_measured_seconds": 0.9606048999703489,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 7,
+        "candidate_count": 8,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 8,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 1.0
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 2,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            2
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 137,
+      "submission_id": "92edf549af560a4516b73dc5d13ecc4e4dc6ddc9099084e6790716a86480575b"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.3702940046787262,
+        "lambda_max": 0.3125,
+        "lambda_mean": 0.15117187798023224,
+        "lambda_positive_rate": 0.9125000238418579,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 365,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.5876491069793701,
+        "traitor_ids": [
+          3
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.003515800053719431,
+        "ranking_seconds": 7.290003122761846e-05,
+        "reference_and_trigger_seconds": 0.007685599965043366,
+        "scan_compute_seconds": 10.09486370004015,
+        "tier1_measured_seconds": 0.971073399996385,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 5,
+        "candidate_count": 6,
+        "candidate_fpr": 0.7142857142857143,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.16666666666666666,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 6,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 0.75
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 3,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.16666666666666663,
+          "random_expected_hits": 0.16666666666666666,
+          "random_expected_recall": 0.16666666666666666,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.16666666666666663,
+          "random_expected_hits": 0.16666666666666666,
+          "random_expected_recall": 0.16666666666666666,
+          "selected_count": 1,
+          "selected_ids": [
+            3
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 139,
+      "submission_id": "1c4d937f5840d9f5321fbcec0a2eafdd6eb46e795ab519d0053bf9ea41fa9d2f"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.515254020690918,
+        "lambda_max": 0.3125,
+        "lambda_mean": 0.21035155653953552,
+        "lambda_positive_rate": 0.9574999809265137,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 383,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.7423592209815979,
+        "traitor_ids": [
+          4
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0033441000268794596,
+        "ranking_seconds": 7.239996921271086e-05,
+        "reference_and_trigger_seconds": 0.007555999967735261,
+        "scan_compute_seconds": 10.047781499975827,
+        "tier1_measured_seconds": 1.1766675999970175,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 3,
+        "candidate_count": 3,
+        "candidate_fpr": 0.42857142857142855,
+        "candidate_malicious": 0,
+        "candidate_precision": 0.0,
+        "candidate_recall": 0.0,
+        "eligible_candidate_count": 3,
+        "eligible_malicious_count": 0,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 0.375
+      },
+      "hits": {
+        "A": 0,
+        "B": 0
+      },
+      "malicious_id": 4,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            5
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 149,
+      "submission_id": "87bcb584ed387bd5a1d7b1f0cdb2db13b7da834329ca7153552e4a26fd2c63ab"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.3722076714038849,
+        "lambda_max": 0.3125,
+        "lambda_mean": 0.15195313096046448,
+        "lambda_positive_rate": 0.9975000023841858,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 399,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.5484433770179749,
+        "traitor_ids": [
+          5
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0024953000247478485,
+        "ranking_seconds": 0.0001194999786093831,
+        "reference_and_trigger_seconds": 0.00670420000096783,
+        "scan_compute_seconds": 10.141855599998962,
+        "tier1_measured_seconds": 0.9978313000174239,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 5,
+        "candidate_count": 5,
+        "candidate_fpr": 0.7142857142857143,
+        "candidate_malicious": 0,
+        "candidate_precision": 0.0,
+        "candidate_recall": 0.0,
+        "eligible_candidate_count": 5,
+        "eligible_malicious_count": 0,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 0.625
+      },
+      "hits": {
+        "A": 0,
+        "B": 0
+      },
+      "malicious_id": 5,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            3
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 151,
+      "submission_id": "a7573c12be1f60d4ae64f22ac763165324276fd2f3137b3fd0e0a0dba28c98fb"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.20763254165649414,
+        "lambda_max": 0.234375,
+        "lambda_mean": 0.08476562798023224,
+        "lambda_positive_rate": 0.8550000190734863,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 342,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.3353818655014038,
+        "traitor_ids": [
+          6
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0033500000135973096,
+        "ranking_seconds": 8.219998562708497e-05,
+        "reference_and_trigger_seconds": 0.0065521999495103955,
+        "scan_compute_seconds": 10.139537299983203,
+        "tier1_measured_seconds": 0.9902735999785364,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 7,
+        "candidate_count": 8,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 8,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 1.0
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 6,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            3
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            6
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 157,
+      "submission_id": "20ae8a1139439e9a722db160990c01b46bdbd97abf2159304037a849c3633b86"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.3363264501094818,
+        "lambda_max": 0.3125,
+        "lambda_mean": 0.13730469346046448,
+        "lambda_positive_rate": 0.949999988079071,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 380,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.48973751068115234,
+        "traitor_ids": [
+          7
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.002570000011473894,
+        "ranking_seconds": 8.700002217665315e-05,
+        "reference_and_trigger_seconds": 0.006284900009632111,
+        "scan_compute_seconds": 10.315023900009692,
+        "tier1_measured_seconds": 0.9971131999627687,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 7,
+        "candidate_count": 8,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 8,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 1.0
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 7,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            7
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 163,
+      "submission_id": "3ee018453312c41d8efb797a386de3ba67adead1d055bc76a3c3cb6752c26ef2"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.23920802772045135,
+        "lambda_max": 0.234375,
+        "lambda_mean": 0.09765625,
+        "lambda_positive_rate": 0.8199999928474426,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 328,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.32827091217041016,
+        "traitor_ids": [
+          0
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.002778499969281256,
+        "ranking_seconds": 7.670000195503235e-05,
+        "reference_and_trigger_seconds": 0.007167199975810945,
+        "scan_compute_seconds": 10.288755499990657,
+        "tier1_measured_seconds": 0.9762970000156201,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 7,
+        "candidate_count": 8,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 8,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 1.0
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 0,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            4
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 167,
+      "submission_id": "085c06dadd5bc08d2545d063b243834d8dfd832ff566061b777852441269b93c"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.3243660628795624,
+        "lambda_max": 0.234375,
+        "lambda_mean": 0.13242188096046448,
+        "lambda_positive_rate": 0.9775000214576721,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 391,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.4829532504081726,
+        "traitor_ids": [
+          1
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0033588999649509788,
+        "ranking_seconds": 7.700000423938036e-05,
+        "reference_and_trigger_seconds": 0.00582109997048974,
+        "scan_compute_seconds": 10.478883899981156,
+        "tier1_measured_seconds": 0.9514017999754287,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 4,
+        "candidate_count": 4,
+        "candidate_fpr": 0.5714285714285714,
+        "candidate_malicious": 0,
+        "candidate_precision": 0.0,
+        "candidate_recall": 0.0,
+        "eligible_candidate_count": 4,
+        "eligible_malicious_count": 0,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 0.5
+      },
+      "hits": {
+        "A": 0,
+        "B": 0
+      },
+      "malicious_id": 1,
+      "original_detection": {
+        "FN": 1,
+        "FP": 2,
+        "TN": 5,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            5
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 173,
+      "submission_id": "15eca02ec21bc277b876aab0bfe7f79c07f52ba8903903f98aa1c9ba5b588ad9"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.4224413335323334,
+        "lambda_max": 0.3125,
+        "lambda_mean": 0.17246094346046448,
+        "lambda_positive_rate": 0.9449999928474426,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 378,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.5850974321365356,
+        "traitor_ids": [
+          2
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0026119000394828618,
+        "ranking_seconds": 7.860001642256975e-05,
+        "reference_and_trigger_seconds": 0.006984799983911216,
+        "scan_compute_seconds": 10.292146599967964,
+        "tier1_measured_seconds": 1.0061838999972679,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 7,
+        "candidate_count": 8,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 8,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 1.0
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 2,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            5
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            2
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 179,
+      "submission_id": "a40dd505090e56a9f6bb96b3cc34f15e51c45b8e2f4b06433c399255dceffe18"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.1851470172405243,
+        "lambda_max": 0.15625,
+        "lambda_mean": 0.07558593899011612,
+        "lambda_positive_rate": 0.8999999761581421,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 360,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.3515423536300659,
+        "traitor_ids": [
+          3
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0024000999983400106,
+        "ranking_seconds": 8.060003165155649e-05,
+        "reference_and_trigger_seconds": 0.006631399970501661,
+        "scan_compute_seconds": 10.342531500034966,
+        "tier1_measured_seconds": 0.987913999997545,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 7,
+        "candidate_count": 8,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 8,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 1.0
+      },
+      "hits": {
+        "A": 0,
+        "B": 0
+      },
+      "malicious_id": 3,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            4
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            7
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 181,
+      "submission_id": "a7443f42bc1b6407b5d1410caea5448ca622f0d618196f886233b9d4b21be110"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.6760017275810242,
+        "lambda_max": 0.46875,
+        "lambda_mean": 0.2759765684604645,
+        "lambda_positive_rate": 0.9700000286102295,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 388,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.8910515308380127,
+        "traitor_ids": [
+          4
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.003041999996639788,
+        "ranking_seconds": 0.000112400040961802,
+        "reference_and_trigger_seconds": 0.006321099994238466,
+        "scan_compute_seconds": 10.363365100056399,
+        "tier1_measured_seconds": 1.0056365000200458,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 5,
+        "candidate_count": 6,
+        "candidate_fpr": 0.7142857142857143,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.16666666666666666,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 6,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 0.75
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 4,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.16666666666666663,
+          "random_expected_hits": 0.16666666666666666,
+          "random_expected_recall": 0.16666666666666666,
+          "selected_count": 1,
+          "selected_ids": [
+            3
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.16666666666666663,
+          "random_expected_hits": 0.16666666666666666,
+          "random_expected_recall": 0.16666666666666666,
+          "selected_count": 1,
+          "selected_ids": [
+            4
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 191,
+      "submission_id": "fa1aa150b7b93c1609fbcb5e8b42352941bb1f761aff2ebe76eb188b7688cd13"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.49611735343933105,
+        "lambda_max": 0.390625,
+        "lambda_mean": 0.20253905653953552,
+        "lambda_positive_rate": 0.949999988079071,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 380,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.854819655418396,
+        "traitor_ids": [
+          5
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0025411000242456794,
+        "ranking_seconds": 9.019998833537102e-05,
+        "reference_and_trigger_seconds": 0.006209900020621717,
+        "scan_compute_seconds": 10.272340800031088,
+        "tier1_measured_seconds": 0.9845556999789551,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 7,
+        "candidate_count": 8,
+        "candidate_fpr": 1.0,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.125,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 8,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 1.0
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 5,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.125,
+          "random_expected_hits": 0.125,
+          "random_expected_recall": 0.125,
+          "selected_count": 1,
+          "selected_ids": [
+            5
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 193,
+      "submission_id": "e7f3176029425159026888687f6c95d63628ca11ae9b4e4fff450e854ae63b15"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.9099472165107727,
+        "lambda_max": 0.546875,
+        "lambda_mean": 0.3714843690395355,
+        "lambda_positive_rate": 1.0,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 400,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 1.1882282495498657,
+        "traitor_ids": [
+          6
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0028587999986484647,
+        "ranking_seconds": 0.00012699997751042247,
+        "reference_and_trigger_seconds": 0.00665980001213029,
+        "scan_compute_seconds": 10.082686299982015,
+        "tier1_measured_seconds": 0.9829628999577835,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 5,
+        "candidate_count": 6,
+        "candidate_fpr": 0.7142857142857143,
+        "candidate_malicious": 1,
+        "candidate_precision": 0.16666666666666666,
+        "candidate_recall": 1.0,
+        "eligible_candidate_count": 6,
+        "eligible_malicious_count": 1,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 0.75
+      },
+      "hits": {
+        "A": 0,
+        "B": 1
+      },
+      "malicious_id": 6,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.16666666666666663,
+          "random_expected_hits": 0.16666666666666666,
+          "random_expected_recall": 0.16666666666666666,
+          "selected_count": 1,
+          "selected_ids": [
+            0
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 1,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 1.0,
+          "benign_audit_burden": 0.0,
+          "benign_population": 7,
+          "benign_selected": 0,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 1,
+          "oracle_max_hits": 1,
+          "oracle_upper_recall": 1.0,
+          "precision": 1.0,
+          "random_expected_any_hit": 0.16666666666666663,
+          "random_expected_hits": 0.16666666666666666,
+          "random_expected_recall": 0.16666666666666666,
+          "selected_count": 1,
+          "selected_ids": [
+            6
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 197,
+      "submission_id": "ce68d12f86017412be30d16ccdf058657cfa5cab039904aab06561274f253942"
+    },
+    {
+      "attack_stats": {
+        "attack_norm_mean": 0.256430983543396,
+        "lambda_max": 0.234375,
+        "lambda_mean": 0.10468749701976776,
+        "lambda_positive_rate": 0.8675000071525574,
+        "lambda_valid_count": 400,
+        "nonzero_lambda_count": 347,
+        "radius_multiplier": 1.5,
+        "submitted_vs_network_max_abs": 0.4886043071746826,
+        "traitor_ids": [
+          7
+        ]
+      },
+      "cost": {
+        "hdbscan_seconds": 0.0026892999885603786,
+        "ranking_seconds": 7.71000050008297e-05,
+        "reference_and_trigger_seconds": 0.006755299982614815,
+        "scan_compute_seconds": 10.32625400001416,
+        "tier1_measured_seconds": 0.9952187000308186,
+        "unique_targets_completed": 2
+      },
+      "generation": {
+        "benign_population": 7,
+        "candidate_benign": 5,
+        "candidate_count": 5,
+        "candidate_fpr": 0.7142857142857143,
+        "candidate_malicious": 0,
+        "candidate_precision": 0.0,
+        "candidate_recall": 0.0,
+        "eligible_candidate_count": 5,
+        "eligible_malicious_count": 0,
+        "malicious_population": 1,
+        "population": 8,
+        "trigger_rate": 0.625
+      },
+      "hits": {
+        "A": 0,
+        "B": 0
+      },
+      "malicious_id": 7,
+      "original_detection": {
+        "FN": 1,
+        "FP": 0,
+        "TN": 7,
+        "TP": 0
+      },
+      "ranking": {
+        "A": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            2
+          ],
+          "strategy": "A"
+        },
+        "B": {
+          "any_hit": 0,
+          "audit_reduction": 0.875,
+          "auditable_population": 8,
+          "audited_malicious_recall": 0.0,
+          "benign_audit_burden": 0.14285714285714285,
+          "benign_population": 7,
+          "benign_selected": 1,
+          "budget": 1,
+          "malicious_population": 1,
+          "malicious_selected": 0,
+          "oracle_max_hits": 0,
+          "oracle_upper_recall": 0.0,
+          "precision": 0.0,
+          "random_expected_any_hit": 0.0,
+          "random_expected_hits": 0.0,
+          "random_expected_recall": 0.0,
+          "selected_count": 1,
+          "selected_ids": [
+            6
+          ],
+          "strategy": "B"
+        }
+      },
+      "seed": 199,
+      "submission_id": "5ab94606a5e8c679b91f8d695a793568db2c4efb29330ecd1fda272d8a62d42d"
+    }
+  ],
+  "smoke_historical_regression_passed": null
+}

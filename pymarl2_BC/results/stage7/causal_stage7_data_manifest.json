@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "experiment_commit_sha": "c35686ee19e268d89c6f738b191dbb7113d8951a",
+  "stage6_base_commit": "a38209d421921aa8d3a9fb3b117aab770fc50672",
+  "training_seeds": [
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ],
+  "malicious_agent_mapping": {
+    "127": 0,
+    "131": 1,
+    "137": 2,
+    "139": 3,
+    "149": 4,
+    "151": 5,
+    "157": 6,
+    "163": 7,
+    "167": 0,
+    "173": 1,
+    "179": 2,
+    "181": 3,
+    "191": 4,
+    "193": 5,
+    "197": 6,
+    "199": 7
+  },
+  "protocol_hash": "99a0edcdb00f7617c8d814c864f0dfc03612fecbee596874b5adbe315eb32783",
+  "artifacts": [
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/causal_stage7_protocol.json",
+      "github_path": "pymarl2_BC/results/stage7/causal_stage7_protocol.json",
+      "bytes": 9962,
+      "sha256": "99a0edcdb00f7617c8d814c864f0dfc03612fecbee596874b5adbe315eb32783"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/causal_stage7_submission_events.json",
+      "github_path": "pymarl2_BC/results/stage7/causal_stage7_submission_events.json",
+      "bytes": 261531,
+      "sha256": "03ee3eea1dbcbf287f11580fcfb024d56502738e0a614f9a971a336e689732c5"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/causal_stage7_candidate_ranking.csv",
+      "github_path": "pymarl2_BC/results/stage7/causal_stage7_candidate_ranking.csv",
+      "bytes": 73154,
+      "sha256": "34754fa41064c225ff10fed955617f429010aed77d98dd3108c54efef60f9c14"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/causal_stage7_strategy_comparison.csv",
+      "github_path": "pymarl2_BC/results/stage7/causal_stage7_strategy_comparison.csv",
+      "bytes": 7994,
+      "sha256": "e89053844ad492696030261f05d511830889993171c439fcf5a3d26188fe19c2"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/causal_stage7_tier1_evidence.json",
+      "github_path": "pymarl2_BC/results/stage7/causal_stage7_tier1_evidence.json",
+      "bytes": 100589,
+      "sha256": "a95b60136240b3dfc07cf5b31b9743be91334636cb74f08d7e922637a1025173"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/causal_stage7_summary.json",
+      "github_path": "pymarl2_BC/results/stage7/causal_stage7_summary.json",
+      "bytes": 69655,
+      "sha256": "788700bc4c31fe85286c8ac0b3f34ab54c399a6ee38b88ca89959368f6432377"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/figures/causal_stage7_01_hits.png",
+      "github_path": "pymarl2_BC/results/stage7/figures/causal_stage7_01_hits.png",
+      "bytes": 24820,
+      "sha256": "cabf4dd3d4a8fb0e615d4f349a1d18499f5e88f5ece1c5e162eab7a9c4d729ed"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/figures/causal_stage7_02_seed_matrix.png",
+      "github_path": "pymarl2_BC/results/stage7/figures/causal_stage7_02_seed_matrix.png",
+      "bytes": 47441,
+      "sha256": "c0421868a92182e156895d143931a6bc0555da18a44ae01bb1e34686600ce98d"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/figures/causal_stage7_03_agent_generalization.png",
+      "github_path": "pymarl2_BC/results/stage7/figures/causal_stage7_03_agent_generalization.png",
+      "bytes": 25665,
+      "sha256": "9799830e55adb1ccaad5d590a558c6f85bb27fdf5a9f223dc8de29e5f09bdc82"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/figures/causal_stage7_04_coverage.png",
+      "github_path": "pymarl2_BC/results/stage7/figures/causal_stage7_04_coverage.png",
+      "bytes": 41211,
+      "sha256": "9e674642f7d1b132ded9ecb4159eb1f3df371ced107494530557cb4872643e3d"
+    },
+    {
+      "original_path": "local-runs/stage7-ranking-generalization-20261124/figures/causal_stage7_05_cost.png",
+      "github_path": "pymarl2_BC/results/stage7/figures/causal_stage7_05_cost.png",
+      "bytes": 78912,
+      "sha256": "231d9cc10927d62f7a0e0f32d16c19528ab1f242d0c3e52f22f415caced7ee74"
+    }
+  ]
+}

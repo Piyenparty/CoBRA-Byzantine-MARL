@@ -2,6 +2,11 @@
 __MACOSX/
 __pycache__/
 *.png
+!/results/stage7/figures/causal_stage7_01_hits.png
+!/results/stage7/figures/causal_stage7_02_seed_matrix.png
+!/results/stage7/figures/causal_stage7_03_agent_generalization.png
+!/results/stage7/figures/causal_stage7_04_coverage.png
+!/results/stage7/figures/causal_stage7_05_cost.png
 !/results/causal_probe_stage[234]_figures/*.png
 *.zip
 .DS_Store

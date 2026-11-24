@@ -92,3 +92,15 @@ id_ed25519*
 /pymarl2_BC/results/stage6/figures/*
 !/pymarl2_BC/results/stage6/figures/causal_stage6_cost_effect.png
 !/pymarl2_BC/results/stage6/figures/causal_stage6_hits.png
+
+!/pymarl2_BC/results/stage7/
+/pymarl2_BC/results/stage7/*
+!/pymarl2_BC/results/stage7/causal_stage7_protocol.json
+!/pymarl2_BC/results/stage7/causal_stage7_submission_events.json
+!/pymarl2_BC/results/stage7/causal_stage7_candidate_ranking.csv
+!/pymarl2_BC/results/stage7/causal_stage7_strategy_comparison.csv
+!/pymarl2_BC/results/stage7/causal_stage7_tier1_evidence.json
+!/pymarl2_BC/results/stage7/causal_stage7_summary.json
+!/pymarl2_BC/results/stage7/causal_stage7_data_manifest.json
+!/pymarl2_BC/results/stage7/figures/
+/pymarl2_BC/results/stage7/figures/*
