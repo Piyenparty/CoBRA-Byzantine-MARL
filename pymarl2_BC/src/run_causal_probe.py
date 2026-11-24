@@ -54,6 +54,9 @@ def prepare(options, seed):
     config.update(use_cuda=False, device="cpu", runner="episode",
                   batch_size_run=1, test_nepisode=options.eval_episodes)
     args = SimpleNamespace(**config)
+    probe_agent_id = getattr(options, "causal_probe_traitor_id", None)
+    if probe_agent_id is not None:
+        args.causal_probe_traitor_id = probe_agent_id
     logger = ProbeLogger()
     runner = EpisodeRunner(args, logger)
     info = runner.get_env_info()

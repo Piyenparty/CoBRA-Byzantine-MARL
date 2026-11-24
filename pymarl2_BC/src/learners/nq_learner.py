@@ -26,6 +26,14 @@ from attacks.baselines import apply_baseline_attack
 POISON_RADIUS_C = 1.5
 
 
+def _attack_agent_ids(causal_offline, probe_agent_id, n_agents):
+    if not causal_offline or probe_agent_id is None:
+        return [1]
+    if type(probe_agent_id) is not int or not 0 <= probe_agent_id < min(n_agents, 8):
+        raise ValueError("Offline probe agent ID must be an integer in the supported range 0–7")
+    return [probe_agent_id]
+
+
 class NQLearner:
     def __init__(self, mac, scheme, logger, args, *, causal_offline=False):
         # ... 原本的初始化程式碼 ...
@@ -118,7 +126,9 @@ class NQLearner:
         # ======================================================================
         # 可選: "none", "naive_magnitude", "normalized", "advanced" "baseline"
         attack_mode = "advanced"
-        traitor_ids = [1]  # 壞人 IDs
+        traitor_ids = _attack_agent_ids(
+            self.causal_offline, getattr(self.args, "causal_probe_traitor_id", None), n_agents
+        )
         ENABLE_BLOCKCHAIN_DEFENSE = True  # True = 啟用區塊鏈防禦; False = 純攻擊/無防禦（僅記錄）
         
         if self.causal_offline:
