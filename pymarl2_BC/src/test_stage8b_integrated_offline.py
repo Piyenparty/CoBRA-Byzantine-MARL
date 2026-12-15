@@ -29,6 +29,32 @@ class Stage8BIntegratedOfflineTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'overlap'):
                 freeze(opts)
 
+    def test_pilot_rejects_modified_seed_manifest_after_freeze(self):
+        with TemporaryDirectory() as d:
+            root = Path(d)
+            manifest = root / 'reviewed.json'
+            manifest.write_text(json.dumps({
+                'verified_all_stage1_to_stage7': True,
+                'reviewed_sources': ['mock-only'],
+                'used_training_seeds': [127],
+            }))
+            opts = SimpleNamespace(used_seeds_file=manifest, mapping=['301:1', '302:2'],
+                                   output_dir=root / 'frozen')
+            def git(*args):
+                if args == ('status', '--porcelain'): return ''
+                if args == ('branch', '--show-current'): return 'research/stage8-candidate-coverage'
+                if args == ('rev-parse', 'HEAD'): return 'mock-sha-not-real'
+                raise AssertionError(args)
+            with patch('run_stage8b_integrated._git', side_effect=git), \
+                 patch('run_stage8b_integrated._source_hashes', return_value={'mock': 'hash'}):
+                freeze(opts)
+                manifest.write_text(json.dumps({'verified_all_stage1_to_stage7': True,
+                                                'reviewed_sources': ['modified'],
+                                                'used_training_seeds': [127]}))
+                with self.assertRaisesRegex(ValueError, 'manifest missing or changed'):
+                    pilot(SimpleNamespace(frozen_protocol=opts.output_dir / 'stage8b_frozen_protocol.json',
+                                          output_dir=root / 'pilot'))
+
     def test_smoke_label_boundary_is_observed_identity(self):
         e = sample_event()
         e['submitted_q'] = {'sha256': 'ab'*32}
