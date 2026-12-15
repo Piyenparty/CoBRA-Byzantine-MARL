@@ -1,0 +1,15 @@
+[DIAG [Causal]] n_agents=8, shape=(8, 2400)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/cluster/_hdbscan/hdbscan.py:722: FutureWarning: The default value of `copy` will change from False to True in 1.10. Explicitly set a value for `copy` to silence this warning.
+  warn(
+[DEBUG [Causal]] labels=[0, 1, 0, 1, 1, 0, 1, 1], noise=[], clusters=[np.int64(0), np.int64(1)]
+[DEBUG [Causal]] mean_safe_dist=7.211308, tau_comp=2.163392, tau_dev=9.0871
+[DEBUG [Causal]] cluster 0: members=[0, 2, 5], max_inner=7.5719(tau=2.1634), dev=10.0761(tau=9.0871), tight=False, deviant=True
+[DEBUG [Causal]] cluster 1: size=5 > max(3) → 放行
+[RESULT [Causal]] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.16)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Mixer Size: 
+249.345K
+Closing Multi-Agent Navigation
+Stage 5 seed 67: selected [0] / []
+Real short capture smoke PASS de574dbb06a4fbacae26cf702bd4f767a353300e3f31ad4959a8948d2cf28b2a

@@ -1,0 +1,145 @@
+{
+  "hdbscan_diagnostics": {
+    "accepted": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "agent_decisions": [
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted"
+    ],
+    "cluster_size_threshold": 3,
+    "clusters": [
+      {
+        "accepted_agent_ids": [
+          0,
+          2,
+          5
+        ],
+        "agent_ids": [
+          0,
+          2,
+          5
+        ],
+        "compactness_score": 7.571921861791449,
+        "deviation_score": 10.076113077701525,
+        "is_compact": false,
+        "is_deviant": true,
+        "label": 0,
+        "reason": "not_compact",
+        "size": 3
+      },
+      {
+        "accepted_agent_ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "agent_ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "compactness_score": 9.888888520786013,
+        "deviation_score": 4.987050720649032,
+        "label": 1,
+        "reason": "size_above_threshold",
+        "size": 5
+      }
+    ],
+    "compactness_threshold": 2.1633924775525326,
+    "deviation_threshold": 9.08712325422256,
+    "fallback_accepted_agent_id": null,
+    "labels": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "mean_safe_dist": 7.211308258508443,
+    "noise_agent_ids": [],
+    "rejected": [],
+    "safe_reference_ids": [
+      1,
+      3,
+      4,
+      6,
+      7
+    ]
+  },
+  "malicious_agent_id": 0,
+  "original_decision_hash": "a416b4d72c48f7bd4f8c541621a19668f376301e1429591f6c2f71880d66abd8",
+  "scan_and_planning_wall_seconds": 10.899339073000021,
+  "seed": 67,
+  "selected": {
+    "S0": {
+      "1": [
+        3
+      ],
+      "2": [
+        3,
+        0
+      ]
+    },
+    "S1": {
+      "1": [
+        3
+      ],
+      "2": [
+        3,
+        0
+      ]
+    },
+    "S2_e1": {
+      "1": [
+        3
+      ],
+      "2": [
+        3,
+        0
+      ]
+    },
+    "S2_e2": {
+      "1": [
+        3
+      ],
+      "2": [
+        3,
+        0
+      ]
+    },
+    "S3": {
+      "1": [
+        4
+      ],
+      "2": [
+        4,
+        0
+      ]
+    }
+  },
+  "smoke_not_scored": true,
+  "status": "PASS",
+  "submission_id": "de574dbb06a4fbacae26cf702bd4f767a353300e3f31ad4959a8948d2cf28b2a",
+  "submitted_q_hash": "de574dbb06a4fbacae26cf702bd4f767a353300e3f31ad4959a8948d2cf28b2a"
+}

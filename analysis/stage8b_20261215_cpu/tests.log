@@ -1,0 +1,68 @@
+test_development_reproduction_budget_and_label_isolation (test_causal_stage5.ShadowTests.test_development_reproduction_budget_and_label_isolation) ... ok
+test_hash_is_stable_and_detects_change (test_causal_stage5.ShadowTests.test_hash_is_stable_and_detects_change) ... ok
+test_reference_preserves_all_accepted_and_fails_closed (test_causal_stage5.ShadowTests.test_reference_preserves_all_accepted_and_fails_closed) ... ok
+test_shadow_invariance (test_causal_stage5.ShadowTests.test_shadow_invariance) ... [DIAG] n_agents=8, shape=(8, 12)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/cluster/_hdbscan/hdbscan.py:722: FutureWarning: The default value of `copy` will change from False to True in 1.10. Explicitly set a value for `copy` to silence this warning.
+  warn(
+[DEBUG] labels=[1, 0, 2, 2, 2, 0, 1, 0], noise=[], clusters=[np.int64(0), np.int64(1), np.int64(2)]
+[DEBUG] mean_safe_dist=5.129244, tau_comp=1.538773, tau_dev=2.5646
+[DEBUG] cluster 0: members=[1, 5, 7], max_inner=5.7658(tau=1.5388), dev=5.0286(tau=2.5646), tight=False, deviant=True
+[DEBUG] cluster 1: members=[0, 6], max_inner=5.1292(tau=1.5388), dev=2.5646(tau=2.5646), tight=False, deviant=False
+[DEBUG] cluster 2: members=[2, 3, 4], max_inner=4.6481(tau=1.5388), dev=5.4250(tau=2.5646), tight=False, deviant=True
+[RESULT] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+[DIAG] n_agents=8, shape=(8, 12)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/cluster/_hdbscan/hdbscan.py:722: FutureWarning: The default value of `copy` will change from False to True in 1.10. Explicitly set a value for `copy` to silence this warning.
+  warn(
+[DEBUG] labels=[1, 0, 2, 2, 2, 0, 1, 0], noise=[], clusters=[np.int64(0), np.int64(1), np.int64(2)]
+[DEBUG] mean_safe_dist=5.129244, tau_comp=1.538773, tau_dev=2.5646
+[DEBUG] cluster 0: members=[1, 5, 7], max_inner=5.7658(tau=1.5388), dev=5.0286(tau=2.5646), tight=False, deviant=True
+[DEBUG] cluster 1: members=[0, 6], max_inner=5.1292(tau=1.5388), dev=2.5646(tau=2.5646), tight=False, deviant=False
+[DEBUG] cluster 2: members=[2, 3, 4], max_inner=4.6481(tau=1.5388), dev=5.4250(tau=2.5646), tight=False, deviant=True
+[RESULT] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+ok
+test_strict_thresholds_and_priority (test_causal_stage5.ShadowTests.test_strict_thresholds_and_priority) ... ok
+test_submission_capture_stops_at_hook (test_causal_stage5.ShadowTests.test_submission_capture_stops_at_hook) ... ok
+test_distance_primary_and_id_only_exact_tie (test_causal_stage6.RankingTest.test_distance_primary_and_id_only_exact_tie) ... ok
+test_hash_and_exclusive_writes (test_causal_stage6.RankingTest.test_hash_and_exclusive_writes) ... ok
+test_invalid_distance_reference_and_empty (test_causal_stage6.RankingTest.test_invalid_distance_reference_and_empty) ... ok
+test_reproduce_original_stage5_and_prefixes (test_causal_stage6.RankingTest.test_reproduce_original_stage5_and_prefixes) ... ok
+test_tier0_independence_and_rng_isolation (test_causal_stage6.RankingTest.test_tier0_independence_and_rng_isolation) ... ok
+test_uniform_random_expectation_and_oracle_ceiling (test_causal_stage6.RankingTest.test_uniform_random_expectation_and_oracle_ceiling) ... ok
+test_union_once_and_reference_leave_one_out (test_causal_stage6.RankingTest.test_union_once_and_reference_leave_one_out) ... ok
+test_attack_id_default_offline_online_and_validation (test_causal_stage7.Stage7Test.test_attack_id_default_offline_online_and_validation) ... ok
+test_existing_run_directory_is_never_overwritten (test_causal_stage7.Stage7Test.test_existing_run_directory_is_never_overwritten) ... ok
+test_ineligible_empty_and_denominators (test_causal_stage7.Stage7Test.test_ineligible_empty_and_denominators) ... ok
+test_ranking_preserved_and_truth_independent (test_causal_stage7.Stage7Test.test_ranking_preserved_and_truth_independent) ... ok
+test_budget_unique_monotone_expansion (test_causal_stage8.Stage8UnitTests.test_budget_unique_monotone_expansion) ... ok
+test_deterministic_with_stable_tiebreak (test_causal_stage8.Stage8UnitTests.test_deterministic_with_stable_tiebreak) ... ok
+test_empty_pool (test_causal_stage8.Stage8UnitTests.test_empty_pool) ... ok
+test_no_oracle_leakage_and_no_mutation (test_causal_stage8.Stage8UnitTests.test_no_oracle_leakage_and_no_mutation) ... ok
+test_refuse_existing_output (test_causal_stage8.Stage8UnitTests.test_refuse_existing_output) ... ok
+test_retrospective_output (test_causal_stage8.Stage8UnitTests.test_retrospective_output) ... ok
+test_stage7_baseline_preserved (test_causal_stage8.Stage8UnitTests.test_stage7_baseline_preserved) ... ok
+test_unavailable_nan_inf_excluded (test_causal_stage8.Stage8UnitTests.test_unavailable_nan_inf_excluded) ... ok
+test_event_key_unique_requires_submission (test_causal_stage8b.Stage8BUnitTests.test_event_key_unique_requires_submission) ... ok
+test_multiple_events_seed_clustered_not_independent (test_causal_stage8b.Stage8BUnitTests.test_multiple_events_seed_clustered_not_independent) ... ok
+test_multiple_submissions_require_event_specific_truth (test_causal_stage8b.Stage8BUnitTests.test_multiple_submissions_require_event_specific_truth) ... ok
+test_no_ground_truth_leakage_under_label_perturbation (test_causal_stage8b.Stage8BUnitTests.test_no_ground_truth_leakage_under_label_perturbation) ... ok
+test_provenance_blob_sha_formula (test_causal_stage8b.Stage8BUnitTests.test_provenance_blob_sha_formula) ... ok
+test_reject_seed_collisions_and_unreviewed_manifests (test_causal_stage8b.Stage8BUnitTests.test_reject_seed_collisions_and_unreviewed_manifests) ... ok
+test_retrospective_manifest_and_no_overwrite (test_causal_stage8b.Stage8BUnitTests.test_retrospective_manifest_and_no_overwrite) ... ok
+test_seed_paired_results_known_history (test_causal_stage8b.Stage8BUnitTests.test_seed_paired_results_known_history) ... ok
+test_freeze_refuses_collision (test_causal_stage8b_pilot_mock.Stage8BMockPilotTest.test_freeze_refuses_collision) ... ok
+test_mock_pilot_capture_no_tier1 (test_causal_stage8b_pilot_mock.Stage8BMockPilotTest.test_mock_pilot_capture_no_tier1) ... ok
+test_freeze_rejects_training_seed_collision (test_stage8b_integrated_offline.Stage8BIntegratedOfflineTest.test_freeze_rejects_training_seed_collision) ... ok
+test_full_runner_mock_workflow_not_real_qmix (test_stage8b_integrated_offline.Stage8BIntegratedOfflineTest.test_full_runner_mock_workflow_not_real_qmix) ... ok
+test_pilot_rejects_modified_seed_manifest_after_freeze (test_stage8b_integrated_offline.Stage8BIntegratedOfflineTest.test_pilot_rejects_modified_seed_manifest_after_freeze) ... ok
+test_smoke_label_boundary_is_observed_identity (test_stage8b_integrated_offline.Stage8BIntegratedOfflineTest.test_smoke_label_boundary_is_observed_identity) ... ok
+test_unreviewed_seed_manifest_must_block (test_stage8b_integrated_offline.Stage8BIntegratedOfflineTest.test_unreviewed_seed_manifest_must_block) ... ok
+test_empty_eligibility_and_zero_division (test_stage8b_integration_partial.PartialIntegrationTests.test_empty_eligibility_and_zero_division) ... ok
+test_expansion_recovers_untriggered (test_stage8b_integration_partial.PartialIntegrationTests.test_expansion_recovers_untriggered) ... ok
+test_multiple_submissions_one_training_seed (test_stage8b_integration_partial.PartialIntegrationTests.test_multiple_submissions_one_training_seed) ... ok
+test_oracle_changes_do_not_affect_plan (test_stage8b_integration_partial.PartialIntegrationTests.test_oracle_changes_do_not_affect_plan) ... ok
+test_s0_matches_stored_baseline (test_stage8b_integration_partial.PartialIntegrationTests.test_s0_matches_stored_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.055s
+
+OK

@@ -1,0 +1,8 @@
+{
+ "verified_all_stage1_to_stage7":false,
+ "reason":"No access to Windows/WSL local runs or unpushed history. Not a freeze manifest.",
+ "training_seeds_by_stage":{"1":[11,23,37],"2":[23],"3":[41,53],"4":[67,79],"5":[97,101,103],"6":[107,109,113],"7":[127,131,137,139,149,151,157,163,167,173,179,181,191,193,197,199]},
+ "reused_smoke_or_development":[67,79,107],
+ "stage8b_smoke":[67],
+ "new_pilot":[]
+}
