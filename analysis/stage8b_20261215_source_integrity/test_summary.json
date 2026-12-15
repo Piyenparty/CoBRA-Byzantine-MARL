@@ -1,0 +1,36 @@
+{
+  "schema": "stage8b-frozen-source-guard-test-summary-v1",
+  "created_on": "2026-12-15",
+  "base_branch": "research/stage8-candidate-coverage",
+  "source_base_commit": "3452c7b2edb72c5ecf2fd8fd71984721546fb8de",
+  "tested_runner_git_blob": "bd16bb2bb9c20c922dde9190a41f0396fca4405e",
+  "tested_new_unit_test_git_blob": "24896cef5b9284eed7bbc63503a2742ec119be0f",
+  "runner_test_command": "PYTHONPATH=pymarl2_BC/src python -m unittest -v test_causal_stage8 test_causal_stage8b test_causal_stage8b_pilot_mock test_stage8b_integration_partial test_stage8b_integrated_offline test_stage8b_frozen_source_guard",
+  "runtime": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0"
+  },
+  "tests_run": 33,
+  "tests_passed": 33,
+  "tests_failed": 0,
+  "test_modules": {
+    "test_causal_stage8": 8,
+    "test_causal_stage8b": 8,
+    "test_causal_stage8b_pilot_mock": 2,
+    "test_stage8b_integration_partial": 5,
+    "test_stage8b_integrated_offline": 5,
+    "test_stage8b_frozen_source_guard": 5
+  },
+  "original_full_test_log_sha256": "466aebf8ee86a1a8905fe54b9fc3f3e34c464e5e3d89d98bcef3d905744f20ec",
+  "original_full_test_log_saved_in_execution_container": "/mnt/data/stage8b_work/test_logs/stage8b_publishable_frozen_guard_20261215.log",
+  "test_kind": "isolated python unit tests and synthetic mock pilot; NOT real full-repository regression",
+  "historical_other_environment_tests": "45/45 reported in separate 2026-12-15 CPU evidence, not repeated",
+  "real_qmix_smoke_this_turn": false,
+  "complete_original_bridge_filter_equivalence_checked": false,
+  "historical_seed_audit_complete": false,
+  "real_new_training_seed_pilot_count": 0,
+  "study_stage8b_validation": "PARTIAL / NOT PASSED",
+  "note": "Mock test output 2/2 is not evidence of independent QMIX capture or new training seeds."
+}
