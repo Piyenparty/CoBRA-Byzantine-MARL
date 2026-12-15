@@ -10,6 +10,7 @@ import argparse
 import csv
 import hashlib
 import json
+from importlib.metadata import version
 from pathlib import Path
 import subprocess
 import sys
@@ -97,9 +98,6 @@ def freeze(args):
         raise ValueError('commit tested code before protocol freeze; git working tree dirty')
     if _git('branch', '--show-current') != 'research/stage8-candidate-coverage':
         raise ValueError('freeze only on Stage 8 research branch')
-    import torch
-    import numpy as np
-    import sklearn
     payload = {
         'schema': 'stage8b-verified-seed-pilot-v1',
         'stage7_reference_sha': STAGE7_SHA,
@@ -118,8 +116,8 @@ def freeze(args):
         'reference_rule': 'accepted leave-one-out median, as in Stage 7',
         'random_rule': 'SHA256-derived per (seed, submission ID) via Stage 8 planner',
         'statistical_unit': 'training seed, one submission per seed',
-        'runtime': {'python': sys.version.split()[0], 'torch': str(torch.__version__),
-                    'numpy': np.__version__, 'sklearn': sklearn.__version__},
+        'runtime': {'python': sys.version.split()[0], 'torch': version('torch'),
+                    'numpy': version('numpy'), 'sklearn': version('scikit-learn')},
         'failure_policy': 'preserve all failures; never replace seeds; incomplete primary estimates flagged',
         'tier1_enabled': False,
         'claim_level': 'exploratory short warmup pilot, not detection recall/FPR',
