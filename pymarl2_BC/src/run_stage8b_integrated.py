@@ -184,7 +184,13 @@ def pilot(args):
         raise ValueError('source files differ from frozen protocol')
     if _git('status', '--porcelain'):
         raise ValueError('working tree dirty since protocol freeze')
+    reviewed_path = Path(frozen['used_seeds_file'])
+    if not reviewed_path.is_file() or _sha(reviewed_path.read_bytes()) != frozen['historical_manifest_sha256']:
+        raise ValueError('historical seed manifest missing or changed after freeze')
+    used, _ = _reviewed_manifest(reviewed_path)
     mapping = {int(k): v for k, v in frozen['seed_mapping'].items()}
+    if set(used) & set(mapping):
+        raise ValueError('pilot seeds now overlap reviewed historical seeds')
     args.output_dir.mkdir(parents=True, exist_ok=False)
     with (args.output_dir / 'stage8b_frozen_protocol.json').open('xb') as f:
         f.write(raw)
