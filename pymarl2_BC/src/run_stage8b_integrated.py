@@ -30,6 +30,12 @@ SOURCE_FILES = (
     'config/default.yaml', 'config/algs/qmix.yaml', 'config/envs/stag_hunt.yaml',
 )
 STAGE7_SHA = '413a647165c1358a0737a1723ea7e3d7dbbdbb78'
+STAGE7_PROTOCOL_RELATIVE = 'pymarl2_BC/results/stage7/causal_stage7_protocol.json'
+STAGE7_PROTOCOL_SHA256 = '99a0edcdb00f7617c8d814c864f0dfc03612fecbee596874b5adbe315eb32783'
+STAGE7_BRIDGE_PATH = 'pymarl2_BC/src/learners/bc_bridge.py'
+STAGE7_FILTER_PATH = 'biscotti/DistSys/our_defense_aggregator.py'
+STAGE7_BRIDGE_SHA256 = 'dba515520cfd1399506fa9dac46be4d19a79bba52b537552e44e1600a0dba2ea'
+STAGE7_FILTER_SHA256 = '74cdb2e77fc22b4edad22447211cb5dcff5fc9606ef905a945f8819515a23510'
 
 
 def _git(*args):
@@ -40,9 +46,58 @@ def _sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def _stage7_expected_source_hashes():
+    """Read the published Stage 7 source manifest, verifying its original bytes."""
+    path = REPO / STAGE7_PROTOCOL_RELATIVE
+    if not path.is_file():
+        raise FileNotFoundError(f'Missing published Stage 7 protocol: {path}')
+    raw = path.read_bytes()
+    actual_sha = _sha(raw)
+    if actual_sha != STAGE7_PROTOCOL_SHA256:
+        raise ValueError(f'Stage 7 protocol bytes mismatch: {actual_sha} != {STAGE7_PROTOCOL_SHA256}')
+    expected = json.loads(raw).get('source_sha256')
+    if not isinstance(expected, dict) or not expected:
+        raise ValueError('Stage 7 protocol lacks source_sha256 manifest')
+    pinned = {STAGE7_BRIDGE_PATH: STAGE7_BRIDGE_SHA256,
+              STAGE7_FILTER_PATH: STAGE7_FILTER_SHA256}
+    for relative, required_sha in pinned.items():
+        if expected.get(relative) != required_sha:
+            raise ValueError(f'Stage 7 protocol {relative} differs from original pinned SHA256')
+    return expected
+
+
 def _source_hashes():
-    return {str((SRC / relative).relative_to(REPO)).replace('\\', '/'): _sha((SRC / relative).read_bytes())
-            for relative in SOURCE_FILES}
+    """Fail closed if ANY Stage 7 source or Stage 8 planner dependency differs.
+
+    This protects the off-Git Bridge/HDBSCAN as well as the QMIX/attack/Env
+    sources recorded in the original Stage 7 frozen protocol. Historical
+    observations with a diagnostics-only filter fork require independent
+    equivalence evidence; they are not automatically accepted for a new pilot.
+    """
+    frozen_stage7 = _stage7_expected_source_hashes()
+    paths = set(frozen_stage7)
+    paths.update(f'pymarl2_BC/src/{relative}' for relative in SOURCE_FILES)
+    result = {}
+    for relative in sorted(paths):
+        path = REPO / relative
+        if not path.is_file():
+            raise FileNotFoundError(f'Required Stage 8B source missing: {relative}')
+        result[relative] = _sha(path.read_bytes())
+    for relative, expected_sha in sorted(frozen_stage7.items()):
+        if result[relative] != expected_sha:
+            raise ValueError(
+                f'Stage 7 original source mismatch: {relative}: '
+                f'{result[relative]} != {expected_sha}. '
+                'Do not freeze a new pilot until original code or a separately '
+                'reviewed controlled-equivalence protocol is established.'
+            )
+    return result
+
+
+def _runtime_versions():
+    """The actual runtime used at freeze and pilot, not imported model state."""
+    return {'python': sys.version.split()[0], 'torch': version('torch'),
+            'numpy': version('numpy'), 'sklearn': version('scikit-learn')}
 
 
 def _json_new(path, value):
@@ -116,8 +171,7 @@ def freeze(args):
         'reference_rule': 'accepted leave-one-out median, as in Stage 7',
         'random_rule': 'SHA256-derived per (seed, submission ID) via Stage 8 planner',
         'statistical_unit': 'training seed, one submission per seed',
-        'runtime': {'python': sys.version.split()[0], 'torch': version('torch'),
-                    'numpy': version('numpy'), 'sklearn': version('scikit-learn')},
+        'runtime': _runtime_versions(),
         'failure_policy': 'preserve all failures; never replace seeds; incomplete primary estimates flagged',
         'tier1_enabled': False,
         'claim_level': 'exploratory short warmup pilot, not detection recall/FPR',
@@ -178,6 +232,8 @@ def pilot(args):
         raise ValueError('invalid frozen pilot protocol')
     if frozen['source_commit_sha'] != _git('rev-parse', 'HEAD'):
         raise ValueError('HEAD differs from frozen commit')
+    if _runtime_versions() != frozen['runtime']:
+        raise ValueError('Python/PyTorch/NumPy/scikit-learn versions differ from frozen protocol')
     if _source_hashes() != frozen['source_hashes']:
         raise ValueError('source files differ from frozen protocol')
     if _git('status', '--porcelain'):
