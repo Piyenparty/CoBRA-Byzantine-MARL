@@ -1,0 +1,158 @@
+{
+  "hdbscan_diagnostics": {
+    "accepted": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "agent_decisions": [
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted",
+      "Accepted"
+    ],
+    "cluster_size_threshold": 3,
+    "clusters": [
+      {
+        "accepted_agent_ids": [
+          2,
+          6,
+          7
+        ],
+        "agent_ids": [
+          2,
+          6,
+          7
+        ],
+        "compactness_score": 6.113497471938581,
+        "deviation_score": 8.429681837240379,
+        "is_compact": false,
+        "is_deviant": true,
+        "label": 0,
+        "reason": "not_compact",
+        "size": 3
+      },
+      {
+        "accepted_agent_ids": [
+          0,
+          3
+        ],
+        "agent_ids": [
+          0,
+          3
+        ],
+        "compactness_score": 6.792760402051363,
+        "deviation_score": 8.593834761985402,
+        "is_compact": false,
+        "is_deviant": true,
+        "label": 1,
+        "reason": "not_compact",
+        "size": 2
+      },
+      {
+        "accepted_agent_ids": [
+          1,
+          4,
+          5
+        ],
+        "agent_ids": [
+          1,
+          4,
+          5
+        ],
+        "compactness_score": 6.262021436568049,
+        "deviation_score": 3.234867121295954,
+        "is_compact": false,
+        "is_deviant": false,
+        "label": 2,
+        "reason": "safe_reference",
+        "size": 3
+      }
+    ],
+    "compactness_threshold": 1.5607472890400131,
+    "deviation_threshold": 6.798962513990543,
+    "fallback_accepted_agent_id": null,
+    "labels": [
+      1,
+      2,
+      0,
+      1,
+      2,
+      2,
+      0,
+      0
+    ],
+    "mean_safe_dist": 5.202490963466711,
+    "noise_agent_ids": [],
+    "rejected": [],
+    "safe_reference_ids": [
+      1,
+      4,
+      5
+    ]
+  },
+  "malicious_agent_id": 0,
+  "original_decision_hash": "b6c784977cd83ccfc1c27045094359978825cd04cd7d9e8b84d6239e19e5bfec",
+  "scan_and_planning_wall_seconds": 14.172987798000008,
+  "seed": 67,
+  "selected": {
+    "S0": {
+      "1": [
+        0
+      ],
+      "2": [
+        0,
+        7
+      ]
+    },
+    "S1": {
+      "1": [
+        0
+      ],
+      "2": [
+        0,
+        1
+      ]
+    },
+    "S2_e1": {
+      "1": [
+        0
+      ],
+      "2": [
+        0,
+        1
+      ]
+    },
+    "S2_e2": {
+      "1": [
+        0
+      ],
+      "2": [
+        0,
+        1
+      ]
+    },
+    "S3": {
+      "1": [
+        3
+      ],
+      "2": [
+        3,
+        4
+      ]
+    }
+  },
+  "smoke_not_scored": true,
+  "status": "PASS",
+  "submission_id": "975153b7eba57075854c909d84f73b7d57fafb017dfaa5606a88253b43394c37",
+  "submitted_q_hash": "975153b7eba57075854c909d84f73b7d57fafb017dfaa5606a88253b43394c37"
+}

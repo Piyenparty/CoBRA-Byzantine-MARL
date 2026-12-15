@@ -1,0 +1,15 @@
+./pymarl2_BC/src/components/episode_buffer.py:107: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  v = th.tensor(v, dtype=dtype, device=self.device)
+[DIAG [Causal]] n_agents=8, shape=(8, 2400)
+[DEBUG [Causal]] labels=[1, 2, 0, 1, 2, 2, 0, 0], noise=[], clusters=[0, 1, 2]
+[DEBUG [Causal]] mean_safe_dist=5.202491, tau_comp=1.560747, tau_dev=6.7990
+[DEBUG [Causal]] cluster 0: members=[2, 6, 7], max_inner=6.1135(tau=1.5607), dev=8.4297(tau=6.7990), tight=False, deviant=True
+[DEBUG [Causal]] cluster 1: members=[0, 3], max_inner=6.7928(tau=1.5607), dev=8.5938(tau=6.7990), tight=False, deviant=True
+[DEBUG [Causal]] cluster 2: members=[1, 4, 5], max_inner=6.2620(tau=1.5607), dev=3.2349(tau=6.7990), tight=False, deviant=False
+[RESULT [Causal]] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+pygame 2.6.1 (SDL 2.28.4, Python 3.11.5)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Mixer Size: 
+249.345K
+Closing Multi-Agent Navigation
+Stage 5 seed 67: selected [0] / [1]

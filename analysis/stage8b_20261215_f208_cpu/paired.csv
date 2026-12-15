@@ -1,0 +1,5 @@
+left,right,budget,n_independent_seeds,mean_seed_paired_difference,sample_sd,note
+S2_e1,S0,1,16,0.25,0.4472135954999579,exploratory; no significance claim
+S2_e1,S1,1,16,0.0,0.0,exploratory; no significance claim
+S2_e1,S0,2,16,0.3125,0.47871355387816905,exploratory; no significance claim
+S2_e1,S1,2,16,0.0,0.0,exploratory; no significance claim

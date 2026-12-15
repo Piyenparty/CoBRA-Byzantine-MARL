@@ -1,0 +1,7 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.11.5)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+sources 30 mismatch {'biscotti/DistSys/our_defense_aggregator.py': {'actual': '57eeeb18b6250b0f29a3c274101889950bb4f21c77b1097403b4806f746cdd6b', 'expected': '74cdb2e77fc22b4edad22447211cb5dcff5fc9606ef905a945f8819515a23510'}}
+guard Stage 7 original source mismatch: biscotti/DistSys/our_defense_aggregator.py: 57eeeb18b6250b0f29a3c274101889950bb4f21c77b1097403b4806f746cdd6b != 74cdb2e77fc22b4edad22447211cb5dcff5fc9606ef905a945f8819515a23510. Do not freeze a new pilot until original code or a separately reviewed controlled-equivalence protocol is established.
+known 29 [11, 23, 37, 41, 53, 67, 79, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199]
+joint planning seconds 0.0005170400000338304
+PASS: 16 complete Stage 7 audit plans, 160 Stage 8 strategy/budget rows
