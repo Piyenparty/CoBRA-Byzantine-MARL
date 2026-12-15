@@ -1,0 +1,47 @@
+{
+  "schema": "stage8b-used-seeds-preflight-draft-v1",
+  "verified_all_stage1_to_stage7": false,
+  "used_training_seeds": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    67,
+    79,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ],
+  "reviewed_sources": [
+    "Stage 1-6 data manifest (previous provided local package, not exhaustive)",
+    "CoBRA Stage 6 report (historical submission and smoke seeds)",
+    "Stage 7 report on 413a647165c1358a0737a1723ea7e3d7dbbdbb78",
+    "GitHub Stage 7 submission events (16 historical seeds)"
+  ],
+  "missing_verification": [
+    "Local Windows/WSL run directories and unpushed outputs",
+    "All Stage 1-7 smoke/development/training seed provenance",
+    "Full repository runtime dependencies and environment hashes"
+  ],
+  "warning": "PRELIMINARY: not reviewed completely. Do not run new independent pilot or set verified flag true without user-local evidence."
+}
