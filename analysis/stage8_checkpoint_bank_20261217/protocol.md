@@ -1,0 +1,9 @@
+# Stage 8 reusable checkpoints • exploratory protocol
+
+Base 7fb8428592712901db523b0cb100b806fa56022a. Development data only. No change to the original learner or Filter. No WSL verification. No Stage 7 source override. Seed order follows the existing historical mapping.
+
+* Fit on 127, 131, 137 at 100k and 200k. Evaluate on 139, 149, 151 at 100k and separately at 50k. No reuse of one training seed across the split. These are historical development identities, not untouched confirmatory seeds.
+* Generate independent online data each episode. Batch 2, FIFO 64, single CPU thread per trainer, QMIX Stag Hunt. Save at episode boundaries including network, target, Adam, RNG and separately the training buffer for new trained snapshots. No training attack. At evaluation use the established fixed two-episode probe, G0, G1 and G3. Radius 0.5 is the primary attack, 1.5 checks regressions.
+* Compare signed Keep minus Replace loss on eight random episodes, eight greedy episodes and 0.5 times each mean using the first four of each. Reuse each update pair. Full-agent offline diagnostics do not count as a two-audit runtime. Enforce at most two accesses when replaying a policy.
+* Pre-audit inputs only for selection. Compare distance top two, distance first plus highest statistical uncertainty, distance first plus largest expected benefit and two highest expected benefits. Learn the expected reduction in prediction error from out-of-fold development predictions grouped by training seed. Audit selection never sees attack settings or identities.
+* Compare statistics alone and statistics plus a validation feature. Unselected submissions keep their statistical score. Jointly threshold the entire route, allowing zero alerts. Keep nominal FPR at 5 percent using development data only. Report empirical test FPR on all benign submissions and recall by attack. No high-confidence FPR claim. No choosing a post hoc test threshold.
