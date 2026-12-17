@@ -1,0 +1,4 @@
+   bank  attacks  median_positive  raw_positive  negative_to_positive  positive_to_nonpositive  raw_larger  median_delta  raw_delta  median_pair_change
+1210000       20                8             8                     0                        0          10     -0.000569  -0.000272            0.000007
+1310000       20                3             3                     1                        1           7     -0.003294  -0.002817           -0.000196
+PASS 20 G0 controls × two banks: raw-Q replacement exactly matches Keep

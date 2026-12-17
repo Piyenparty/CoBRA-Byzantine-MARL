@@ -1,0 +1,15 @@
+# Stage 8｜模擬結果索引
+
+各資料夾保留已完成模擬的報告與核對用精簡數據。執行始自 Checkpoint Bank 的已封存版本 797e9ad455eb29df04f97c6f5ba63f12f9f3b8a3。資料源、Filter 雜湊差異及經驗性 FPR 界線見各輪報告。完整模型、重跑資料與原始軌跡保存在對應的私人研究包。
+
+|輪次|問題與資料|
+|---|---|
+|[同一快照重播不同提交](01-replayed-submissions/Stage8_Results.md)|稽核效益選人與原統計模型，以及事後的距離對照|
+|[固定候選人](02-fixed-candidates/Stage8_FixedCandidates_Report.md)|距離前兩名共用 Keep／Replace，比較驗證資料及告警|
+|[正常提交門檻校準](03-normal-calibration/Stage8_Calibration_Report.md)|校準門檻對新驗證集的遷移|
+|[固定組成與新 Seed](04-stratified-validation/Stage8_Stratified_Report.md)|近遠各四集的八集驗證，以及四個新增評估 Seed|
+|[保留告警與原始 Q 替換](05-alerts-and-clean-q/Stage8_Alert_And_CleanQ_Report.md)|只允許正 ΔLoss 補警，及對 Seed 92101 的原始 Q 診斷|
+
+距離排序可以用於稽核候選選擇，相對距離門檻則可以直接用於告警。後四輪重點是固定候選後，驗證有號 ΔLoss 是否改善告警。在原始攻擊、原候選與實測 5% FPR 目標的設定下，四個新增 Seed 的相對距離基準達到 77/80、4.83%。放入稽核效益預估則是候選策略的獨立問題，現有結果尚無法判定其跨 Seed 效益。
+
+後續每輪完成且通過必要檢查後，分別保存報告、結果表、實驗設定及重現資訊。以獨立 commit 記錄結果，原始實驗輸出保持可回溯。

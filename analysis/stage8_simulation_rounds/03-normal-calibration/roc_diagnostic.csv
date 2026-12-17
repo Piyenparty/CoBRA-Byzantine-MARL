@@ -1,0 +1,7 @@
+bank,method,retrospective_recall
+510000,random,0.6666666666666666
+510000,relative_distance,0.95
+510000,stats,0.65
+610000,random,0.9833333333333333
+610000,relative_distance,0.95
+610000,stats,0.65

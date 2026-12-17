@@ -1,0 +1,23 @@
+FROZEN {'preserve': {'distance': 1.4457561162241526, 'causal': 0.266235086768926}, 'reserve': {'distance': 1.4741083651613784, 'causal': 0.16601999784804491}}
+      role    bank  seed          method  tp  attacks  fp  benign   recall      fpr  recovered_vs_distance_5  lost_vs_distance_5
+assessment 1010000     0      distance_5  58       60  48     900 0.966667 0.053333                        0                   0
+assessment 1010000     0 original_fusion  60       60  66     900 1.000000 0.073333                        2                   0
+assessment 1010000     0        preserve  60       60  64     900 1.000000 0.071111                        2                   0
+assessment 1010000     0    reserve_base  57       60  42     900 0.950000 0.046667                        0                   1
+assessment 1010000     0         reserve  60       60  70     900 1.000000 0.077778                        2                   0
+assessment 1110000     0      distance_5  58       60  48     900 0.966667 0.053333                        0                   0
+assessment 1110000     0 original_fusion  41       60  48     900 0.683333 0.053333                        1                  18
+assessment 1110000     0        preserve  59       60  60     900 0.983333 0.066667                        1                   0
+assessment 1110000     0    reserve_base  57       60  42     900 0.950000 0.046667                        0                   1
+assessment 1110000     0         reserve  58       60  62     900 0.966667 0.068889                        1                   1
+  expanded 1210000     0      distance_5  77       80  58    1200 0.962500 0.048333                        0                   0
+  expanded 1210000     0 original_fusion  63       80  61    1200 0.787500 0.050833                        3                  17
+  expanded 1210000     0        preserve  80       80  73    1200 1.000000 0.060833                        3                   0
+  expanded 1210000     0    reserve_base  77       80  50    1200 0.962500 0.041667                        0                   0
+  expanded 1210000     0         reserve  80       80  82    1200 1.000000 0.068333                        3                   0
+  expanded 1310000     0      distance_5  77       80  58    1200 0.962500 0.048333                        0                   0
+  expanded 1310000     0 original_fusion  63       80  69    1200 0.787500 0.057500                        3                  17
+  expanded 1310000     0        preserve  80       80  77    1200 1.000000 0.064167                        3                   0
+  expanded 1310000     0    reserve_base  77       80  50    1200 0.962500 0.041667                        0                   0
+  expanded 1310000     0         reserve  80       80  88    1200 1.000000 0.073333                        3                   0
+PASS additive-only gate, exact baseline preservation and locked calibration
