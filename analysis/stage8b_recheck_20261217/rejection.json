@@ -1,0 +1,26 @@
+{
+  "safe": [
+    1,
+    6
+  ],
+  "seed": 173,
+  "submission": "188bd837680ebf22d034f9843536e4f3c096a009d43c45d3875629786aac4f6d",
+  "rejected": [
+    2,
+    3
+  ],
+  "replacement": {
+    "shape": [
+      2,
+      200,
+      6
+    ],
+    "dtype": "<f4",
+    "device": "cpu",
+    "order": "C",
+    "schema": "stage5-tensor-v1",
+    "sha256": "05258138010554d90fdcbdea205439eb2d76dac0a714903aa46212d640e30fe1"
+  },
+  "seven_outputs_equal": true,
+  "shared_diagnostics_candidate_check": true
+}

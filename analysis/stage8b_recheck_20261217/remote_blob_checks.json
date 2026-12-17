@@ -1,0 +1,278 @@
+[
+  {
+    "path": "pymarl2_BC/results/causal_probe_stage3.json",
+    "local": "d3f8e9069f542ad7a9b0aba6577a085fa28a7cdc",
+    "github": "d3f8e9069f542ad7a9b0aba6577a085fa28a7cdc",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/results/causal_probe_warmup40.json",
+    "local": "a51ecbd58c35374df64540f0a0035159c089fdc1",
+    "github": "a51ecbd58c35374df64540f0a0035159c089fdc1",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/results/causal_probe_stage2.json",
+    "local": "929e95f5cb93ed1efc0edabe6f6bf5c458f74ae9",
+    "github": "929e95f5cb93ed1efc0edabe6f6bf5c458f74ae9",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/results/causal_probe.json",
+    "local": "622af7cfbcf22bc4d3444f3df98db3cb7f04e156",
+    "github": "622af7cfbcf22bc4d3444f3df98db3cb7f04e156",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/results/causal_probe_stage4.json",
+    "local": "df105bc045a139eff034a0f294b2f32fd1b35cc3",
+    "github": "df105bc045a139eff034a0f294b2f32fd1b35cc3",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/results/stage6/causal_stage6_submission_events.json",
+    "local": "6845c5893fc061e81a1f10057e3e38ee2f7da109",
+    "github": "6845c5893fc061e81a1f10057e3e38ee2f7da109",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/results/stage7/causal_stage7_protocol.json",
+    "local": "bf936b1a003bbb1bb35cf0759a3941df04193bdc",
+    "github": "bf936b1a003bbb1bb35cf0759a3941df04193bdc",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/results/causal_stage5_events.json",
+    "local": "3ff925311bc7dbe21d35806f0a0cf778b456c220",
+    "github": "3ff925311bc7dbe21d35806f0a0cf778b456c220",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/results/stage7/causal_stage7_submission_events.json",
+    "local": "89e7a254e56363d9acf742812c894a0e5df2b479",
+    "github": "89e7a254e56363d9acf742812c894a0e5df2b479",
+    "match": true
+  },
+  {
+    "path": "analysis/stage8b_20261215_f208_cpu/smoke_cost.py",
+    "local": "254b18ab52958d10c6d5a29d70e0b75a56ad17c1",
+    "github": "254b18ab52958d10c6d5a29d70e0b75a56ad17c1",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/causal_diagnostics.py",
+    "local": "1b2457c9412c87c75d7adb2fd722fa89e5bb51a4",
+    "github": "1b2457c9412c87c75d7adb2fd722fa89e5bb51a4",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/causal_intervention.py",
+    "local": "37cbebfd267c9b807c46f8cd62884b05c8f22b98",
+    "github": "37cbebfd267c9b807c46f8cd62884b05c8f22b98",
+    "match": true
+  },
+  {
+    "path": "analysis/stage8b_20261215_f208_cpu/check.py",
+    "local": "717ef6355057bf07655277aa06907a9af2529f50",
+    "github": "717ef6355057bf07655277aa06907a9af2529f50",
+    "match": true
+  },
+  {
+    "path": "analysis/stage8b_20261215_f208_cpu/compare_filters.py",
+    "local": "084bbaa8ef669b6cd8387e31d150b38c3d1c0b12",
+    "github": "084bbaa8ef669b6cd8387e31d150b38c3d1c0b12",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/causal_stage6.py",
+    "local": "8e9ea75bdaecb38036c38f1a2f5e47194859850a",
+    "github": "8e9ea75bdaecb38036c38f1a2f5e47194859850a",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/causal_stage5.py",
+    "local": "b68e881d654f77786883be86e3f70112c53388e3",
+    "github": "b68e881d654f77786883be86e3f70112c53388e3",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/causal_stage7.py",
+    "local": "f315c932336fd717b22c4f36da2278adf817a68a",
+    "github": "f315c932336fd717b22c4f36da2278adf817a68a",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/causal_stage4.py",
+    "local": "7c3e0fbd042577918452e2915bdf8a235855174d",
+    "github": "7c3e0fbd042577918452e2915bdf8a235855174d",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/causal_stage8.py",
+    "local": "8d9408143031494cdd7d264c8dfae251a132c7c8",
+    "github": "8d9408143031494cdd7d264c8dfae251a132c7c8",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/components/action_selectors.py",
+    "local": "b8d1220031964eda5a7301ba372680983f4e3fe3",
+    "github": "b8d1220031964eda5a7301ba372680983f4e3fe3",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/config/default.yaml",
+    "local": "ccb12a85f216be6672b7e47a37e0f64ff076da4a",
+    "github": "ccb12a85f216be6672b7e47a37e0f64ff076da4a",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/config/algs/qmix.yaml",
+    "local": "4e0746a92d4bf2e82966c5a3ecc4dce51d236033",
+    "github": "4e0746a92d4bf2e82966c5a3ecc4dce51d236033",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/causal_stage8b.py",
+    "local": "fbb607af83a780d028a948a3170df7c0184e929a",
+    "github": "fbb607af83a780d028a948a3170df7c0184e929a",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/components/episode_buffer.py",
+    "local": "bf83cfbad07316d19d14c3eb17b53d5d1caabf8c",
+    "github": "bf83cfbad07316d19d14c3eb17b53d5d1caabf8c",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/modules/agents/n_rnn_agent.py",
+    "local": "5fb3e68753adbdb875f79c92a725aa34ee82e587",
+    "github": "5fb3e68753adbdb875f79c92a725aa34ee82e587",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/controllers/n_controller.py",
+    "local": "133799af5cdb41b36d1c64595602ceec4ad6788d",
+    "github": "133799af5cdb41b36d1c64595602ceec4ad6788d",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/config/envs/stag_hunt.yaml",
+    "local": "691e547ac1da2f40254facf2a2f1d7b4095338ac",
+    "github": "691e547ac1da2f40254facf2a2f1d7b4095338ac",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/learners/nq_learner.py",
+    "local": "8b91d2563bc5171d7bf07c9fd11c35dcbf2d278d",
+    "github": "8b91d2563bc5171d7bf07c9fd11c35dcbf2d278d",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/envs/stag_hunt/stag_hunt.py",
+    "local": "27f1b376997bb8f3c4dacccd5c7546336d3b8d44",
+    "github": "27f1b376997bb8f3c4dacccd5c7546336d3b8d44",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/plot_causal_stage7.py",
+    "local": "52991a302f42cb2c1de4290a2d8f6417355a50ea",
+    "github": "52991a302f42cb2c1de4290a2d8f6417355a50ea",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/plot_causal_stage6.py",
+    "local": "df224fe9f85ff50ab7ebb4ccac34fe6c6ca5d4b9",
+    "github": "df224fe9f85ff50ab7ebb4ccac34fe6c6ca5d4b9",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/modules/mixers/nmix.py",
+    "local": "e7a7569a5850f07c5561427f6a34b81b24a959c0",
+    "github": "e7a7569a5850f07c5561427f6a34b81b24a959c0",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/run_causal_stage7.py",
+    "local": "ce70637314cfb6bcaa83ec51f6fc8847dc42832b",
+    "github": "ce70637314cfb6bcaa83ec51f6fc8847dc42832b",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/run_causal_stage3.py",
+    "local": "d474743bdb33ff108cc90bc44259b9d73d2e30cf",
+    "github": "d474743bdb33ff108cc90bc44259b9d73d2e30cf",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/run_causal_stage6.py",
+    "local": "b9e3fb883ca232aef18bfe21a33e2765bb63fc45",
+    "github": "b9e3fb883ca232aef18bfe21a33e2765bb63fc45",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/run_causal_stage5.py",
+    "local": "3e953851e2951e52d1cf7c6c93f734eeb1ad0149",
+    "github": "3e953851e2951e52d1cf7c6c93f734eeb1ad0149",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/run_causal_probe.py",
+    "local": "69fa75a3e0f618db003f19d9d6be6052ee268bcb",
+    "github": "69fa75a3e0f618db003f19d9d6be6052ee268bcb",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/test_causal_stage5.py",
+    "local": "4b666f3916f9983570d7bcd730f9be8246aedab3",
+    "github": "4b666f3916f9983570d7bcd730f9be8246aedab3",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/test_causal_stage6.py",
+    "local": "bd10f2ffa55a4878fc454de90d21c5ee91c3f4e3",
+    "github": "bd10f2ffa55a4878fc454de90d21c5ee91c3f4e3",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/test_causal_stage7.py",
+    "local": "86bda646e901b61e4e09e0ec37df3049a4c453cf",
+    "github": "86bda646e901b61e4e09e0ec37df3049a4c453cf",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/runners/episode_runner.py",
+    "local": "57bdee9ad86eeb7ce45f77675fd49fc8f060431d",
+    "github": "57bdee9ad86eeb7ce45f77675fd49fc8f060431d",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/run_stage8b_integrated.py",
+    "local": "bd16bb2bb9c20c922dde9190a41f0396fca4405e",
+    "github": "bd16bb2bb9c20c922dde9190a41f0396fca4405e",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/test_stage8b_frozen_source_guard.py",
+    "local": "24896cef5b9284eed7bbc63503a2742ec119be0f",
+    "github": "24896cef5b9284eed7bbc63503a2742ec119be0f",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/test_stage8b_integration_partial.py",
+    "local": "2b5df5d6a1436b85f0e4822861e1d7a4d8c403be",
+    "github": "2b5df5d6a1436b85f0e4822861e1d7a4d8c403be",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/utils/rl_utils.py",
+    "local": "220bbbc2ae71f581089067977dee1cfb1402c923",
+    "github": "220bbbc2ae71f581089067977dee1cfb1402c923",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/test_stage8b_integrated_offline.py",
+    "local": "d5d693772222f837790cbc68a3e4182c8a39eb4c",
+    "github": "d5d693772222f837790cbc68a3e4182c8a39eb4c",
+    "match": true
+  }
+]

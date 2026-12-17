@@ -1,0 +1,256 @@
+{
+  "verified_all_stage1_to_stage7": false,
+  "used_training_seeds": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    67,
+    79,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ],
+  "reviewed_sources": [
+    {
+      "path": "pymarl2_BC/results/causal_probe.json",
+      "sha256": "cf06cd7985d6a58e5c737a779c8bd301b758c257a79bc3bafc9a059909f012f2",
+      "seeds": [
+        11,
+        23,
+        37
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_stage2.json",
+      "sha256": "628c6e27b4f3a3f3434e44ce730d308e9d389f09a6695ff2a7cc44e9830c6e2a",
+      "seeds": [
+        23
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_stage3.json",
+      "sha256": "b86f8ec53e20564ee1477ef8befe846ff20568555626b73995cbff24d92017fa",
+      "seeds": [
+        41,
+        53
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_stage4.json",
+      "sha256": "86d8bc731ae024ed8201877c08b7614daab4bf0ad379b87606d8702bbc929549",
+      "seeds": [
+        67,
+        79
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_warmup40.json",
+      "sha256": "a03000ce20596dea6f0098e5d3d2ea989e8e4607283d3af6a7fa65941e6adf70",
+      "seeds": [
+        11,
+        23
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_stage5_events.json",
+      "sha256": "b9aa9eeff644502e679c942306445aeea357ac0b030b46342372feb12c5bbdfc",
+      "seeds": [
+        97,
+        101,
+        103
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/stage6/causal_stage6_submission_events.json",
+      "sha256": "f842337649f02dc9ddf3241c247faf26d1d885af8d5b20a04b67ae1f78b8e9eb",
+      "seeds": [
+        107,
+        109,
+        113
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/stage7/causal_stage7_submission_events.json",
+      "sha256": "03ee3eea1dbcbf287f11580fcfb024d56502738e0a614f9a971a336e689732c5",
+      "seeds": [
+        127,
+        131,
+        137,
+        139,
+        149,
+        151,
+        157,
+        163,
+        167,
+        173,
+        179,
+        181,
+        191,
+        193,
+        197,
+        199
+      ]
+    }
+  ],
+  "missing_sources": [
+    "Windows/WSL unpushed results and full historical development runs"
+  ],
+  "new_pilot": [],
+  "cross_checks": [
+    {
+      "path": "pymarl2_BC/results/causal_probe_stage2.csv",
+      "sha256": "f3c4357e153d26152ce16540e539c4eb660e4f11730ec09da3eee6dbc299856a",
+      "seeds": [
+        23
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_stage3.csv",
+      "sha256": "994f5fa9b2defe21bb6709d963bc25e8195294693da4d785f76864228f040d14",
+      "seeds": [
+        41,
+        53
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_stage4.csv",
+      "sha256": "847a41719f7cefdfb5fd9676687cda54e74d7d41a05387fc02b9ed163bb7281a",
+      "seeds": [
+        67,
+        79
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_stage5_candidates.csv",
+      "sha256": "392b8c648c8db7d70955f7f2fd1a9811e50b5252d587d4f118adeaefe3eb515c",
+      "seeds": [
+        97,
+        101,
+        103
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_stage5_deep_audit.csv",
+      "sha256": "7966fca3949fde5d25205f16d5d4ebd59b4b3143cbf07db3043589fa9a12278e",
+      "seeds": [
+        97,
+        101,
+        103
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_stage5_deep_audit.json",
+      "sha256": "d4c55df61e2c2a5caf8f03b8da56216fdf502115acff8544554c0e4611b56adb",
+      "seeds": [
+        97,
+        101,
+        103
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_stage5_protocol_v3.json",
+      "sha256": "9323427590b43d828aafba8df894a078d60f2fe5da81ce72340e11be7d68fe4c",
+      "seeds": [
+        67,
+        79,
+        97,
+        101,
+        103
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_stage5_tier1.json",
+      "sha256": "520a99ee14f5d2a6d80f3e988f7ca84ff22a1b973df4d5092b4ee66aaa832bec",
+      "seeds": [
+        97,
+        101,
+        103
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/stage6/causal_stage6_candidate_ranking.csv",
+      "sha256": "ae50a0ecf87c8fd48f8a8128d8fb4b67e1a91fd4d5f1052a744652d4c1dd7526",
+      "seeds": [
+        107,
+        109,
+        113
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/stage6/causal_stage6_protocol.json",
+      "sha256": "d836b8960cf8e61e990a76c6d3cfa216d9e36b8998d25890c3c0d115e778c368",
+      "seeds": [
+        67,
+        97,
+        101,
+        103,
+        107,
+        109,
+        113
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/stage6/causal_stage6_strategy_comparison.csv",
+      "sha256": "958f19d001b1347e95d89f7320a79dd97367e329b171f4da812007f7159632af",
+      "seeds": [
+        107,
+        109,
+        113
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/stage6/causal_stage6_tier1_evidence.json",
+      "sha256": "abe2a18940d2b7a88ee09b4c16342b77b4ebc213859e61579b1fb666a4309818",
+      "seeds": [
+        107,
+        109,
+        113
+      ]
+    }
+  ],
+  "stage7_smoke": {
+    "107": 1,
+    "67": 0,
+    "79": 7
+  },
+  "stage7_validation": {
+    "127": 0,
+    "131": 1,
+    "137": 2,
+    "139": 3,
+    "149": 4,
+    "151": 5,
+    "157": 6,
+    "163": 7,
+    "167": 0,
+    "173": 1,
+    "179": 2,
+    "181": 3,
+    "191": 4,
+    "193": 5,
+    "197": 6,
+    "199": 7
+  },
+  "source_commit": "af080713f3d0e828133f293833fb1d07bc75a6b2"
+}

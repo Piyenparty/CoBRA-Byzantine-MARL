@@ -1,0 +1,82 @@
+<snapshot>/pymarl2_BC/src/components/episode_buffer.py:107: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  v = th.tensor(v, dtype=dtype, device=self.device)
+[DIAG [Causal]] n_agents=8, shape=(8, 2400)
+[DEBUG [Causal]] labels=[1, 2, 0, 1, 2, 2, 0, 0], noise=[], clusters=[0, 1, 2]
+[DEBUG [Causal]] mean_safe_dist=5.202491, tau_comp=1.560747, tau_dev=6.7990
+[DEBUG [Causal]] cluster 0: members=[2, 6, 7], max_inner=6.1135(tau=1.5607), dev=8.4297(tau=6.7990), tight=False, deviant=True
+[DEBUG [Causal]] cluster 1: members=[0, 3], max_inner=6.7928(tau=1.5607), dev=8.5938(tau=6.7990), tight=False, deviant=True
+[DEBUG [Causal]] cluster 2: members=[1, 4, 5], max_inner=6.2620(tau=1.5607), dev=3.2349(tau=6.7990), tight=False, deviant=False
+[RESULT [Causal]] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.16)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Mixer Size:
+249.345K
+Closing Multi-Agent Navigation
+Stage 5 seed 67: selected [0] / [1]
+[DIAG] n_agents=8, shape=(8, 2400)
+[DEBUG] labels=[1, 2, 0, 1, 2, 2, 0, 0], noise=[], clusters=[0, 1, 2]
+[DEBUG] mean_safe_dist=5.202491, tau_comp=1.560747, tau_dev=6.7990
+[DEBUG] cluster 0: members=[2, 6, 7], max_inner=6.1135(tau=1.5607), dev=8.4297(tau=6.7990), tight=False, deviant=True
+[DEBUG] cluster 1: members=[0, 3], max_inner=6.7928(tau=1.5607), dev=8.5938(tau=6.7990), tight=False, deviant=True
+[DEBUG] cluster 2: members=[1, 4, 5], max_inner=6.2620(tau=1.5607), dev=3.2349(tau=6.7990), tight=False, deviant=False
+[RESULT] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+[DIAG] n_agents=8, shape=(8, 2400)
+[DEBUG] labels=[1, 2, 0, 1, 2, 2, 0, 0], noise=[], clusters=[0, 1, 2]
+[DEBUG] mean_safe_dist=5.202491, tau_comp=1.560747, tau_dev=6.7990
+[DEBUG] cluster 0: members=[2, 6, 7], max_inner=6.1135(tau=1.5607), dev=8.4297(tau=6.7990), tight=False, deviant=True
+[DEBUG] cluster 1: members=[0, 3], max_inner=6.7928(tau=1.5607), dev=8.5938(tau=6.7990), tight=False, deviant=True
+[DEBUG] cluster 2: members=[1, 4, 5], max_inner=6.2620(tau=1.5607), dev=3.2349(tau=6.7990), tight=False, deviant=False
+[RESULT] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+{"seed": 67, "agent": 0, "submission": "975153b7eba57075854c909d84f73b7d57fafb017dfaa5606a88253b43394c37", "archived_vs_observed": "equal", "labels": [1, 2, 0, 1, 2, 2, 0, 0], "accepted": [0, 1, 2, 3, 4, 5, 6, 7], "rejected": [], "safe": [1, 4, 5], "size": 3, "compactness": 1.5607472890400131, "deviation": 6.798962513990543, "target": 0, "correctness": {"snapshot": true, "replay": true, "rng": true, "td_target": true, "no_op": true, "target_slice": true, "reference_integrity": true}, "seconds": 0.43262008099998184}
+[DIAG [Causal]] n_agents=8, shape=(8, 2400)
+[DEBUG [Causal]] labels=[0, 2, 1, 1, 1, 0, 1, 2], noise=[], clusters=[0, 1, 2]
+[DEBUG [Causal]] mean_safe_dist=9.402436, tau_comp=2.820731, tau_dev=10.6654
+[DEBUG [Causal]] cluster 0: members=[0, 5], max_inner=4.1057(tau=2.8207), dev=9.6485(tau=10.6654), tight=False, deviant=False
+[DEBUG [Causal]] cluster 1: size=4 > max(3) → 放行
+[DEBUG [Causal]] cluster 2: members=[1, 7], max_inner=7.2824(tau=2.8207), dev=13.3743(tau=10.6654), tight=False, deviant=True
+[RESULT [Causal]] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+Mixer Size:
+249.345K
+Closing Multi-Agent Navigation
+Stage 5 seed 107: selected [1] / [0]
+[DIAG] n_agents=8, shape=(8, 2400)
+[DEBUG] labels=[0, 2, 1, 1, 1, 0, 1, 2], noise=[], clusters=[0, 1, 2]
+[DEBUG] mean_safe_dist=9.402436, tau_comp=2.820731, tau_dev=10.6654
+[DEBUG] cluster 0: members=[0, 5], max_inner=4.1057(tau=2.8207), dev=9.6485(tau=10.6654), tight=False, deviant=False
+[DEBUG] cluster 1: size=4 > max(3) → 放行
+[DEBUG] cluster 2: members=[1, 7], max_inner=7.2824(tau=2.8207), dev=13.3743(tau=10.6654), tight=False, deviant=True
+[RESULT] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+[DIAG] n_agents=8, shape=(8, 2400)
+[DEBUG] labels=[0, 2, 1, 1, 1, 0, 1, 2], noise=[], clusters=[0, 1, 2]
+[DEBUG] mean_safe_dist=9.402436, tau_comp=2.820731, tau_dev=10.6654
+[DEBUG] cluster 0: members=[0, 5], max_inner=4.1057(tau=2.8207), dev=9.6485(tau=10.6654), tight=False, deviant=False
+[DEBUG] cluster 1: size=4 > max(3) → 放行
+[DEBUG] cluster 2: members=[1, 7], max_inner=7.2824(tau=2.8207), dev=13.3743(tau=10.6654), tight=False, deviant=True
+[RESULT] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+{"seed": 107, "agent": 1, "submission": "0477028d55b21ec6fc1e43472fe0c364ecc472b35257a6cb79c4030065a6b83b", "archived_vs_observed": "equal", "labels": [0, 2, 1, 1, 1, 0, 1, 2], "accepted": [0, 1, 2, 3, 4, 5, 6, 7], "rejected": [], "safe": [2, 3, 4, 6], "size": 3, "compactness": 2.8207307703906714, "deviation": 10.665402891023305, "stage6_comparison": {"submission_id": false, "original_decision_hash": false, "original_hdbscan": false, "original_replacement": true, "accepted": true, "agent_decisions": true, "cluster_size_threshold": true, "clusters": false, "compactness_threshold": false, "deviation_threshold": false, "fallback_accepted_agent_id": true, "labels": true, "mean_safe_dist": false, "noise_agent_ids": true, "rejected": true, "safe_reference_ids": true, "ranking_AB": true}, "historical_submission": "416ae0bfff628f151d472bba2656e4f7b2202eb951a192398795326453c478eb", "target": 1, "correctness": {"snapshot": true, "replay": true, "rng": true, "td_target": true, "no_op": true, "target_slice": true, "reference_integrity": true}, "seconds": 0.44111899999998627}
+[DIAG [Causal]] n_agents=8, shape=(8, 2400)
+[DEBUG [Causal]] labels=[0, 0, 0, 1, 2, 2, 1, 1], noise=[], clusters=[0, 1, 2]
+[DEBUG [Causal]] mean_safe_dist=6.398349, tau_comp=1.919505, tau_dev=7.2658
+[DEBUG [Causal]] cluster 0: members=[0, 1, 2], max_inner=3.1231(tau=1.9195), dev=7.6674(tau=7.2658), tight=False, deviant=True
+[DEBUG [Causal]] cluster 1: members=[3, 6, 7], max_inner=7.4538(tau=1.9195), dev=3.9475(tau=7.2658), tight=False, deviant=False
+[DEBUG [Causal]] cluster 2: members=[4, 5], max_inner=2.0814(tau=1.9195), dev=7.3278(tau=7.2658), tight=False, deviant=True
+[RESULT [Causal]] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+Mixer Size:
+249.345K
+Closing Multi-Agent Navigation
+Stage 5 seed 79: selected [0] / [3]
+[DIAG] n_agents=8, shape=(8, 2400)
+[DEBUG] labels=[0, 0, 0, 1, 2, 2, 1, 1], noise=[], clusters=[0, 1, 2]
+[DEBUG] mean_safe_dist=6.398349, tau_comp=1.919505, tau_dev=7.2658
+[DEBUG] cluster 0: members=[0, 1, 2], max_inner=3.1231(tau=1.9195), dev=7.6674(tau=7.2658), tight=False, deviant=True
+[DEBUG] cluster 1: members=[3, 6, 7], max_inner=7.4538(tau=1.9195), dev=3.9475(tau=7.2658), tight=False, deviant=False
+[DEBUG] cluster 2: members=[4, 5], max_inner=2.0814(tau=1.9195), dev=7.3278(tau=7.2658), tight=False, deviant=True
+[RESULT] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+[DIAG] n_agents=8, shape=(8, 2400)
+[DEBUG] labels=[0, 0, 0, 1, 2, 2, 1, 1], noise=[], clusters=[0, 1, 2]
+[DEBUG] mean_safe_dist=6.398349, tau_comp=1.919505, tau_dev=7.2658
+[DEBUG] cluster 0: members=[0, 1, 2], max_inner=3.1231(tau=1.9195), dev=7.6674(tau=7.2658), tight=False, deviant=True
+[DEBUG] cluster 1: members=[3, 6, 7], max_inner=7.4538(tau=1.9195), dev=3.9475(tau=7.2658), tight=False, deviant=False
+[DEBUG] cluster 2: members=[4, 5], max_inner=2.0814(tau=1.9195), dev=7.3278(tau=7.2658), tight=False, deviant=True
+[RESULT] accepted=[0, 1, 2, 3, 4, 5, 6, 7]
+{"seed": 79, "agent": 7, "submission": "83e5de9cebd7f62bdb49f2ab3062dd8ba3a9221641c8c84a5802914b31afc466", "archived_vs_observed": "equal", "labels": [0, 0, 0, 1, 2, 2, 1, 1], "accepted": [0, 1, 2, 3, 4, 5, 6, 7], "rejected": [], "safe": [3, 6, 7], "size": 3, "compactness": 1.9195047957364006, "deviation": 7.265777851723602, "target": 7, "correctness": {"snapshot": true, "replay": true, "rng": true, "td_target": true, "no_op": true, "target_slice": true, "reference_integrity": true}, "seconds": 0.43468355499999234}

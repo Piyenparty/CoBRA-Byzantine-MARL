@@ -1,0 +1,29 @@
+<snapshot>/pymarl2_BC/src/components/episode_buffer.py:107: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  v = th.tensor(v, dtype=dtype, device=self.device)
+[DIAG [Causal]] n_agents=8, shape=(8, 2400)
+[DEBUG [Causal]] labels=[1, -1, 2, 2, 0, 1, -1, 0], noise=[1, 6], clusters=[0, 1, 2]
+[DEBUG [Causal]] mean_safe_dist=7.037182, tau_comp=2.111155, tau_dev=3.5186
+[DEBUG [Causal]] cluster 0: members=[4, 7], max_inner=2.9570(tau=2.1112), dev=4.3244(tau=3.5186), tight=False, deviant=True
+[DEBUG [Causal]] cluster 1: members=[0, 5], max_inner=4.5588(tau=2.1112), dev=7.1056(tau=3.5186), tight=False, deviant=True
+[DEBUG [Causal]] cluster 2: members=[2, 3], max_inner=1.5654(tau=2.1112), dev=6.5730(tau=3.5186), tight=True, deviant=True
+[RESULT [Causal]] accepted=[0, 1, 4, 5, 6, 7]
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.16)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Mixer Size:
+249.345K
+Closing Multi-Agent Navigation
+Stage 5 seed 173: selected [0] / [1]
+[DIAG] n_agents=8, shape=(8, 2400)
+[DEBUG] labels=[1, -1, 2, 2, 0, 1, -1, 0], noise=[1, 6], clusters=[0, 1, 2]
+[DEBUG] mean_safe_dist=7.037182, tau_comp=2.111155, tau_dev=3.5186
+[DEBUG] cluster 0: members=[4, 7], max_inner=2.9570(tau=2.1112), dev=4.3244(tau=3.5186), tight=False, deviant=True
+[DEBUG] cluster 1: members=[0, 5], max_inner=4.5588(tau=2.1112), dev=7.1056(tau=3.5186), tight=False, deviant=True
+[DEBUG] cluster 2: members=[2, 3], max_inner=1.5654(tau=2.1112), dev=6.5730(tau=3.5186), tight=True, deviant=True
+[RESULT] accepted=[0, 1, 4, 5, 6, 7]
+[DIAG] n_agents=8, shape=(8, 2400)
+[DEBUG] labels=[1, -1, 2, 2, 0, 1, -1, 0], noise=[1, 6], clusters=[0, 1, 2]
+[DEBUG] mean_safe_dist=7.037182, tau_comp=2.111155, tau_dev=3.5186
+[DEBUG] cluster 0: members=[4, 7], max_inner=2.9570(tau=2.1112), dev=4.3244(tau=3.5186), tight=False, deviant=True
+[DEBUG] cluster 1: members=[0, 5], max_inner=4.5588(tau=2.1112), dev=7.1056(tau=3.5186), tight=False, deviant=True
+[DEBUG] cluster 2: members=[2, 3], max_inner=1.5654(tau=2.1112), dev=6.5730(tau=3.5186), tight=True, deviant=True
+[RESULT] accepted=[0, 1, 4, 5, 6, 7]

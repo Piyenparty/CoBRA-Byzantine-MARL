@@ -1,0 +1,24 @@
+test_budget_unique_monotone_expansion (test_causal_stage8.Stage8UnitTests.test_budget_unique_monotone_expansion) ... ok
+test_deterministic_with_stable_tiebreak (test_causal_stage8.Stage8UnitTests.test_deterministic_with_stable_tiebreak) ... ok
+test_empty_pool (test_causal_stage8.Stage8UnitTests.test_empty_pool) ... ok
+test_no_oracle_leakage_and_no_mutation (test_causal_stage8.Stage8UnitTests.test_no_oracle_leakage_and_no_mutation) ... ok
+test_refuse_existing_output (test_causal_stage8.Stage8UnitTests.test_refuse_existing_output) ... ok
+test_retrospective_output (test_causal_stage8.Stage8UnitTests.test_retrospective_output) ... ok
+test_stage7_baseline_preserved (test_causal_stage8.Stage8UnitTests.test_stage7_baseline_preserved) ... ok
+test_unavailable_nan_inf_excluded (test_causal_stage8.Stage8UnitTests.test_unavailable_nan_inf_excluded) ... ok
+test_event_key_unique_requires_submission (test_causal_stage8b.Stage8BUnitTests.test_event_key_unique_requires_submission) ... ok
+test_multiple_events_seed_clustered_not_independent (test_causal_stage8b.Stage8BUnitTests.test_multiple_events_seed_clustered_not_independent) ... ok
+test_multiple_submissions_require_event_specific_truth (test_causal_stage8b.Stage8BUnitTests.test_multiple_submissions_require_event_specific_truth) ... ok
+test_no_ground_truth_leakage_under_label_perturbation (test_causal_stage8b.Stage8BUnitTests.test_no_ground_truth_leakage_under_label_perturbation) ... ok
+test_provenance_blob_sha_formula (test_causal_stage8b.Stage8BUnitTests.test_provenance_blob_sha_formula) ... ok
+test_reject_seed_collisions_and_unreviewed_manifests (test_causal_stage8b.Stage8BUnitTests.test_reject_seed_collisions_and_unreviewed_manifests) ... ok
+test_retrospective_manifest_and_no_overwrite (test_causal_stage8b.Stage8BUnitTests.test_retrospective_manifest_and_no_overwrite) ... ok
+test_seed_paired_results_known_history (test_causal_stage8b.Stage8BUnitTests.test_seed_paired_results_known_history) ... ok
+test_freeze_refuses_collision (test_causal_stage8b_pilot_mock.Stage8BMockPilotTest.test_freeze_refuses_collision) ... ok
+test_mock_pilot_capture_no_tier1 (test_causal_stage8b_pilot_mock.Stage8BMockPilotTest.test_mock_pilot_capture_no_tier1) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.086s
+
+OK
+PILOT: 2/2 verified. Failures=0. See <tmp>/output
