@@ -1,0 +1,10 @@
+{
+  "development_failed": [],
+  "development_completed": 16,
+  "formal_attempted": 0,
+  "blocked": [
+    "Stage 7 filter mismatch",
+    "local history unverified",
+    "Windows/WSL unavailable"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source": "af080713f3d0e828133f293833fb1d07bc75a6b2",
+  "development": "c321da647d17150719b17ae89a5dc1abe65cea86",
+  "branch": "research/stage8b-development-20261217",
+  "checkout": "isolated reconstructed snapshot; original local state unknown",
+  "official_freeze": false,
+  "stage7_protocol": "99a0edcdb00f7617c8d814c864f0dfc03612fecbee596874b5adbe315eb32783"
+}

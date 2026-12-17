@@ -1,0 +1,11 @@
+test_all_subsets_with_ties (__main__.DevelopmentTests.test_all_subsets_with_ties) ... ok
+test_denominators (__main__.DevelopmentTests.test_denominators) ... ok
+test_pair (__main__.DevelopmentTests.test_pair) ... ok
+test_ties_and_small_samples (__main__.DevelopmentTests.test_ties_and_small_samples) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.012s
+
+OK
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.16)
+Hello from the pygame community. https://www.pygame.org/contribute.html

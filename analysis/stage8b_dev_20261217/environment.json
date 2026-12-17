@@ -1,0 +1,10 @@
+{
+  "python": "3.12.16",
+  "torch": "2.7.1+cpu",
+  "numpy": "1.26.4",
+  "sklearn": "1.6.1",
+  "system": "Linux",
+  "device": "cpu",
+  "threads": 1,
+  "conda": false
+}

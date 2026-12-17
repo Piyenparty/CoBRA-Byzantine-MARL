@@ -1,0 +1,120 @@
+{
+  "verified_all_stage1_to_stage7": false,
+  "used_training_seeds": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    67,
+    79,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ],
+  "reviewed_sources": [
+    {
+      "path": "pymarl2_BC/results/causal_probe.json",
+      "sha256": "cf06cd7985d6a58e5c737a779c8bd301b758c257a79bc3bafc9a059909f012f2",
+      "seeds": [
+        11,
+        23,
+        37
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_stage2.json",
+      "sha256": "628c6e27b4f3a3f3434e44ce730d308e9d389f09a6695ff2a7cc44e9830c6e2a",
+      "seeds": [
+        23
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_stage3.json",
+      "sha256": "b86f8ec53e20564ee1477ef8befe846ff20568555626b73995cbff24d92017fa",
+      "seeds": [
+        41,
+        53
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_stage4.json",
+      "sha256": "86d8bc731ae024ed8201877c08b7614daab4bf0ad379b87606d8702bbc929549",
+      "seeds": [
+        67,
+        79
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_probe_warmup40.json",
+      "sha256": "a03000ce20596dea6f0098e5d3d2ea989e8e4607283d3af6a7fa65941e6adf70",
+      "seeds": [
+        11,
+        23
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/causal_stage5_events.json",
+      "sha256": "b9aa9eeff644502e679c942306445aeea357ac0b030b46342372feb12c5bbdfc",
+      "seeds": [
+        97,
+        101,
+        103
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/stage6/causal_stage6_submission_events.json",
+      "sha256": "f842337649f02dc9ddf3241c247faf26d1d885af8d5b20a04b67ae1f78b8e9eb",
+      "seeds": [
+        107,
+        109,
+        113
+      ]
+    },
+    {
+      "path": "pymarl2_BC/results/stage7/causal_stage7_submission_events.json",
+      "sha256": "03ee3eea1dbcbf287f11580fcfb024d56502738e0a614f9a971a336e689732c5",
+      "seeds": [
+        127,
+        131,
+        137,
+        139,
+        149,
+        151,
+        157,
+        163,
+        167,
+        173,
+        179,
+        181,
+        191,
+        193,
+        197,
+        199
+      ]
+    }
+  ],
+  "missing_sources": [
+    "Windows/WSL unpushed results and full historical development runs"
+  ],
+  "new_pilot": []
+}

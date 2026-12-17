@@ -1,0 +1,8 @@
+PASS: hashes, alignment, classifier inputs, grouped labels, calibration, confusion counts, selection accounting
+  model  alpha  delta_recall  delta_fpr  delta_auprc  relative_fnr_reduction
+0    LR   0.01        0.0000  -0.017857     0.003676                     NaN
+1    LR   0.05        0.0000  -0.035714     0.003676                     NaN
+2    LR   0.10        0.0000  -0.089286     0.003676                     NaN
+3    RF   0.01        0.0000  -0.017857     0.102099                0.000000
+4    RF   0.05        0.0625   0.000000     0.102099                0.333333
+5    RF   0.10        0.0625   0.008929     0.102099                0.333333
