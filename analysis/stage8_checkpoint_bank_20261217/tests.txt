@@ -1,0 +1,49 @@
+PASS distance random
+PASS distance greedy
+PASS distance mixed
+PASS uncertain random
+PASS uncertain greedy
+PASS uncertain mixed
+PASS anchor_gain random
+PASS anchor_gain greedy
+PASS anchor_gain mixed
+PASS gain random
+PASS gain greedy
+PASS gain mixed
+PASS budget, labels, hidden outcomes and denominators
+PASS 18 events x 2 gated calls, max difference 9.985502008591496e-17
+PASS historical loss comparisons 288 max absolute error 5.551115123125783e-16
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.16)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+verified 127-0.pt
+verified 127-100000.pt
+verified 127-200000.pt
+verified 131-0.pt
+verified 131-100000.pt
+verified 131-200000.pt
+verified 137-0.pt
+verified 137-100000.pt
+verified 137-200000.pt
+verified 139-0.pt
+verified 139-100000.pt
+verified 139-50000.pt
+verified 149-0.pt
+verified 149-100000.pt
+verified 149-50000.pt
+verified 151-0.pt
+verified 151-100000.pt
+verified 151-50000.pt
+PASS distance random
+PASS distance greedy
+PASS distance mixed
+PASS uncertain random
+PASS uncertain greedy
+PASS uncertain mixed
+PASS anchor_gain random
+PASS anchor_gain greedy
+PASS anchor_gain mixed
+PASS gain random
+PASS gain greedy
+PASS gain mixed
+PASS budget, labels, hidden outcomes and denominators
+Verified regenerated metrics.csv
