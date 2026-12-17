@@ -1,0 +1,2 @@
+PASS 600 events and exact reproduction of prior distance audit scores for G0/G3
+PASS distance and relative distance main metrics exactly match prior benchmarks
