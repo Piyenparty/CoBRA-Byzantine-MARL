@@ -1,0 +1,135 @@
+{
+  "status": "historical only; not frozen",
+  "B2": [
+    "distance",
+    "median",
+    "maximum",
+    "cosine",
+    "norm",
+    "norm_gap",
+    "mean",
+    "std",
+    "size",
+    "compact",
+    "deviation",
+    "noise",
+    "safe",
+    "compact_margin",
+    "deviation_margin",
+    "dispersion",
+    "chosen",
+    "action0",
+    "action1",
+    "action2",
+    "action3",
+    "action4",
+    "action5"
+  ],
+  "folds": [
+    {
+      "test": [
+        127,
+        131,
+        137,
+        139
+      ],
+      "validation": [
+        149,
+        151,
+        157,
+        163
+      ],
+      "train": [
+        167,
+        173,
+        179,
+        181,
+        191,
+        193,
+        197,
+        199
+      ]
+    },
+    {
+      "test": [
+        149,
+        151,
+        157,
+        163
+      ],
+      "validation": [
+        167,
+        173,
+        179,
+        181
+      ],
+      "train": [
+        191,
+        193,
+        197,
+        199,
+        127,
+        131,
+        137,
+        139
+      ]
+    },
+    {
+      "test": [
+        167,
+        173,
+        179,
+        181
+      ],
+      "validation": [
+        191,
+        193,
+        197,
+        199
+      ],
+      "train": [
+        127,
+        131,
+        137,
+        139,
+        149,
+        151,
+        157,
+        163
+      ]
+    },
+    {
+      "test": [
+        191,
+        193,
+        197,
+        199
+      ],
+      "validation": [
+        127,
+        131,
+        137,
+        139
+      ],
+      "train": [
+        149,
+        151,
+        157,
+        163,
+        167,
+        173,
+        179,
+        181
+      ]
+    }
+  ],
+  "alpha": 0.05,
+  "random_state": 20261217,
+  "primary": [
+    "S1",
+    2,
+    "LR",
+    "D-A"
+  ],
+  "formal_enabled": false
+}
