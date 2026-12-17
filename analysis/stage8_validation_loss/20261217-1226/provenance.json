@@ -1,0 +1,73 @@
+{
+  "code": "bba6e10b0e8e4ab7f137afc04d91bd14ac84942d",
+  "main": "f0d4a0dfcfb6c1957e331426e3a3fc7697084d9f",
+  "base": "3df1bae5f101aa209a7cc1becbbf382ddbf7cd73",
+  "development": "c7c4351ae65402b1f0d7136006d7375773889874",
+  "filter_path_lookup": {
+    "main": "NOT_FOUND",
+    "research/stage6-shadow-ranking": "NOT_FOUND",
+    "research/stage7-ranking-generalization": "NOT_FOUND",
+    "research/stage8-candidate-coverage": "NOT_FOUND",
+    "research/stage8b-development-20261217": "NOT_FOUND",
+    "research/stage8b-restart-20261217": "NOT_FOUND"
+  },
+  "blob_checks_remote_local": {
+    "pymarl2_BC/src/run_stage8b_integrated.py": [
+      "bd16bb2bb9c20c922dde9190a41f0396fca4405e",
+      "bd16bb2bb9c20c922dde9190a41f0396fca4405e"
+    ],
+    "pymarl2_BC/src/run_causal_stage5.py": [
+      "3e953851e2951e52d1cf7c6c93f734eeb1ad0149",
+      "3e953851e2951e52d1cf7c6c93f734eeb1ad0149"
+    ],
+    "pymarl2_BC/src/run_causal_probe.py": [
+      "69fa75a3e0f618db003f19d9d6be6052ee268bcb",
+      "69fa75a3e0f618db003f19d9d6be6052ee268bcb"
+    ],
+    "pymarl2_BC/src/learners/nq_learner.py": [
+      "8b91d2563bc5171d7bf07c9fd11c35dcbf2d278d",
+      "8b91d2563bc5171d7bf07c9fd11c35dcbf2d278d"
+    ],
+    "pymarl2_BC/results/stage7/causal_stage7_protocol.json": [
+      "bf936b1a003bbb1bb35cf0759a3941df04193bdc",
+      "bf936b1a003bbb1bb35cf0759a3941df04193bdc"
+    ],
+    "analysis/CoBRA_Causal_Probe_Stage8B_Execution_20261215.md": [
+      "f37e1325dd5c6fedb996a1a3ecf07b6ee3a89e17",
+      "f37e1325dd5c6fedb996a1a3ecf07b6ee3a89e17"
+    ],
+    "analysis/stage8b_dev_20261217/run_stage8c_dev.py": [
+      "bef5563e121f23404015e872ed3f8e360d73e3ff",
+      "bef5563e121f23404015e872ed3f8e360d73e3ff"
+    ],
+    "analysis/stage8b_dev_20261217/classify_dev.py": [
+      "6cbf6613fa9f5b98147dea573d7199c325a356eb",
+      "6cbf6613fa9f5b98147dea573d7199c325a356eb"
+    ],
+    "analysis/stage8b_dev_20261217/feature_dictionary.json": [
+      "1982ddfaf75988067d6a612b2c7466b042b55228",
+      "1982ddfaf75988067d6a612b2c7466b042b55228"
+    ],
+    "analysis/stage8b_dev_20261217/validation.log": [
+      "7a074a0d5106415d115e3299e9de1730215be614",
+      "7a074a0d5106415d115e3299e9de1730215be614"
+    ],
+    "analysis/stage8b_dev_20261217/classification_metrics.csv": [
+      "451cc145e382b34b97d540c34b1e1c921f87984a",
+      "451cc145e382b34b97d540c34b1e1c921f87984a"
+    ]
+  },
+  "status": "PARTIAL",
+  "new_seeds": 0,
+  "formal": false,
+  "failures": [
+    "Original filter hash mismatch",
+    "Windows/WSL seed inventory unavailable",
+    "Direct Git TLS failure; use GitHub API"
+  ],
+  "resolved_dev_errors": [
+    "tensor_hash import",
+    "non-leaf MAC hidden state deepcopy",
+    "pandas replace column attribute collision"
+  ]
+}

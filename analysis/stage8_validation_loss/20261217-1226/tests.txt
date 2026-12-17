@@ -1,0 +1,22 @@
+test_causal_stage5.log:Ran 6 tests in 0.038s
+test_causal_stage5.log:OK
+test_causal_stage6.log:Ran 7 tests in 0.004s
+test_causal_stage6.log:OK
+test_causal_stage7.log:Ran 4 tests in 0.002s
+test_causal_stage7.log:OK
+test_causal_stage8.log:Ran 8 tests in 0.010s
+test_causal_stage8.log:OK
+test_causal_stage8b.log:Ran 8 tests in 0.014s
+test_causal_stage8b.log:OK
+test_causal_stage8b_pilot_mock.log:Ran 2 tests in 1.091s
+test_causal_stage8b_pilot_mock.log:OK
+test_stage8b_frozen_source_guard.log:Ran 5 tests in 0.013s
+test_stage8b_frozen_source_guard.log:OK
+test_stage8b_integrated_offline.log:Ran 5 tests in 0.025s
+test_stage8b_integrated_offline.log:OK
+test_stage8b_integration_partial.log:Ran 5 tests in 0.001s
+test_stage8b_integration_partial.log:OK
+new.log:Ran 10 tests in 0.013s
+new.log:OK
+Real short capture smoke PASS 975153b7eba57075854c909d84f73b7d57fafb017dfaa5606a88253b43394c37
+PASS: 16 complete Stage 7 audit plans, 160 Stage 8 strategy/budget rows

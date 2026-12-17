@@ -1,0 +1,131 @@
+{
+  "source": "local-runs/vl/result",
+  "code": "bba6e10b0e8e4ab7f137afc04d91bd14ac84942d",
+  "protocol": "44814716967c35ea2546bfba3a89567976e08b5ee0234ec291be2b627fd0a16f",
+  "status": "PARTIAL",
+  "seeds": [
+    67,
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ],
+  "files": {
+    "README.md": [
+      7243,
+      "54d3b4bc032dbc32f96eed3d0752e3d26fb305b57867f4107048538a223e4bab"
+    ],
+    "analyze.py": [
+      7708,
+      "38e2f902f5a091f4c1be6cc8832d8d8d8810e7532fe339f716d9b6cfcd585563"
+    ],
+    "audit.py": [
+      8724,
+      "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+    ],
+    "calibration.csv": [
+      14652,
+      "bc143a699616a137f0901e82687f845ad482bef74e27b7ece908fc044974b43b"
+    ],
+    "candidates.csv": [
+      757,
+      "8bd260560b8f16690b95ac0d620ea1d778b92c1a41e2de42fcfede584bf42531"
+    ],
+    "cost.csv": [
+      16871,
+      "8b8f098dc45baa07622652b7534b36cac98ae21875c3ba4894ac58d1a76a912f"
+    ],
+    "decisions.csv": [
+      75324,
+      "00c38862e578e04cd6ac85c09cd3020f7e8a52bee72e4634e968042d7ea02c16"
+    ],
+    "descriptive_roc.csv": [
+      524,
+      "642920fff368e7be2ccfb372f1021b65c3966e49f0c12d1082ffbae2dfacb7d3"
+    ],
+    "design.json": [
+      1749,
+      "44814716967c35ea2546bfba3a89567976e08b5ee0234ec291be2b627fd0a16f"
+    ],
+    "diagnostics.png": [
+      105476,
+      "ec3eac6896dd4ae8fe18d417d73deb3d30a58bfd1f9e67a8c3027c28cec9b3c2"
+    ],
+    "events.json": [
+      38363,
+      "45493ea4a302f16e7199c5dad652cd06210d634904d989efcdac20bdc761cd58"
+    ],
+    "historical.csv": [
+      1422,
+      "fc8aac7c3328bee84dd12941833f305f69a2f754af24431540931a3990c124e3"
+    ],
+    "historical_rows.csv": [
+      26471,
+      "4ab7ae00d560c07a116836dd23a34b19ba541d56f33ca005fc0a5bb0fae1403d"
+    ],
+    "metrics.csv": [
+      8244,
+      "e86ec92d7459adae81a5d1b8233ea1d1173d6e01fab5f6581127a4ff76f46eac"
+    ],
+    "paired.csv": [
+      8278,
+      "3681762ae141c6e5f6fef65793671c224bc8640146681cecdb014915dfea2a53"
+    ],
+    "provenance.json": [
+      2729,
+      "1621b366e24607581ba44939e5506ff55c0335cb0d0cf1aaca55ceab9af218ef"
+    ],
+    "scores.csv": [
+      29637,
+      "b7d1cb7e4d0bfbeca3c5c7bffae2cf9a066d9ffddf1eab6286dc6577f43a4e90"
+    ],
+    "seed_review.json": [
+      2371,
+      "ff0aefebe97aa6f58a45206bd1bc59955796a592c6af13d97d65f1df5bece0df"
+    ],
+    "smoke.csv": [
+      1183,
+      "1d0a294e3b4471be33c5c5f0af20d839b076f7ae43418f12887c2caf47f21c6d"
+    ],
+    "sources.json": [
+      5412,
+      "91150f9411c7215b6016e8be70ef45292618b4a17cb93ccd4e0e449fca16d260"
+    ],
+    "test_loss.py": [
+      2730,
+      "ab6f8e2f790082c3e01911c3781ccfc510d82f8f08521ca56e404260179448c2"
+    ],
+    "tests.txt": [
+      956,
+      "222f77d6498bfd8d4230302f77f8fc3284e05ccefe96f87f232da7f76257bd5f"
+    ],
+    "timing.csv": [
+      1349,
+      "cd10adbfc0a5c76f9d7942add1169f45e23abb3764abcb9aa85c0560a4bbae2a"
+    ],
+    "unlabeled.csv": [
+      115828,
+      "ec722970ef02be3e4f7ca722d09b2fb1cf1d51e97a35e5c0ec15f218a3f3c1d4"
+    ],
+    "unlabeled.sha256": [
+      65,
+      "ec93076871ec7a9c4f39cfccb7a1907c305dfc58386b8011dd797296a05782c2"
+    ],
+    "verify.py": [
+      3366,
+      "c6a4659c912c5dd069da262433ad8ba3ea3abf2491e33573efe8849072d49ba2"
+    ]
+  }
+}

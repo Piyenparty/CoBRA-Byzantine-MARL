@@ -1,0 +1,1180 @@
+[
+  {
+    "seed": 67,
+    "g": 0,
+    "changed": [],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20067,
+      20068,
+      20069,
+      20070
+    ],
+    "hashes": [
+      [
+        "7ee84e3e7f93e4207f571e261c8700e72c27d0775732afb46a1a09d34701025b",
+        "0bb32c3a63ffcc8c6c6738238670d403976e8787d623bfaf5ad39cae4d7b054d",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "7f1405054cd58ea3544a5e5a36a864829818f54d3b38139850e6821c2e7d3ddf",
+        "72f94a1911134a1ddd804569adfbf40d3ff19460729d3729e97d97b3bc2a0c0a",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "a1a067c91d2fcca9a3a0e186c9bd599f913411822bab201eedc4343a177ecef0",
+        "12c14698ed4540d14b84803b4918ef2719b1798746c1bdcc0dbed592b703fafc",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "5dc32c8dd57d2a7353f2e1fb617fd0595bd2fbcd705e66c24857063dcc81c71e",
+        "c4035cf6b5a2e08c81664bcc4093f7106af2826bdd0a80ea1a1fa6a0879918a5",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "7e87fd5e2e86de27e138f7f34ba7367f77b5ef023fbeb4a9613238f042a9672a",
+    "model": "90bcaf1e294e10e4df0b7e8d09aa2462ace4af0cc6d6f5779faf6225259d0e55",
+    "optimizer": "5b603c3c7bd17a143bfff34ef87cecb02fdae6d3a9b841d803d999f5c2565ad4",
+    "submission": "db723a234a4ce3cea3f34375cf3c1c54fce9dca4d72c56ea70615b3068b6aea2",
+    "mixer_s": 0.004933438000080059,
+    "prepared_s": 13.480274271999974,
+    "holdout_s": 3.930789936999986,
+    "plan_s": 0.00011513899994497478,
+    "total_s": 25.283955189999915,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 67,
+    "g": 1,
+    "changed": [
+      0
+    ],
+    "max_abs": [
+      0.3090406656265259,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20067,
+      20068,
+      20069,
+      20070
+    ],
+    "hashes": [
+      [
+        "7ee84e3e7f93e4207f571e261c8700e72c27d0775732afb46a1a09d34701025b",
+        "0bb32c3a63ffcc8c6c6738238670d403976e8787d623bfaf5ad39cae4d7b054d",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "7f1405054cd58ea3544a5e5a36a864829818f54d3b38139850e6821c2e7d3ddf",
+        "72f94a1911134a1ddd804569adfbf40d3ff19460729d3729e97d97b3bc2a0c0a",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "a1a067c91d2fcca9a3a0e186c9bd599f913411822bab201eedc4343a177ecef0",
+        "12c14698ed4540d14b84803b4918ef2719b1798746c1bdcc0dbed592b703fafc",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "5dc32c8dd57d2a7353f2e1fb617fd0595bd2fbcd705e66c24857063dcc81c71e",
+        "c4035cf6b5a2e08c81664bcc4093f7106af2826bdd0a80ea1a1fa6a0879918a5",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "7e87fd5e2e86de27e138f7f34ba7367f77b5ef023fbeb4a9613238f042a9672a",
+    "model": "24de7b6ab045042a3006096a8175dcf963430c26633e41b06020be8c859cd93a",
+    "optimizer": "5b603c3c7bd17a143bfff34ef87cecb02fdae6d3a9b841d803d999f5c2565ad4",
+    "submission": "bad73a984d767e81215b9e9021b833f2992d727e4ecb5db9e5ff6d0b2d5e7d47",
+    "mixer_s": 0.004789836999975705,
+    "prepared_s": 13.608944769999994,
+    "holdout_s": 4.1327710059999845,
+    "plan_s": 0.00010759799999959796,
+    "total_s": 25.264371101999927,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 67,
+    "g": 2,
+    "changed": [
+      0
+    ],
+    "max_abs": [
+      0.44986796379089355,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20067,
+      20068,
+      20069,
+      20070
+    ],
+    "hashes": [
+      [
+        "7ee84e3e7f93e4207f571e261c8700e72c27d0775732afb46a1a09d34701025b",
+        "0bb32c3a63ffcc8c6c6738238670d403976e8787d623bfaf5ad39cae4d7b054d",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "7f1405054cd58ea3544a5e5a36a864829818f54d3b38139850e6821c2e7d3ddf",
+        "72f94a1911134a1ddd804569adfbf40d3ff19460729d3729e97d97b3bc2a0c0a",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "a1a067c91d2fcca9a3a0e186c9bd599f913411822bab201eedc4343a177ecef0",
+        "12c14698ed4540d14b84803b4918ef2719b1798746c1bdcc0dbed592b703fafc",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "5dc32c8dd57d2a7353f2e1fb617fd0595bd2fbcd705e66c24857063dcc81c71e",
+        "c4035cf6b5a2e08c81664bcc4093f7106af2826bdd0a80ea1a1fa6a0879918a5",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "7e87fd5e2e86de27e138f7f34ba7367f77b5ef023fbeb4a9613238f042a9672a",
+    "model": "24de7b6ab045042a3006096a8175dcf963430c26633e41b06020be8c859cd93a",
+    "optimizer": "5b603c3c7bd17a143bfff34ef87cecb02fdae6d3a9b841d803d999f5c2565ad4",
+    "submission": "941cc20226ac0fb6e35478ae7e0f3e2df37dd84c253727dcdb5d511d0a0fcebb",
+    "mixer_s": 0.005839368000010836,
+    "prepared_s": 13.031985049000014,
+    "holdout_s": 3.8403481160000865,
+    "plan_s": 0.00010460399994371983,
+    "total_s": 25.065570452999964,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 67,
+    "g": 3,
+    "changed": [
+      0
+    ],
+    "max_abs": [
+      0.5279929637908936,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20067,
+      20068,
+      20069,
+      20070
+    ],
+    "hashes": [
+      [
+        "7ee84e3e7f93e4207f571e261c8700e72c27d0775732afb46a1a09d34701025b",
+        "0bb32c3a63ffcc8c6c6738238670d403976e8787d623bfaf5ad39cae4d7b054d",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "7f1405054cd58ea3544a5e5a36a864829818f54d3b38139850e6821c2e7d3ddf",
+        "72f94a1911134a1ddd804569adfbf40d3ff19460729d3729e97d97b3bc2a0c0a",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "a1a067c91d2fcca9a3a0e186c9bd599f913411822bab201eedc4343a177ecef0",
+        "12c14698ed4540d14b84803b4918ef2719b1798746c1bdcc0dbed592b703fafc",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "5dc32c8dd57d2a7353f2e1fb617fd0595bd2fbcd705e66c24857063dcc81c71e",
+        "c4035cf6b5a2e08c81664bcc4093f7106af2826bdd0a80ea1a1fa6a0879918a5",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "7e87fd5e2e86de27e138f7f34ba7367f77b5ef023fbeb4a9613238f042a9672a",
+    "model": "24de7b6ab045042a3006096a8175dcf963430c26633e41b06020be8c859cd93a",
+    "optimizer": "5b603c3c7bd17a143bfff34ef87cecb02fdae6d3a9b841d803d999f5c2565ad4",
+    "submission": "975153b7eba57075854c909d84f73b7d57fafb017dfaa5606a88253b43394c37",
+    "mixer_s": 0.008199816999990617,
+    "prepared_s": 13.582755550999991,
+    "holdout_s": 4.256863793999969,
+    "plan_s": 5.456000008052797e-05,
+    "total_s": 25.77204730400001,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 127,
+    "g": 3,
+    "changed": [
+      0
+    ],
+    "max_abs": [
+      0.5318378210067749,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20127,
+      20128,
+      20129,
+      20130
+    ],
+    "hashes": [
+      [
+        "65185ff8281c9ae666ed2bb7c573ab4f4b78d30ee61d931904112b052f2ccbc2",
+        "4d29b2d5cf423ba4ca304e58b515ebd4d5cfe2853e7b5f70f8cf2227fc8cbd15",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "d1901b78e8f7bcf08d6b98a0fcbd732e9f6c57191cc63ef93839a36f6756e82d",
+        "88ec06404ecc2568dee29dd9a5109eb1c52db1a038a830bc6a585d986bc8a4a7",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "4ddc7cd86348a9ba824920dda216d184b1fa50f024f61192262380a049ef3431",
+        "c9e37996bfa2d6a1de63916fe7a17577f575b03ff80bbeeb734459772d84bcfb",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "b87a3443970b2c35950cceb46f08a0c968ce804f1c09d3c0e89a5f8de1703674",
+        "54091de5c91ab63837a0bf3c6accd1186a620acf9969ffa2358af8c9ad4f0da3",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "fe97c1603ba05bbbc9de4199296e5d172a7641f77becef2cafe451c330a5fd7d",
+    "model": "089e2ff58058d8b3595310e5e296391280d78f21810b9c2addf7b75faecbfeb6",
+    "optimizer": "59a212f92ab0c193b416014df7a6fdc5020dde1a13479428cd0fd9d6c1e0b781",
+    "submission": "0ef599f98561e3bf555484ddedd55b6a3eaa63cdbfc85a74e5709f7888626e9c",
+    "mixer_s": 0.0036588549999123643,
+    "prepared_s": 12.025558141000033,
+    "holdout_s": 3.14575650900008,
+    "plan_s": 6.825100001606188e-05,
+    "total_s": 21.360216021000042,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 131,
+    "g": 3,
+    "changed": [
+      1
+    ],
+    "max_abs": [
+      0.0,
+      0.5997471809387207,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20131,
+      20132,
+      20133,
+      20134
+    ],
+    "hashes": [
+      [
+        "04239f369cc00ffcfbdc00a994e09be5765305f5dc907c53a206e4d66bcb3eef",
+        "092cf358ac22c2d9fe7e7f37020270d26eab5789c99ae68210aac49d004b018c",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "53657be3004f1bd73f46fd7059def2022ec4ed5f8aff7e9aab5a31a55449a30d",
+        "7b2bd193db3fc7193fdb01b7bcf25fc2931403dca204fd56684721c7e65684e5",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "cc41ad3ab2f32f86473050c77ae6faa185342420b440b7b20c966bb6f9614148",
+        "ec1bae745e1ffe30da46399fd96ea5660580f2bce2ede70308f343f25626ad8c",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "2b70acc6bdf8c21d17f0a2cb098ca7c0de79a12af51c5985d74e81d1930426fc",
+        "2847902afdf3d8d3b67549b7d989bdf57819fe6f60a230d1e6b82bb936805395",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "f884a6af384a1304bed289c0e07355ab87ef35cb6d09805c6d6811ffd1f5e87b",
+    "model": "075365579764af7a8f8d5ba53049c06bf901f31a41cc81554e346691e81eb411",
+    "optimizer": "f125831598660eb55e53932207e4ffdd0c68e6445b41bc2331618877ed0617b4",
+    "submission": "b21ec3f3ab53a9d97c82e6ab27d2b635b3ccd218359e249eb4e1c0d8b934c6fa",
+    "mixer_s": 0.0034820249999256703,
+    "prepared_s": 12.792133785000033,
+    "holdout_s": 3.071683582999981,
+    "plan_s": 4.760000001624576e-05,
+    "total_s": 22.023004612000022,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 137,
+    "g": 3,
+    "changed": [
+      2
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.4639987349510193,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20137,
+      20138,
+      20139,
+      20140
+    ],
+    "hashes": [
+      [
+        "a61978b15f11c2335f83388f2d7bfc6802a941e35e73ec64d5d28bc9ae8a7fac",
+        "7c285ea75f0ed01f00450cf049447c3dcd752073b2eed4159ac454b0ebee7625",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "36789cd248ed6d2c6ce33fa70e509b2f2f0d2c980aceed22fb205a2806ebde02",
+        "8d21b39ff4fa3eddb0f9b755b2fe9d1635768e4f5011017dbd4572a4c88fe638",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "ccddc3fa8a7dd9599517783b6b730ae1020610c87fd32169d9ffde2a82ce290e",
+        "9ccafcfe8e68be2e490647c9b247da11f0051b9a5a75c8f4e9ab5f6f4b584041",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "c5b56f93e234d1ca70f921739c7d8b6900baafaa29559e661d0d0b671ce053ba",
+        "aef517bf008a758ffc411380292670a9cc48a7f0560fa3b27dffdcf511a126cb",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "f15b88e2912249f8b0e1e95402c87e29c64749c720ebd12f3bcad3f06089dbce",
+    "model": "d774c84541b8ed1ef3d640451a8b0ac1bca3a70834f23d67ba3e90afd06701ff",
+    "optimizer": "e598feea3974069ab4c364e5b3e64a3f7069d1e57d1d22b7bb330675fc52ca49",
+    "submission": "c658c13aa1cecaac070aee7729f270c4b01119657487661c30f39808d3d0636b",
+    "mixer_s": 0.003396358999907534,
+    "prepared_s": 12.655573451999999,
+    "holdout_s": 2.903099855999926,
+    "plan_s": 9.594099992682459e-05,
+    "total_s": 21.706853378999995,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 139,
+    "g": 3,
+    "changed": [
+      3
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.5876491069793701,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20139,
+      20140,
+      20141,
+      20142
+    ],
+    "hashes": [
+      [
+        "ccddc3fa8a7dd9599517783b6b730ae1020610c87fd32169d9ffde2a82ce290e",
+        "ec6b0498e6360f69d748e4879166740835e080edb66d4c1bad9eb60a063dc7e3",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "c5b56f93e234d1ca70f921739c7d8b6900baafaa29559e661d0d0b671ce053ba",
+        "e4b1d1c8bbb6c8cc82d4f09211aa5b1637c7ad9acc67ac1248c3e6717d3496ea",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "6ece35e031caa042790987f739c245c600ef5c2db645338e5851c7d60c39aecb",
+        "42edcbe439afe6dc1f22882177cab149448045c16bdde33665407dac5ab8ba09",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "d6a2ea5e260835edb2cd58ef8609d83205da31f012a60c60d6cc4fa801996caf",
+        "48fab0cd554f15c096fdc4a1a39b4b8f650660f734a062ecac19e981cde8ea78",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "fad456854a1b90cf5afe0883fa3c558d217817d668a9bb5e87fd9e0629b85ee7",
+    "model": "9b00416b9f370b6346a9bcc195cf3dd6549a0cdcbd8b9f867f282f64af38bf45",
+    "optimizer": "887d094717dded284512baddddc6bc4866ec140f0af0d046c807f429251c6ca0",
+    "submission": "50b729a7c9a9f78fd9b8401b6e3bf1dfd2423c3f0d0acabafcd22bd7f06d9675",
+    "mixer_s": 0.003801143999908163,
+    "prepared_s": 12.609609145999912,
+    "holdout_s": 2.9671073409999735,
+    "plan_s": 6.720900000800611e-05,
+    "total_s": 21.947298605000015,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 149,
+    "g": 3,
+    "changed": [
+      4
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.7423593401908875,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20149,
+      20150,
+      20151,
+      20152
+    ],
+    "hashes": [
+      [
+        "1efc7adc6a120ace7b1c25ce029f62be3fbb1706de5de0e8a0a2dcc7e6b4bac0",
+        "3e5fe2328fcc2fd4b74ffd8947bc5313c61310b9246316c9ab09e2e821f230dc",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "2f54eeef8a665498140b7cf96a405b78cc42bd3065b1b512aecd301873cfdd22",
+        "df3b96b0fa61d169f3fe8d9c893635e2a81256e7da2e6254b5eac655f6a2ef67",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "b1e34e66603a35c75e5c6f7634500fd933bd001b3a548d4a5585951ccacbf861",
+        "4180b3eebd0e50c05e50240af79c316a70b2105df024a8b58ab3c92016e1dbb5",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "00e9c2e7c447ceb57af3ec90d3f821d4f5a657ac49f6ff33d3a5609b40f0f0f0",
+        "cea644701cc7d6a9e89abe862ae35a216a9924acc5fe128a544d2256c78c8411",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "8f1e831281ba2c66a010383f5d25fd480fa0c02a4b834444667a7a070132b63b",
+    "model": "202ebadacd64dc2f0da2106df4716be98c925a5049086eab17ae2b926e43b59b",
+    "optimizer": "7ef5591262ec392044b264afe5740a6fef6e29c6874f928313c8f284486874f3",
+    "submission": "9b05fe1fbb785888c6a2ce836769e7e7bb4574cbb5a2b55f4e68046626094f7e",
+    "mixer_s": 0.004721722999988742,
+    "prepared_s": 11.93615635499998,
+    "holdout_s": 3.4001422270000603,
+    "plan_s": 0.00010130900000149268,
+    "total_s": 22.748325815000044,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 151,
+    "g": 3,
+    "changed": [
+      5
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5484433770179749,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20151,
+      20152,
+      20153,
+      20154
+    ],
+    "hashes": [
+      [
+        "b1e34e66603a35c75e5c6f7634500fd933bd001b3a548d4a5585951ccacbf861",
+        "42ab4e89f45310da00c202575a11c32beef5ba32d7be4ec1edaaf1f6ee3bcdc9",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "00e9c2e7c447ceb57af3ec90d3f821d4f5a657ac49f6ff33d3a5609b40f0f0f0",
+        "e426386641c153b7426b9a48703ed3cc4f956ecdbd89c52afd65947a4f6725fc",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "5f84deaaba1f8f33c0fb135e088a0fbe6d3f6a1b52610734384445321aba6eb3",
+        "ecb7f87c842bd34f96e81bcaa307f37b35fa21c0feebb1a5deff58a038990885",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "f5a7a98771a1a62eec1c4bfeac408c7fcc03f3aca7b7bc8551b4f7f7f51f50a6",
+        "34e062bf0ac39cdd0db6539a96ba691f42fd2a78be05077fcbc0fcd296e2b40a",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "3fc537e40e3f5a7be54789ea49e43d46d442ca52a110137ef991919e33e3394a",
+    "model": "dc490acf2a5b3e9af6d4fe2380c7f16724eba1fc2632f3a27f13eb864923b74e",
+    "optimizer": "9691aaa1e88f9c953fd07393f445076e207d14a0c497225a950ce3221aa3acef",
+    "submission": "fcef22aa3f7fec97fd24239e977a8861faee59ca4d6a0ca95c6d83396b2a26e7",
+    "mixer_s": 0.004436633999944206,
+    "prepared_s": 11.484707334000063,
+    "holdout_s": 3.4685782279999557,
+    "plan_s": 5.933800002821954e-05,
+    "total_s": 22.151679321000074,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 157,
+    "g": 3,
+    "changed": [
+      6
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.33538520336151123,
+      0.0
+    ],
+    "holdout": [
+      20157,
+      20158,
+      20159,
+      20160
+    ],
+    "hashes": [
+      [
+        "26a1b40093a0d1720e86c4b915e2b9d734d07a1fc44acb41bf0112c6b75d3b2f",
+        "1302f54adbe19469fd89e8a1489d83c0fb0d078b959faba6490cefbdb8d487fa",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "998c6d57d5a59e654c72ab5b4a5c8e9c0f06d51622bf2e577778209bd174171e",
+        "5b7c138f0c7443904069c029ab68c08c851d9d6ff453681a637fea3d1eca669d",
+        "b24e35bc88e5cc200f3b1171aacfb83005f3220492f728a39de0358b5af7c31b",
+        119
+      ],
+      [
+        "e7f691ecde65a41ec4dfe1c476af5e82e9ad8529836a7377ad63ef7a88c982eb",
+        "c26581b36871e7b1254e3c83028ee0adbc548dc976d3463486fe004c4e6cdc28",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "bd3175f0695b58cf19b130b1dc96677bad71ee8d99957fa566bf4a51b0845463",
+        "df742119a9bfa42de951466ee38f91d87ea052cb2d0a0524df859573805c54dc",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "5aa6dbcfd81c029f0108c9e70606f511dcfb5a544bc7da4cc7aba65bc8b6465b",
+    "model": "e9d0b6b73435a75e892059331444b5595067274abc2da1d3ee1b4d9c519130be",
+    "optimizer": "ae06ead218c39f817e826ae750ce32ac55b70529cfe023ab1140d6249705d954",
+    "submission": "1bcd6e0173419785eedd78f08d8037b952ed752121ac82d1b6430e33a12d1d3f",
+    "mixer_s": 0.006039096999984395,
+    "prepared_s": 11.962887693000084,
+    "holdout_s": 3.8008850389999225,
+    "plan_s": 4.389499997614621e-05,
+    "total_s": 23.88682287800009,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 163,
+    "g": 3,
+    "changed": [
+      7
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4897376298904419
+    ],
+    "holdout": [
+      20163,
+      20164,
+      20165,
+      20166
+    ],
+    "hashes": [
+      [
+        "562e69b4a1cd4dfd6956e3192fe43cc426ce2c6fd7368acd385bcd20573c8500",
+        "939a807c2c793e1cc051e6e0362e5f418f4d6325e23eb9f3e194e8ed77683db6",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "a3e95b94341c53f3eb5ae29aa0b532dfdb9c2db905910177bbea9cd855624ce4",
+        "0b31a470058802fb16702408b65d83729d158ccdf6e2d7d73bdddabfdc026dd1",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "5e252bd87f44fc558d4e399c5c8c42515249fb892fd2accfc717fd22e4118ef3",
+        "c930ac9c6421ffbf42895aaf11b2204e3139e0ab9ded00d03de485f0d5fca093",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "edabbca03798bd43c25b6c5df469d17f43fc85416ee1ec18db98ad5b90d24dac",
+        "bca26055ea542e55b820f1f4980b6fd45575f5629445cdb9a4b185968a86c3f3",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "5a559ada1079ba4dd81637458746383951dac79bfe66df7bcbf3db35f60fb6fc",
+    "model": "094831e30a5a4deea094f9ed5a39ec2a59063c0dd0b7d66dae6882844991b814",
+    "optimizer": "f9b265f2a7390d20824dc6ab1e64fa65dfc28c110437a9783fcca7032dc734b2",
+    "submission": "b100b2cec13c360b72f796f5f5157d70cf7f497881580ea2b909ae8c2b9e64ed",
+    "mixer_s": 0.003439520000029006,
+    "prepared_s": 11.973924449000037,
+    "holdout_s": 3.557341011999938,
+    "plan_s": 6.510499997602892e-05,
+    "total_s": 23.057203251000033,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 167,
+    "g": 3,
+    "changed": [
+      0
+    ],
+    "max_abs": [
+      0.32827091217041016,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20167,
+      20168,
+      20169,
+      20170
+    ],
+    "hashes": [
+      [
+        "ffe4c4bf904970d99aafaa73a2e6f93e38b23d3cd9d5ac585a6ba4cdc25ef4fc",
+        "e57a2048d339ef00a2d681fe50d98f2ea194349038fc7b629881047ddbbc04e9",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "f35bee867718f53114ca158d0c1af813c5193380c2c0b71e83f5f7234e90c0af",
+        "bf7aec9444015c46d133794976aa08950059c3e92e90cb20900b237e7b1ce24c",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "3456b620bdb5046802cb5377cc20da5784c77425c672559100e3fd37f1906227",
+        "51b2630d7ac14d5ef0bb6c65e762771e989be04cd918eafcd730a3b35f112c26",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "46fcbbfa4c91f0b700ea10a22d657e02653b8f864a8ea524848b538cd0ecdf2d",
+        "0f018af821d6073093e802b5bbbd59fc191641ade2c85acfe38ffc14ce5b8453",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "9b6c3ba94939c65fec3172de698d0da72db4be3f80cfbe07dc947c04b1b19b82",
+    "model": "3237489aa5b36b909e16478b5da12e422320ed2687d52928ce9be2b6a8ca34a1",
+    "optimizer": "840de446eaab515d6655be8dcb77b0988066fe2b205ef8ab2c1f0bb3ff4025e4",
+    "submission": "9c25d8fd6a8a557e9914abd9b2c5de2c7d876e4118c91f115e2802f4980814ff",
+    "mixer_s": 0.0038105549999727373,
+    "prepared_s": 13.136260526000001,
+    "holdout_s": 3.7599744699999746,
+    "plan_s": 6.0459000110313355e-05,
+    "total_s": 24.039903116999994,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 173,
+    "g": 3,
+    "changed": [
+      1
+    ],
+    "max_abs": [
+      0.0,
+      0.48295336961746216,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20173,
+      20174,
+      20175,
+      20176
+    ],
+    "hashes": [
+      [
+        "da82058a289b6b65aea030e2e2f3c2614ce6f6ef12be0a2a7a26bdd36c42f70d",
+        "aa1906658ffb310eda208607be13e68fba8e5f5a30ee98f8f19d5730dc678262",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "626835ca4798ff25cc936d9ebd6f9a270cabac58dc94c832d14515873e0fb664",
+        "568e754f9b7e222d33df7c1413887f5706d5eaaf09c93b8df15e8ce0093f39c3",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "5ee56196cbfe7428642811e92aba1499086798e2a27609da37adc11c08bb1540",
+        "5c71993be6bf4c79e70630763ac29415e88d5498ff7daa5d557efc6fe60c0afe",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "510b09ef79846837b10e043a98e9d4c0e0996017e11f7ae9f9d57e11f424bb43",
+        "0304ab3ec319efb9a517ea79da9c6d5877a5e17e9933ce599771e064d9c9f31d",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "13702c31c22d871e5fd479027b6bb445ac0b226c9a276901f858ba30b89a480e",
+    "model": "d084c153c0b8c23ee625d07a4b2aa47dcb3bd828f8edf6a90251f4a676ab4798",
+    "optimizer": "e8cdc5b1ce990d4b5cb2ad6e9d3eb067b2efff7e67916a533020b18937edec52",
+    "submission": "188bd837680ebf22d034f9843536e4f3c096a009d43c45d3875629786aac4f6d",
+    "mixer_s": 0.004443252999976721,
+    "prepared_s": 13.254325392999931,
+    "holdout_s": 3.554664640999931,
+    "plan_s": 4.6408000002884364e-05,
+    "total_s": 23.52132127799996,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 179,
+    "g": 3,
+    "changed": [
+      2
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.5850975513458252,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20179,
+      20180,
+      20181,
+      20182
+    ],
+    "hashes": [
+      [
+        "5d7a0127cbe429315a33838a1c2ae3676b9eb0460554b2a1b944a645af37a0eb",
+        "49724216f584a543e6b377eac378ea713934ec4376eb40daf8d5a1fe6a8ed87f",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "7b9274cd05431519dd49f5fd3a636310e82098126e6c240eb2435112f999f980",
+        "7312f0ac5b5b6a3754b585e129a9af7390c86893762c69d0606565e63d2c73d5",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "8f5b2ab54d30135ebe62fe731e444057d7e991cb3b5e7e4c4abc7b32e0b5dd21",
+        "bd28a2cade7a68d794afb6f75479d41df6980353131aaa42e9703f0f3ad09cbc",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "e71ac60e2dcaf949e2d637ab32d90792020908ce8c4e9f31c4d689f6ebe70532",
+        "48658874c5548ab20ae7a8e0980e2f1268e5c469c1a3385e0cfc05c811c1e719",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "f20efc34e3d4c0b884e997ed70cbce117232a760ac282bbc966dc7b91e8cbfad",
+    "model": "2badbd5d785c5e4f9f1b73b88407cba99a3d3f6d1beb7ef9c3efd7fa368dbc3e",
+    "optimizer": "574d62a416a4025754d198c4f73e8e80612bd85adc6e880db1c6405da23de666",
+    "submission": "04a4edd7c5c9b165af0a90ffbecab33388e6225ab08383ee0d593879c31cf517",
+    "mixer_s": 0.00467778699999144,
+    "prepared_s": 12.375835875000007,
+    "holdout_s": 3.3503016939999952,
+    "plan_s": 4.51170000133061e-05,
+    "total_s": 22.875794200999962,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 181,
+    "g": 3,
+    "changed": [
+      3
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.3515423536300659,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20181,
+      20182,
+      20183,
+      20184
+    ],
+    "hashes": [
+      [
+        "8f5b2ab54d30135ebe62fe731e444057d7e991cb3b5e7e4c4abc7b32e0b5dd21",
+        "75e9ca36abf81edec533674bee596c87f2e3bc044f18d83877248f7f83920939",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "e71ac60e2dcaf949e2d637ab32d90792020908ce8c4e9f31c4d689f6ebe70532",
+        "aa21787ca2f39b2abed1e70f2b10065141817f6dbd4d5d1c1abc4aac04b8bcc1",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "9cae6773f5abe325c2b4e2d2fb357f71d11e688f84b16516296fe4a7fb74219e",
+        "64701795167d3525233b44e6d4941a84a8f440022f4657112ea202b14d759b38",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "52927b4740b0442372ea9b4fb6a861a16771036fc7e8659b9ed8939c0fc8cf86",
+        "089c9b762fe9d2b4ba984ef6cd12e95135f2d396defc8c9bc10c78b93760db75",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "3f54d5940e4739b0faa423ee0f98b9700b46c07ac8de7b627e59de2912c3e41e",
+    "model": "6d59300561e356e5dabb16c2fac0e8ffcdda09879150559e88f36ac31ce40254",
+    "optimizer": "a1d4588861094522a802d23b62b424fcffbad27d267091f78153ad6627facd31",
+    "submission": "f43934372be1e5b3d7ed9a23cbc3c7ca18d10a339349c4876d9af262466f5a26",
+    "mixer_s": 0.004596477999939452,
+    "prepared_s": 13.142962646,
+    "holdout_s": 3.562234506999971,
+    "plan_s": 4.356499994173646e-05,
+    "total_s": 23.44205612099995,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 191,
+    "g": 3,
+    "changed": [
+      4
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.8910521268844604,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20191,
+      20192,
+      20193,
+      20194
+    ],
+    "hashes": [
+      [
+        "fb4a31b79bd0888c98b58034dc0fb017cfaea3eea87ddd426d0625c0b7b49398",
+        "b73eab583df830cb7a615117fa1c4d3c03ca131886ff88057a36d8f3c5b17e5d",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "a97d71799c873c7f1132ba8d0ee428028416f06f74eb24107776dfc7d8d7b48b",
+        "b9b3a61cd9909432459d4af96c0a0300239c19c025f32660fd360cd8337ba6c6",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "7dfbf3f014f8d66f682c67d3bbb9777df09018aabe3f854ea23b3f696d947d7e",
+        "15a83fdfefb4f5e7175bdb5217277601a3f4881960e26e1647dc5a39fcc808a9",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "3410e79e2aec67a7ecc4cd0fb1b6b8aee570fbcfc5197033b0a6e3102ad45e1f",
+        "40181198f3bb468c366b8fb070c34e2e527175af46c12ac72fe3403108ffbbb7",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "d1792135ef16620489afd77e7b80b5076aa05e0c45e9ed69a375f7f9e0b04111",
+    "model": "9b53e2095c4ed2063ed51a0dff4ffb0900a37e718375ccdcf9e3db6d440d992d",
+    "optimizer": "1aa9d3d649aad08108ed253eb830028e959d5ac386f31060e2329bbb3b9ab65c",
+    "submission": "1f19dc345e8903c4a75338a1b9ae0483b92e5509585d0df844095e8299249623",
+    "mixer_s": 0.003466139000011026,
+    "prepared_s": 12.826089375000038,
+    "holdout_s": 3.5483141729999943,
+    "plan_s": 7.187500000327418e-05,
+    "total_s": 22.967612706000068,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 193,
+    "g": 3,
+    "changed": [
+      5
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.854819655418396,
+      0.0,
+      0.0
+    ],
+    "holdout": [
+      20193,
+      20194,
+      20195,
+      20196
+    ],
+    "hashes": [
+      [
+        "7dfbf3f014f8d66f682c67d3bbb9777df09018aabe3f854ea23b3f696d947d7e",
+        "79953aa504c9e11f5c88e8658cee1f8228848e213a6edbe0bfeaced783feec45",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "3410e79e2aec67a7ecc4cd0fb1b6b8aee570fbcfc5197033b0a6e3102ad45e1f",
+        "c89579b479a07986997343113cfd9df3fe88a2cc3e33266b99fad942313ecda2",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "2fe824114f5946dc83e0238ada352eeaec8df2dbdbca4a6355a3836631a20dea",
+        "1b5c9939caf79b2d1909995c5cb7c6387e8cb14509adc8771986ad73764a6e68",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "32bfd09b0891a671994f5527ae9c693de3af7a7f49be0f3c087329dd113b3ca0",
+        "54402089d548a264b0bf7a49e692b2f33d5a7e395e8f502bca65e2aa7b62b9ce",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "b5f1325040c78863a1ed62518bb3236d01061500ecf704a80ce3e910cead512d",
+    "model": "8a0b8f2a452408a30de7141dd837055bca416f01312e6ce86d0314c26e1ce27f",
+    "optimizer": "33054e2b338f0d5e6c5015dcbc7680225d06e42754577967238c576a1c8d0018",
+    "submission": "385ac2fbed9ff12b1ad96c1ebb0ea5741032242f9d7217458baa05c9919c5982",
+    "mixer_s": 0.005168734000108088,
+    "prepared_s": 11.657558341999902,
+    "holdout_s": 4.035478040000044,
+    "plan_s": 4.3252999944343173e-05,
+    "total_s": 22.683195262999902,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 197,
+    "g": 3,
+    "changed": [
+      6
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.1882281303405762,
+      0.0
+    ],
+    "holdout": [
+      20197,
+      20198,
+      20199,
+      20200
+    ],
+    "hashes": [
+      [
+        "62d14a4f318591d5f1cef0a20ae60a38d405948e9e24f7084576dc25723ea219",
+        "9e4c8cba4860cfe952de06b0b73e9eaa03ab0cd65e7ef4dd0714e23ce4911729",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "8239365622aee0ecd34979a8321609d2919ad37a6a8d2a95cde805ff0ce28f4a",
+        "dd31fe1510488b5c7a5a22415606f0eabda7d90dc3e473211b18ab8e94d971cd",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "2b276b5a97b07d98a8e5434848078ff26e5eddd0289d68adf34cbda8d378cbb4",
+        "91713435fe667ebf035689b597b395bc4f9f8fb2e578c2265049ddcf121f7307",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "b9cf3b68044a9a9709d41cb14a84c6045a9044955e18fbb0fb3592fb4db2063d",
+        "6d4889e67abada3d8cf15826b6b66e113720f85f557391be0773c057138c69bc",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "7ab3431f8d679de62de221f4ad5e8203a23004d9dcdfc1dd857ac09b0d6f813b",
+    "model": "b37ac77c6aaa4c7947d8c492b717611544a19f0fbd7eee139c3acf4f85ffa18d",
+    "optimizer": "213a16fef4033c314d34181ab6e66d4522a5c987da1bbcd43b09cea95ca9d086",
+    "submission": "9d4a2cdf4240725b2b77617a5c1115cb5c86b03dc97c09c4d629c71bf91ebe6e",
+    "mixer_s": 0.0033636190000834176,
+    "prepared_s": 12.007531104000009,
+    "holdout_s": 3.6419450029999325,
+    "plan_s": 0.00010893000001033215,
+    "total_s": 22.712602430999937,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  },
+  {
+    "seed": 199,
+    "g": 3,
+    "changed": [
+      7
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.48860424757003784
+    ],
+    "holdout": [
+      20199,
+      20200,
+      20201,
+      20202
+    ],
+    "hashes": [
+      [
+        "2b276b5a97b07d98a8e5434848078ff26e5eddd0289d68adf34cbda8d378cbb4",
+        "d9190a0edcb709a3204748a95ab6641cbabf3a66c49a5895e88975200000618c",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "b9cf3b68044a9a9709d41cb14a84c6045a9044955e18fbb0fb3592fb4db2063d",
+        "a0ac43886e05796f30c78ac19e57bea0730abb18a1b396f90e5d6bd808cd7b58",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "71d7dcf59225dd9a7c4ed6a92d985a0c3909cd31d5f1dfed1b3e72a9c7aa287f",
+        "74c1c7ccce1eb12ad40453a7203ceec0039cf40bc859876c699379fa648028ef",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ],
+      [
+        "884d2ae988216ba94fbcb0b22d7a4cd6913d148bc435b41ef59929dd839b522f",
+        "10f22493200cb8c74426f4eb4bec9e87f3bc4a2bcbd45f53176d578e9e2ed443",
+        "70f13439d9f0b663fee1f9eda748bd5d1455cf352316ddebdf91e150c0f60aec",
+        200
+      ]
+    ],
+    "train": "765a521f1c989f05463e746301b4104c13560b8cddf61351eb28c6c46a3f923c",
+    "model": "ba4e8f217b1c23d4cd8d4e6daa9cfc3189934e55783ed01c6d89e6bfa01a52a2",
+    "optimizer": "6b12d1818ec6bcb1085622acabd39e45bbe860e05041a20ab6288be4ba099046",
+    "submission": "25f8d05891492071dbfa5d882800dc39650f22a3608dcfbcd501d62980639641",
+    "mixer_s": 0.004557134000037877,
+    "prepared_s": 12.313210992999984,
+    "holdout_s": 4.04357707600002,
+    "plan_s": 0.00011514900006659445,
+    "total_s": 23.345415502000037,
+    "version": "50b17dc2add4094dcb370a2362d7b0ae1abff5921183e47e0e6f4fdc024023f6"
+  }
+]
