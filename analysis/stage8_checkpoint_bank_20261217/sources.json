@@ -1,0 +1,86 @@
+[
+  {
+    "path": "analysis/stage8_validation_loss/20261217-1226/audit.py",
+    "local": "f993258c8436fcb139cf7bcd3fe98ddeb1238958",
+    "github": "f993258c8436fcb139cf7bcd3fe98ddeb1238958",
+    "match": true
+  },
+  {
+    "path": "biscotti/DistSys/our_defense_aggregator.py",
+    "local": "f0b195575f1901aa9049525c7b88369a90939912",
+    "github": null,
+    "match": false
+  },
+  {
+    "path": "pymarl2_BC/results/stage7/causal_stage7_protocol.json",
+    "local": "bf936b1a003bbb1bb35cf0759a3941df04193bdc",
+    "github": "bf936b1a003bbb1bb35cf0759a3941df04193bdc",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/learners/nq_learner.py",
+    "local": "8b91d2563bc5171d7bf07c9fd11c35dcbf2d278d",
+    "github": "8b91d2563bc5171d7bf07c9fd11c35dcbf2d278d",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/run_causal_probe.py",
+    "local": "69fa75a3e0f618db003f19d9d6be6052ee268bcb",
+    "github": "69fa75a3e0f618db003f19d9d6be6052ee268bcb",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/run_causal_stage5.py",
+    "local": "3e953851e2951e52d1cf7c6c93f734eeb1ad0149",
+    "github": "3e953851e2951e52d1cf7c6c93f734eeb1ad0149",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/run_stage8b_integrated.py",
+    "local": "bd16bb2bb9c20c922dde9190a41f0396fca4405e",
+    "github": "bd16bb2bb9c20c922dde9190a41f0396fca4405e",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/causal_stage8.py",
+    "local": "8d9408143031494cdd7d264c8dfae251a132c7c8",
+    "github": "8d9408143031494cdd7d264c8dfae251a132c7c8",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/components/action_selectors.py",
+    "local": "b8d1220031964eda5a7301ba372680983f4e3fe3",
+    "github": "b8d1220031964eda5a7301ba372680983f4e3fe3",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/runners/episode_runner.py",
+    "local": "57bdee9ad86eeb7ce45f77675fd49fc8f060431d",
+    "github": "57bdee9ad86eeb7ce45f77675fd49fc8f060431d",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/envs/stag_hunt/stag_hunt.py",
+    "local": "27f1b376997bb8f3c4dacccd5c7546336d3b8d44",
+    "github": "27f1b376997bb8f3c4dacccd5c7546336d3b8d44",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/config/algs/qmix.yaml",
+    "local": "4e0746a92d4bf2e82966c5a3ecc4dce51d236033",
+    "github": "4e0746a92d4bf2e82966c5a3ecc4dce51d236033",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/config/envs/stag_hunt.yaml",
+    "local": "691e547ac1da2f40254facf2a2f1d7b4095338ac",
+    "github": "691e547ac1da2f40254facf2a2f1d7b4095338ac",
+    "match": true
+  },
+  {
+    "path": "pymarl2_BC/src/config/default.yaml",
+    "local": "ccb12a85f216be6672b7e47a37e0f64ff076da4a",
+    "github": "ccb12a85f216be6672b7e47a37e0f64ff076da4a",
+    "match": true
+  }
+]
