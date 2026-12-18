@@ -1,0 +1,30 @@
+{
+  "thresholds": {
+    "5.0": {
+      "anchor_gain": 0.14727027567344791,
+      "distance": 0.16245242220676215,
+      "gain": 0.14298301674702849,
+      "relative_distance": 1.4457561162241526,
+      "stats": 0.14957980017677322
+    },
+    "7.5": {
+      "anchor_gain": 0.12467535624767521,
+      "distance": 0.13751730996326345,
+      "gain": 0.11809831863163918,
+      "relative_distance": 1.3544860292676872,
+      "stats": 0.12944643287679516
+    }
+  },
+  "prior_commit": "d51f789fe24da949c58402f0fb6b2f89fca33dfa",
+  "sha256": {
+    "PROTOCOL.md": "e822bb58fafa1078f335e8b883dab2d8e5ec246c20b1b6f19731350c1fc6c52f",
+    "reference/dev.csv": "66e0ad6cb5a1540abee0e3bf1478f6915653b575dfbb588e4b0eb479dd937d79",
+    "reference/evaluate.py": "6be1fe2c32b064ea15bec7cea838c71d9d4c1e2e1316d878695bdfdcd7b90be0",
+    "reference/hybrid_thresholds.json": "78bb5851a5b241c1e8830450adbbac0b09e9dd82b612f7418d8e0cae9290f713",
+    "reference/layout_lock.json": "c10142c1cf766015f22426eebaf60b9ca652370f05e75284efb28c02ff9a5e1b",
+    "reference/requirements.txt": "2fcd74b9720df58fc185c6883368f067811f389b19679043936cd4b71f8ee747",
+    "code/train.py": "79c08dc59f7315bd54a0f0c173b52df0aad4b7fe605bf4f863745ae96bb3deb6",
+    "code/simulate.py": "72fba1c8f709b7531bfefbd30b13af8b8df05a339b116aeae5de3bd07cb92987",
+    "code/trajectory.py": "e73a1e450f4ac6f9d6c937cc16da67ccae50e6cccd161db16cd46322a27d91fc"
+  }
+}
