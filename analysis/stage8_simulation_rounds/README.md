@@ -10,6 +10,7 @@
 |[固定組成與新 Seed](04-stratified-validation/Stage8_Stratified_Report.md)|近遠各四集的八集驗證，以及四個新增評估 Seed|
 |[保留告警與原始 Q 替換](05-alerts-and-clean-q/Stage8_Alert_And_CleanQ_Report.md)|只允許正 ΔLoss 補警，及對 Seed 92101 的原始 Q 診斷|
 |[固定預算的選人比較](06-audit-selection/REPORT.md)|距離前二與效益前二，分開報告原始及弱攻擊|
+|[距離第一加效益選人](07-hybrid-audit-selection/REPORT.md)|共用八集驗證，校準 5% 與 7.5%，按預先設定的判準決定是否加跑 Seed|
 
 距離排序可以用於稽核候選選擇，相對距離門檻則可以直接用於告警。後四輪重點是固定候選後，驗證有號 ΔLoss 是否改善告警。在原始攻擊、原候選與實測 5% FPR 目標的設定下，四個新增 Seed 的相對距離基準達到 77/80、4.83%。放入稽核效益預估則是候選策略的獨立問題，現有結果尚無法判定其跨 Seed 效益。
 
