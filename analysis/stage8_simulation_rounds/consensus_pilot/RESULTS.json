@@ -1,0 +1,237 @@
+{
+  "scope": "six independent QMIX worker processes and local voting/append model",
+  "members": 8,
+  "threshold": 6,
+  "workers_at_once": 3,
+  "miner_process_elapsed_s": 23.292838161999953,
+  "local_committee_batch_wall_s": 53.165624839999964,
+  "committee_process_elapsed_s": [
+    26.053736810999908,
+    26.755975203000162,
+    26.55406919500001,
+    26.306692696000027,
+    25.913183033999758,
+    26.407694555000035
+  ],
+  "cases": [
+    {
+      "round": "93401/3",
+      "scenario": 0,
+      "malicious": null,
+      "targets": [
+        4,
+        6
+      ],
+      "audited_alerts": [],
+      "variants": {
+        "original_filter": {
+          "appended": true,
+          "changed_agents": [],
+          "preserved_original_malicious_input": false
+        },
+        "miner_only": {
+          "appended": true,
+          "changed_agents": [],
+          "preserved_original_malicious_input": false
+        },
+        "committee_replay": {
+          "appended": true,
+          "changed_agents": [],
+          "preserved_original_malicious_input": false
+        }
+      },
+      "negative_checks": [
+        "input_binding_mismatch",
+        "missing_evidence",
+        "audit_score_mismatch",
+        "invalid_audit_budget",
+        "invalid_audit_budget"
+      ],
+      "without_sixth_witness_appended": false,
+      "after_sixth_witness_appended": true,
+      "decision_and_append_model_seconds": 0.0008115010000437906,
+      "miner_replay_seconds": 3.899532084999919,
+      "committee_replay_seconds": [
+        4.091542762000245,
+        4.597963091000111,
+        4.390474519999771,
+        4.530506754999806,
+        4.437714276999941,
+        4.444133856999997
+      ],
+      "max_committee_delta_loss_difference": 0.0,
+      "archived_max_episode_loss_error": 0.0
+    },
+    {
+      "round": "93401/4",
+      "scenario": 3,
+      "malicious": 0,
+      "targets": [
+        0,
+        4
+      ],
+      "audited_alerts": [
+        0,
+        4
+      ],
+      "variants": {
+        "original_filter": {
+          "appended": true,
+          "changed_agents": [],
+          "preserved_original_malicious_input": true
+        },
+        "miner_only": {
+          "appended": true,
+          "changed_agents": [
+            0,
+            4
+          ],
+          "preserved_original_malicious_input": false
+        },
+        "committee_replay": {
+          "appended": true,
+          "changed_agents": [
+            0,
+            4
+          ],
+          "preserved_original_malicious_input": false
+        }
+      },
+      "negative_checks": [
+        "input_binding_mismatch",
+        "missing_evidence",
+        "audit_score_mismatch",
+        "invalid_audit_budget",
+        "invalid_audit_budget",
+        "disposition_mismatch"
+      ],
+      "without_sixth_witness_appended": false,
+      "after_sixth_witness_appended": true,
+      "decision_and_append_model_seconds": 0.0007631809999111283,
+      "miner_replay_seconds": 3.0051942069999313,
+      "committee_replay_seconds": [
+        3.64541835,
+        3.7626974479999262,
+        3.921856010999818,
+        3.309066411999993,
+        3.497623246999865,
+        3.395377383000323
+      ],
+      "max_committee_delta_loss_difference": 0.0,
+      "archived_max_episode_loss_error": 0.0
+    },
+    {
+      "round": "93401/7",
+      "scenario": 0,
+      "malicious": null,
+      "targets": [
+        6,
+        3
+      ],
+      "audited_alerts": [
+        6,
+        3
+      ],
+      "variants": {
+        "original_filter": {
+          "appended": true,
+          "changed_agents": [],
+          "preserved_original_malicious_input": false
+        },
+        "miner_only": {
+          "appended": true,
+          "changed_agents": [
+            3,
+            6
+          ],
+          "preserved_original_malicious_input": false
+        },
+        "committee_replay": {
+          "appended": true,
+          "changed_agents": [
+            3,
+            6
+          ],
+          "preserved_original_malicious_input": false
+        }
+      },
+      "negative_checks": [
+        "input_binding_mismatch",
+        "missing_evidence",
+        "audit_score_mismatch",
+        "invalid_audit_budget",
+        "invalid_audit_budget",
+        "disposition_mismatch"
+      ],
+      "without_sixth_witness_appended": false,
+      "after_sixth_witness_appended": true,
+      "decision_and_append_model_seconds": 0.0006022640000082902,
+      "miner_replay_seconds": 3.11811760899991,
+      "committee_replay_seconds": [
+        3.7279387640001005,
+        3.4090623719998803,
+        3.8689918220002255,
+        3.9484748200002286,
+        3.888988356000027,
+        4.434863289999612
+      ],
+      "max_committee_delta_loss_difference": 0.0,
+      "archived_max_episode_loss_error": 0.0
+    },
+    {
+      "round": "93401/41",
+      "scenario": 1,
+      "malicious": 0,
+      "targets": [
+        0,
+        7
+      ],
+      "audited_alerts": [
+        0
+      ],
+      "variants": {
+        "original_filter": {
+          "appended": true,
+          "changed_agents": [],
+          "preserved_original_malicious_input": true
+        },
+        "miner_only": {
+          "appended": true,
+          "changed_agents": [
+            0
+          ],
+          "preserved_original_malicious_input": false
+        },
+        "committee_replay": {
+          "appended": true,
+          "changed_agents": [
+            0
+          ],
+          "preserved_original_malicious_input": false
+        }
+      },
+      "negative_checks": [
+        "input_binding_mismatch",
+        "missing_evidence",
+        "audit_score_mismatch",
+        "invalid_audit_budget",
+        "invalid_audit_budget",
+        "disposition_mismatch"
+      ],
+      "without_sixth_witness_appended": false,
+      "after_sixth_witness_appended": true,
+      "decision_and_append_model_seconds": 0.0005874720000065281,
+      "miner_replay_seconds": 3.251134068999818,
+      "committee_replay_seconds": [
+        3.785994716999994,
+        3.6333239170003253,
+        3.6695740739996836,
+        3.8998965249998037,
+        3.535434672000065,
+        3.6804523460000382
+      ],
+      "max_committee_delta_loss_difference": 0.0,
+      "archived_max_episode_loss_error": 0.0
+    }
+  ]
+}
