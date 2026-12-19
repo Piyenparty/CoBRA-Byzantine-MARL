@@ -1,5 +1,7 @@
 # Stage 8｜模擬結果索引
 
+**初次閱讀請從 [CoBRA Stage 8 研究交接](RESEARCH_HANDOFF.md) 開始。** 交接文件整理原始 ANA 主威脅、已定案方法、關鍵數字與教學順序。後續的事後分析和校準 Pilot 收在 [交接附錄](research_handoff/README.md)。
+
 各資料夾保留已完成模擬的報告與核對用精簡數據。執行始自 Checkpoint Bank 的已封存版本 797e9ad455eb29df04f97c6f5ba63f12f9f3b8a3。資料源、Filter 雜湊差異及經驗性 FPR 界線見各輪報告。完整模型、重跑資料與原始軌跡保存在對應的私人研究包。
 
 |輪次|問題與資料|

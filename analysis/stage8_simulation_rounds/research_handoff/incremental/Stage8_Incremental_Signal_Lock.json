@@ -1,0 +1,38 @@
+{
+  "source_sha256": {
+    "Stage8_AuditSelection.zip": "3b7ce97749290c63149c97ac351785cd8fa6061916eae215e3f2c52a8cc9d181",
+    "Stage8_HybridSelection.zip": "35681d3304ac16a13625870327eee4b0f84364734180d03fa324dabcbf4e2919",
+    "stage8_stratified/reference/dev.csv": "66e0ad6cb5a1540abee0e3bf1478f6915653b575dfbb588e4b0eb479dd937d79",
+    "stage8_stratified/reference/evaluate.py": "6be1fe2c32b064ea15bec7cea838c71d9d4c1e2e1316d878695bdfdcd7b90be0"
+  },
+  "protocol_sha256": "a076e0b0af5fc038c6b8e024e0aae2fef10899f102ac1f870f4577ccd289d8e7",
+  "code_sha256": "893d62dacfa7492ed0209731962972ff9845f018769afd51eb29db05eaf7c37a",
+  "development_cutoffs": {
+    "50-stats": 0.1637322428976638,
+    "50-gain": 0.16477576574655992,
+    "50-relative_distance": 1.5163823187693795,
+    "75-stats": 0.13294678448715655,
+    "75-gain": 0.1274365220268025,
+    "75-relative_distance": 1.4457561162241526
+  },
+  "roles": {
+    "calibration": [
+      127,
+      131,
+      137
+    ],
+    "assessment": [
+      139,
+      149,
+      151
+    ],
+    "expanded": [
+      92101,
+      92103,
+      92107,
+      92111
+    ]
+  },
+  "placebo_rng_seed": 785637,
+  "placebo_trials": 256
+}

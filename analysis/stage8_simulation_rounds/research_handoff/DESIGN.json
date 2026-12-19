@@ -1,0 +1,83 @@
+{
+  "decision_date": "2026-12-19",
+  "phase": "Stage 8",
+  "status": "research_design_frozen_candidate_under_evaluation",
+  "task": "offline malicious Q-value submission detection",
+  "primary_threat": {
+    "paper_name": "Adaptive Normalized Attack (ANA)",
+    "original_code_mode": "advanced",
+    "radius_multiplier": 1.5,
+    "primary_evaluation": "clean plus original ANA",
+    "stress_test": {
+      "radius_multiplier": 0.5,
+      "role": "same ANA, lower strength"
+    },
+    "other_attack_families": "secondary generalization evaluation with unchanged policy",
+    "observed_malicious_agents": 1,
+    "observed_total_agents": 8,
+    "source_commit": "f0d4a0dfcfb6c1957e331426e3a3fc7697084d9f"
+  },
+  "candidate": {
+    "selector": "top two predicted audit gains",
+    "audit_budget_per_event": 2,
+    "intervention": "paired Keep vs Replace targeted submission from identical checkpoint and replay",
+    "replacement_reference": "coordinatewise median of accepted peers, excluding target",
+    "validation_episodes": 8,
+    "near": 4,
+    "far": 4,
+    "delta_loss": "Keep validation loss - Replace validation loss",
+    "audited_score": "statistical features plus signed delta loss",
+    "unaudited_score": "statistical features only"
+  },
+  "baselines": {
+    "primary": "relative Q-value distance direct alert",
+    "ablation": "statistics-only classifier",
+    "other_selectors": [
+      "distance top two",
+      "distance first plus highest audit gain among remaining agents"
+    ]
+  },
+  "evaluation": {
+    "primary_target_fpr": 0.05,
+    "sensitivity_target_fpr": 0.075,
+    "cutoff_fit_on": "development normal data only",
+    "preserve_frozen_historical_thresholds": "../08-blind-mixed/LOCK.json",
+    "alert_uses_attack_identity": false,
+    "scores_reported": [
+      "Recall",
+      "FPR",
+      "clean-only FPR",
+      "candidate coverage",
+      "audit count",
+      "per Training Seed results"
+    ],
+    "scope_denominators": [
+      "clean-only",
+      "original-ANA-only",
+      "clean plus original ANA",
+      "low-strength ANA",
+      "historical mixed"
+    ],
+    "held_out_training_seeds": [
+      93401,
+      93403,
+      93407,
+      93409,
+      93411,
+      93413
+    ]
+  },
+  "evidence": {
+    "historical_protocol_commit": "84aa8fc1c5d8191ec54b41d7a48fea371faca746",
+    "held_out_result_commit": "ed81087eb9d98207e8e30dafddb0a8e004a04785",
+    "latest_primary_scope_comparison": "ana_primary/metrics.csv",
+    "latest_primary_scope_comparison_kind": "post_hoc_same_realized_false_positives",
+    "limitations": [
+      "No clearance for replacing relative distance as primary baseline",
+      "Exact frozen Stage 7 filter provenance unresolved",
+      "Offline shadow audit only",
+      "No demonstration of population FPR guarantee or original ANA SOTA"
+    ]
+  }
+}
+
