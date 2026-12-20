@@ -1,0 +1,90 @@
+{
+  "archive_sha256": "7a1da035784df26a9a74a8ee7583ebf67305537e0e24b848ae3337a353e94ad4",
+  "original_flags": [
+    "-t=8",
+    "-d=mnist",
+    "-c=0",
+    "-np=false"
+  ],
+  "added_flag": "-pa=127.0.0.1",
+  "qmixer": {
+    "training_seed": 93401,
+    "event": 4,
+    "checkpoint": "035afc3217981292444842f9d71fe3bb7db0c8e4a6f3d289197aca42f5999ab2",
+    "submission": "b0ee3839f2366bbc6a36d32adf731d5abc5010d63ab8f1e0c64ef95899cc0bb3",
+    "replay": "a08b31a5720feaf072c5d93d71e8943eb50323b347e88859781483aecf9ebe90",
+    "qtot_float32_sha256": "c2e371a358a82deb910e85d69bdc327e4ea7fe170f74562b728020b4cad594c5",
+    "shape": [
+      2,
+      200,
+      1
+    ],
+    "qtot_f64le_sha256": "df38eeb91a96733dbf5c5db4e8761d3ba9c4c75fabc8e442e8ad1062e861fd42"
+  },
+  "startup": [
+    {
+      "node": 0,
+      "listening": false,
+      "prepared_round_0": false,
+      "exit": 2,
+      "bridge_features": 153600,
+      "startup_error": "bn256.G2: malformed point"
+    },
+    {
+      "node": 1,
+      "listening": false,
+      "prepared_round_0": false,
+      "exit": 2,
+      "bridge_features": 153600,
+      "startup_error": "bn256.G2: malformed point"
+    },
+    {
+      "node": 2,
+      "listening": false,
+      "prepared_round_0": false,
+      "exit": 2,
+      "bridge_features": 153600,
+      "startup_error": "bn256.G2: malformed point"
+    },
+    {
+      "node": 3,
+      "listening": false,
+      "prepared_round_0": false,
+      "exit": 2,
+      "bridge_features": 153600,
+      "startup_error": "bn256.G2: malformed point"
+    },
+    {
+      "node": 4,
+      "listening": false,
+      "prepared_round_0": false,
+      "exit": 2,
+      "bridge_features": 153600,
+      "startup_error": "bn256.G2: malformed point"
+    },
+    {
+      "node": 5,
+      "listening": false,
+      "prepared_round_0": false,
+      "exit": 2,
+      "bridge_features": 153600,
+      "startup_error": "bn256.G2: malformed point"
+    },
+    {
+      "node": 6,
+      "listening": false,
+      "prepared_round_0": false,
+      "exit": 2,
+      "bridge_features": 153600,
+      "startup_error": "bn256.G2: malformed point"
+    },
+    {
+      "node": 7,
+      "listening": false,
+      "prepared_round_0": false,
+      "exit": 2,
+      "bridge_features": 153600,
+      "startup_error": "bn256.G2: malformed point"
+    }
+  ]
+}
