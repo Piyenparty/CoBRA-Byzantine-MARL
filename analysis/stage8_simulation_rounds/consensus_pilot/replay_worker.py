@@ -14,7 +14,7 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def run(stage, bank, seed, requested):
+def run(stage, bank, seed, requested, *, include_qmix=False):
     started = perf_counter()
     lock_file = stage / "LOCK.json"
     lock = json.loads(lock_file.read_text())
@@ -86,6 +86,7 @@ def run(stage, bank, seed, requested):
             positions = np.flatnonzero(candidates).tolist()
             assert len(positions) == 2 and positions == saved["selected"]["gain"]
             audits = []
+            replacements = {}
             archived_max_error = 0.
             for pos in positions:
                 i = ranking[pos]
@@ -93,6 +94,10 @@ def run(stage, bank, seed, requested):
                 assert all(info["correctness"].values())
                 keep_loss = a.score(keep, data)[1]
                 replace_loss = a.score(replace, data)[1]
+                if include_qmix:
+                    refs, replacement = a.s5.reference_median(submitted, original_accepted, i)
+                    assert refs and a.tensor_hash(replacement)["sha256"] == info["reference_q_hash"]
+                    replacements[i] = replacement
                 archived = saved["rows"][pos]["loss"][bank_key]
                 archived_max_error = max(archived_max_error, *(abs(x - y) for computed, old in
                                          zip((keep_loss, replace_loss), archived) for x, y in zip(computed, old)))
@@ -116,12 +121,29 @@ def run(stage, bank, seed, requested):
                         if i in original_accepted else original_replacement
                         for i in sorted(ranking)}
             final = dict(baseline)
+            effective = None
+            if include_qmix:
+                effective = submitted.detach().clone()
+                replacement = torch.from_numpy(original_median).to(submitted)
+                for i in set(ranking) - set(original_accepted):
+                    effective[:, :, i, :] = replacement
             for audit in audits:
                 if audit["agent"] in original_accepted and audit["alert"]:
                     final[str(audit["agent"])] = audit["reference"]
+                    if include_qmix:
+                        effective[:, :, audit["agent"], :] = replacements[audit["agent"]]
+            qmix = {}
+            if include_qmix:
+                for i in ranking:
+                    assert a.tensor_hash(effective[:, :, i, :])["sha256"] == final[str(i)]
+                with torch.no_grad():
+                    chosen = torch.gather(effective, 3, batch["actions"][:, :-1]).squeeze(3)
+                    qtot = model.mixer(chosen, batch["state"][:, :-1]).detach().cpu()
+                assert torch.isfinite(qtot).all()
+                qmix["qmix"] = {"shape": list(qtot.shape), "qtot": qtot.flatten().tolist()}
 
         # Labels remain outside the proposal and vote inputs.
-        cases.append({"event": n, "scenario": scenario, "malicious": record["agent"] if scenario else None,
+        cases.append({**qmix, "event": n, "scenario": scenario, "malicious": record["agent"] if scenario else None,
                       "baseline": baseline, "originally_accepted": original_accepted, "result": {"round": f"{seed}/{n}", "submission": event["submission_id"],
                                                        "checkpoint": checkpoint, "replay": probe,
                                                        "validation": validation, "bank": validation_bank,
