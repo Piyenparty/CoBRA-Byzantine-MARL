@@ -1,0 +1,9 @@
+=== RUN   TestPilotEightNodeIntegration
+=== RUN   TestPilotEightNodeIntegration/stock_receiver_and_vote
+=== RUN   TestPilotEightNodeIntegration/with_audit_admission
+=== RUN   TestPilotEightNodeIntegration/missing_replay_bank
+--- PASS: TestPilotEightNodeIntegration (72.47s)
+    --- PASS: TestPilotEightNodeIntegration/stock_receiver_and_vote (0.42s)
+    --- PASS: TestPilotEightNodeIntegration/with_audit_admission (71.74s)
+    --- PASS: TestPilotEightNodeIntegration/missing_replay_bank (0.32s)
+PASS

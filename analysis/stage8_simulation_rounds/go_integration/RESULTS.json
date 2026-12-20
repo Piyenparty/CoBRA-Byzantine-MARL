@@ -1,0 +1,483 @@
+{
+  "five_votes": [
+    {
+      "Votes": 5,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 5,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 5,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 5,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 5,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 5,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 5,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 5,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    }
+  ],
+  "invalid_inputs": [
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    }
+  ],
+  "missing_replay_bank": [
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    }
+  ],
+  "qtot_consensus": [
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    }
+  ],
+  "qtot_mailbox_episode": 4,
+  "replay_mismatch": [
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    },
+    {
+      "Votes": 0,
+      "Height": 0,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "117886cb0f9fe42389ffba55471b74a2c04c4fef82845c41d5044be8620453bc"
+    }
+  ],
+  "six_votes": [
+    {
+      "Votes": 6,
+      "Height": 1,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 6,
+      "Height": 1,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 6,
+      "Height": 1,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 6,
+      "Height": 1,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 6,
+      "Height": 1,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 6,
+      "Height": 1,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 6,
+      "Height": 1,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 6,
+      "Height": 1,
+      "AggVotes": 0,
+      "AggDone": false,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    }
+  ],
+  "stock_committed": [
+    {
+      "Votes": 8,
+      "Height": 1,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 8,
+      "Height": 1,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 8,
+      "Height": 1,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 8,
+      "Height": 1,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 8,
+      "Height": 1,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 8,
+      "Height": 1,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 8,
+      "Height": 1,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    },
+    {
+      "Votes": 8,
+      "Height": 1,
+      "AggVotes": 8,
+      "AggDone": true,
+      "Hash": "afb68a7ee179e92a3bae16385273fba1ea7e2e9cdcb1459bda835483f9693374"
+    }
+  ],
+  "replay": {
+    "events": {
+      "seed": 93401,
+      "event": 4,
+      "scenario": "original ANA"
+    },
+    "verification_trigger": "proposal admission RPC in each Go node",
+    "network_run_seconds": 72.49940908600001,
+    "independent_workers": {
+      "miner": {
+        "pid": 101,
+        "seconds": 6.475636478999945,
+        "archived_max_episode_loss_error": 0.0
+      },
+      "proof-0": {
+        "pid": 257,
+        "seconds": 7.156095441000048,
+        "archived_max_episode_loss_error": 0.0
+      },
+      "proof-1": {
+        "pid": 256,
+        "seconds": 6.622587103000001,
+        "archived_max_episode_loss_error": 0.0
+      },
+      "proof-2": {
+        "pid": 255,
+        "seconds": 7.649253921999957,
+        "archived_max_episode_loss_error": 0.0
+      },
+      "proof-3": {
+        "pid": 270,
+        "seconds": 6.4199944720000985,
+        "archived_max_episode_loss_error": 0.0
+      },
+      "proof-4": {
+        "pid": 271,
+        "seconds": 6.256538128999978,
+        "archived_max_episode_loss_error": 0.0
+      },
+      "proof-5": {
+        "pid": 272,
+        "seconds": 7.401169778999929,
+        "archived_max_episode_loss_error": 0.0
+      },
+      "proof-6": {
+        "pid": 283,
+        "seconds": 7.852489588999902,
+        "archived_max_episode_loss_error": 0.0
+      },
+      "proof-7": {
+        "pid": 284,
+        "seconds": 7.825075500000025,
+        "archived_max_episode_loss_error": 0.0
+      }
+    }
+  },
+  "original_go_sources_sha256": {
+    "block.go": "e349b9504029354d52a4ee50d38890bdadf2271ad3ae3c0437bc1f65347e1e25",
+    "blockData.go": "69bd0c1ea13c2c05b75b099801632f67573d31bbe94d5373b20bd5df6e4da4d7",
+    "blockchain.go": "c9a9d30cbc105f1569170d69e7c925f333fde06fe2513c11edbaade9e3236973",
+    "honest.go": "0f50cd73ef8d41910948ce54488a26000ba25d47e86c0095bb0156f61ba47f36",
+    "krum.go": "42ed97ddc018130423835ac0881151662a7d9ba8569102342c4c38479f9b4c14",
+    "kyber.go": "5a3876ede683bdb32120bf38cf3975b0fe97b49af8ed978a1d101080b13b8bf9",
+    "main.go": "a8ccc35557dbc5c96401db474d0be61688e1bc765e103cab5dbd0c1a65952a3c",
+    "publicKey.go": "b905f50f539740ae3934e976fd53cfd8d22e9b158f184af5fc8145eb606c96c5",
+    "update.go": "a3654015795054385965c9c332a7d8864c511562d314b4bb231fbca37c1d75c9",
+    "vrf.go": "cca2858443b1f8ef42a89d48968b57ebb4fd54c7f65aec7dbe2c61c99831f227"
+  },
+  "environment": {
+    "go": "go version go1.27.5 linux/amd64",
+    "gcc": "14.2.0",
+    "python": "3.12.16",
+    "torch": "2.7.1+cpu"
+  }
+}
