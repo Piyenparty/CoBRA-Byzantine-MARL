@@ -1,0 +1,23 @@
+{
+  "calibration": "leave-one-training-seed-out",
+  "dev_seeds": [
+    127,
+    131,
+    137
+  ],
+  "dev_sha256": "66e0ad6cb5a1540abee0e3bf1478f6915653b575dfbb588e4b0eb479dd937d79",
+  "distance_budget": 4,
+  "distance_cut": 1.546286996826214,
+  "evidence_bank": 1410000,
+  "fp_budget": 6,
+  "fusion_cut": 0.08881398714852975,
+  "negatives": 132,
+  "nominal_fpr": 0.05,
+  "oof_distance_fp": 4,
+  "oof_rescue_fp": 2,
+  "original_fp": 0,
+  "rescue_budget": 2,
+  "rule": "distance-or-positive-counterfactual/v1",
+  "selector": "anchor_gain",
+  "stats_control_cut": 0.07118625511926256
+}

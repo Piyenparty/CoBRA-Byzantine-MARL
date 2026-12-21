@@ -1,0 +1,28 @@
+{
+  "archive_hash": "81ed29729c6957a8a25ae25b41a1efac81ca0816a36704e677ca9710fb3adb8d",
+  "archive_hash_definition": "sha256 of concatenated UTF-8 lines: filename + space + sha256 hex + LF, in filename order, 360 raw JSON files",
+  "go": "go1.27.5 linux/amd64",
+  "native_code": "86c9c19e637e283c67b79564dc965890c4262738",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.7.1+cpu"
+  },
+  "parent": "60bcf4a8292c7ef1a4b73ff5c496f38691256cc4",
+  "python": "3.12.16",
+  "source_hashes": {
+    "postcommit_20261221/results/ledgers.json.gz": "a998e2e483e8485100901f9233de3b10feb9f2eb70eea4f57e459ec73e8ba812",
+    "postcommit_20261221/run.py": "ac570911a2ecaf601cf765b8916d8e3a2897fa7487d14dd76dca6c7f3d150e42",
+    "stage8_blind/LOCK.json": "1f2a2f0fa094689c987759cadf126f38ba8f9d8c9f631bf0d8893470f19a0a18",
+    "stage8_blind/checkpoint_manifest.csv": "60d6b39d3790cf61d3ffabfb616379b07de6aeac23f9b5ac994d113bbf427a20",
+    "stage8_blind/decisions.csv": "9261130a050861e12b1ab92034c9d83427f2be475b3014d13c7e2f4a863573a6",
+    "stage8_blind/events.csv": "fbc0656a38e360efa6bd06a67754fce943e64165b7c3147022907df54ed4d901",
+    "stage8_blind/reference/dev.csv": "66e0ad6cb5a1540abee0e3bf1478f6915653b575dfbb588e4b0eb479dd937d79",
+    "stage8_consensus_pilot/replay_worker.py": "24bde7959aa5c3e928a9fb236718144e2cb0a775f2f096767fd0c337c8966ea7",
+    "stage8_native_consensus/stage8_consensus.go": "53507050d24849b17c1ce1fc0a50dc6fbec11f21565d2225b27751a62dc67b01",
+    "stage8_native_consensus/stage8_service.go": "8fc6a41715b61687290937c9e71aa16bf313af24542c735c64043c4dbda30455"
+  },
+  "training_step_target": 50000,
+  "validation_bank": 1410000
+}

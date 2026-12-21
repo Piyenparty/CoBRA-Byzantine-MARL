@@ -1,0 +1,10 @@
+test_budget_ties_and_empty (__main__.TestDecision.test_budget_ties_and_empty) ... ok
+test_distance_is_round_local (__main__.TestDecision.test_distance_is_round_local) ... ok
+test_fusion_requires_both_strict_conditions (__main__.TestDecision.test_fusion_requires_both_strict_conditions) ... ok
+test_nonfinite_evidence_cannot_trigger_a_decision (__main__.TestDecision.test_nonfinite_evidence_cannot_trigger_a_decision) ... ok
+test_rank_one_can_use_distance_with_negative_delta (__main__.TestDecision.test_rank_one_can_use_distance_with_negative_delta) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.010s
+
+OK

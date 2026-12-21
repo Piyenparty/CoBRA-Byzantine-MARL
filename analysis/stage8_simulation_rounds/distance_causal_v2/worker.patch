@@ -1,0 +1,70 @@
+--- replay_worker.py
++++ replay_worker.py
+@@ -8,6 +8,9 @@
+ from time import perf_counter
+ from types import SimpleNamespace
+ from unittest.mock import patch
++
++
++from policy import reason, relative_distance
+ 
+ 
+ def sha(path):
+@@ -50,7 +53,14 @@
+     validation = a.hashes(data)
+     assert all(record["hashes"][bank_key] == validation for record in archive.values())
+     weights = [item[-1] for item in validation]
+-    cutoff = lock["thresholds"]["5.0"]["gain"]
++    here = Path(__file__).resolve().parent
++    config = json.loads((here / "RULE.json").read_text())
++    assert config["evidence_bank"] == validation_bank
++    assert config["dev_sha256"] == sha(stage / "reference/dev.csv")
++    version = hashlib.sha256("".join(sha(p) for p in (
++        lock_file, here / "RULE.json", here / "policy.py", Path(__file__)
++    )).encode()).hexdigest()
++    cutoff = config["fusion_cut"]
+     cases = []
+     for n, record in archive.items():
+         began = perf_counter()
+@@ -82,9 +92,9 @@
+                                   "size": diagnostics[i]["original_cluster_size"] or 0,
+                                   "rejected": int(i not in original_accepted), "random": np.nan}
+                                  for rank, i in enumerate(ranking, 1)])
+-            _, candidates = predict(training, rows, "random", "gain", plan_only=True)
++            _, candidates = predict(training, rows, "random", "anchor_gain", plan_only=True)
+             positions = np.flatnonzero(candidates).tolist()
+-            assert len(positions) == 2 and positions == saved["selected"]["gain"]
++            assert len(positions) == 2 and positions == saved["selected"]["anchor_gain"]
+             audits = []
+             replacements = {}
+             archived_max_error = 0.
+@@ -107,12 +117,17 @@
+                 audits.append({"agent": i, "delta_loss": delta, "keep_loss": float(np.average(keep_loss, weights=weights)),
+                                "replace_loss": float(np.average(replace_loss, weights=weights)),
+                                "reference": info["reference_q_hash"]})
+-            scores, repeated = predict(training, rows, "random", "gain")
++            scores, repeated = predict(training, rows, "random", "anchor_gain")
+             assert np.array_equal(candidates, repeated)
+             assert a.hashes(data) == validation
++            distances = relative_distance(rows.distance)
+             for audit, pos in zip(audits, positions):
+                 audit["score"] = float(scores[pos])
+-                audit["alert"] = bool(scores[pos] > cutoff)
++                audit["rank"] = int(rows.loc[pos, "rank"])
++                audit["relative_distance"] = float(distances[pos])
++                audit["reason"] = reason(audit["rank"], distances[pos], scores[pos],
++                                        audit["delta_loss"], config)
++                audit["alert"] = audit["reason"] != "keep"
+ 
+             cleaned = torch.nan_to_num(submitted, nan=0., posinf=999., neginf=-999.)
+             original_median = np.median(cleaned[:, :, original_accepted, :].double().numpy(), axis=2)
+@@ -147,7 +162,8 @@
+                       "baseline": baseline, "originally_accepted": original_accepted, "result": {"round": f"{seed}/{n}", "submission": event["submission_id"],
+                                                        "checkpoint": checkpoint, "replay": probe,
+                                                        "validation": validation, "bank": validation_bank,
+-                                                       "decision_version": sha(lock_file), "cutoff": cutoff,
++                                                       "decision_version": version, "rule": config["rule"],
++                                                       "distance_cut": config["distance_cut"], "cutoff": cutoff,
+                                                        "audits": audits, "dispositions": final},
+                       "archived_max_episode_loss_error": archived_max_error, "seconds": perf_counter() - began})
+     assert a.learner.POISON_RADIUS_C == 1.5

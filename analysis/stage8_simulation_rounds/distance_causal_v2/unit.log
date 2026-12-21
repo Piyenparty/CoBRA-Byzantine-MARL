@@ -1,0 +1,5 @@
+=== RUN   TestStage8LegacyGenesis
+--- PASS: TestStage8LegacyGenesis (0.00s)
+=== RUN   TestStage8Validation
+--- PASS: TestStage8Validation (0.00s)
+PASS
